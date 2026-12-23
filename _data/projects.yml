@@ -1,9 +1,7 @@
 - title: RheoFlag Lab
   eyebrow: "FLAGSHIP · INTERACTIVE SIMULATION"
   summary: >
-    Browser-only simulation of a viscoelastic filament: Python physics core
-    compiled to WebAssembly via Pyodide, TypeScript UI, real-time plotting and
-    shareable runs. No backend.
+    Browser-only simulation of a viscoelastic filament: Python physics core compiled to WebAssembly via Pyodide, TypeScript UI, real-time plotting and shareable runs. No backend.
   tags:
     - { label: "Python / NumPy / SciPy", tone: accent }
     - { label: "Pyodide · WebAssembly", tone: purple }
@@ -19,9 +17,7 @@
 - title: ExperimentalDesign
   eyebrow: "RESEARCH · BAYESIAN OPTIMIZATION"
   summary: >
-    Optimal experiment design with adjoint-accelerated Bayesian inference.
-    Contains Python implementations of 1D Poisson and spherical Poisson
-    experiment design problems, benchmark analyses, and GUI applications.
+    Optimal experiment design with adjoint-accelerated Bayesian inference. Contains Python implementations of 1D Poisson and spherical Poisson experiment design problems, benchmark analyses, and GUI applications.
   tags:
     - { label: "Python", tone: accent }
     - { label: "Bayesian optimization", tone: purple }
@@ -32,9 +28,7 @@
 - title: FlagSync
   eyebrow: "ANALYSIS · SIGNAL PROCESSING"
   summary: >
-    PIV (Particle Image Velocimetry) data analysis and signal processing
-    pipeline. Includes Python scripts for TIFF to PIV conversion, spectrogram
-    analysis, phase analysis, gait identification, and head circle analysis.
+    PIV (Particle Image Velocimetry) data analysis and signal processing pipeline. Includes Python scripts for TIFF to PIV conversion, spectrogram analysis, phase analysis, gait identification, and head circle analysis.
   tags:
     - { label: "Python", tone: accent }
     - { label: "PIV analysis", tone: purple }
@@ -45,12 +39,11 @@
 - title: DataDrivenLearning
   eyebrow: "LEARNING · PHYSICAL SYSTEMS"
   summary: >
-    Data-driven learning methods for physical systems. Currently includes
-    placeholder code and reorganized local work. Will contain machine
-    learning implementations for modeling complex phenomena.
+    Data-driven learning methods for physical systems. Currently includes placeholder code and reorganized local work. Will contain machine learning implementations for modeling complex phenomena.
   tags:
     - { label: "Python", tone: accent }
     - { label: "Machine learning", tone: purple }
     - { label: "Physical systems", tone: orange }
   url: "https://luc-zorrilla.github.io/DataDrivenLearning/"
   cta: "View project"
+
