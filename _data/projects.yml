@@ -44,6 +44,21 @@
     - { label: "Python", tone: accent }
     - { label: "Machine learning", tone: purple }
     - { label: "Physical systems", tone: orange }
-  url: "https://luc-zorrilla.github.io/DataDrivenLearning/"
+  url: "httpsluc-zorrilla.github.io/DataDrivenLearning/"
   cta: "View project"
 
+- title: InformationBottleneck
+  eyebrow: "INFORMATION THEORY · DYNAMICAL SYSTEMS"
+  summary: >
+    Information bottleneck analysis for dynamical systems. Python package with variational IB utilities, exact IB methods, and multiple system models (Lorenz, Stuart-Landau, Kuramoto, etc.). Includes environment configuration via environment.yml and pyproject.toml.
+  tags:
+    - { label: "Python", tone: accent }
+    - { label: "Information bottleneck", tone: purple }
+    - { label: "Dynamical systems", tone: orange }
+  url: "https://luc-zorrilla.github.io/InformationBottleneck/"
+  cta: "Explore IB methods"
+  accent: false
+  stats:
+    - { value: "6", label: "system models" }
+    - { value: "200+", label: "configurations" }
+    - { value: "Python", label: "package" }
