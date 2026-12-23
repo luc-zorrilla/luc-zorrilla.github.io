@@ -44,7 +44,7 @@
     - { label: "Python", tone: accent }
     - { label: "Machine learning", tone: purple }
     - { label: "Physical systems", tone: orange }
-  url: "httpsluc-zorrilla.github.io/DataDrivenLearning/"
+  url: "https://luc-zorrilla.github.io/DataDrivenLearning/"
   cta: "View project"
 
 - title: InformationBottleneck
