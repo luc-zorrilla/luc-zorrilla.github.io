@@ -1,0 +1,28 @@
+[
+  {
+    "key": "zorrilla2026placeholder",
+    "type": "article",
+    "author": "Zorrilla, Luc",
+    "title": "Placeholder Publication Title — Viscoelastic Filament Dynamics",
+    "year": "2026",
+    "venue": "Placeholder Journal",
+    "doi": "10.0000/placeholder.2026.001",
+    "url": "",
+    "pdf": "",
+    "note": "placeholder",
+    "bibtex": "@article{zorrilla2026placeholder,\n  author  = {Zorrilla, Luc},\n  title   = {Placeholder Publication Title — Viscoelastic Filament Dynamics},\n  year    = {2026},\n  journal = {Placeholder Journal},\n  note    = {placeholder},\n  doi     = {10.0000/placeholder.2026.001}\n}"
+  },
+  {
+    "key": "zorrilla2025placeholder",
+    "type": "inproceedings",
+    "author": "Zorrilla, Luc",
+    "title": "Placeholder Conference Paper Title",
+    "year": "2025",
+    "venue": "Placeholder Conference",
+    "doi": "",
+    "url": "https://arxiv.org/abs/0000.00000",
+    "pdf": "",
+    "note": "placeholder",
+    "bibtex": "@inproceedings{zorrilla2025placeholder,\n  author    = {Zorrilla, Luc},\n  title     = {Placeholder Conference Paper Title},\n  year      = {2025},\n  booktitle = {Placeholder Conference},\n  note      = {placeholder},\n  url       = {https://arxiv.org/abs/0000.00000}\n}"
+  }
+]

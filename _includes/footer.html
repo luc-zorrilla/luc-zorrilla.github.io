@@ -1,0 +1,11 @@
+<footer class="site-footer">
+  <div class="rf-shell rf-row">
+    <span>{{ site.title }} · {{ site.description }}</span>
+    <span class="rf-row">
+      {% for link in site.data.links.footer %}
+        <a href="{{ link.url }}" {% if link.external %}target="_blank" rel="noopener"{% endif %}>{{ link.label }}</a>
+      {% endfor %}
+      <a href="{{ '/RheoFlag/' | absolute_url }}">Interactive lab ↗</a>
+    </span>
+  </div>
+</footer>

@@ -1,0 +1,41 @@
+---
+layout: default
+title: Publications
+description: Publications and preprints.
+---
+
+<section class="rf-section rf-grid-bg">
+  <div class="rf-shell">
+    <div class="section-head">
+      <h2>Publications</h2>
+      <p>Generated from <span class="rf-mono">bibliography.bib</span>. Entries below are placeholders.</p>
+    </div>
+
+    {% assign groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+    <div class="pub-list">
+      {% for group in groups %}
+        <p class="pub-year">{{ group.name }}</p>
+        {% for pub in group.items %}
+          <article class="pub-item">
+            <span class="pub-index">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span>
+            <div>
+              <h3>{{ pub.title }}</h3>
+              <p class="pub-authors">{{ pub.author }}</p>
+              <p class="pub-venue">{{ pub.venue }}{% if pub.note %} · <span class="rf-chip rf-chip--orange">{{ pub.note }}</span>{% endif %}</p>
+              <div class="pub-links">
+                {% if pub.doi %}<a class="rf-link" href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">DOI ↗</a>{% endif %}
+                {% if pub.url %}<a class="rf-link" href="{{ pub.url }}" target="_blank" rel="noopener">Preprint ↗</a>{% endif %}
+                {% if pub.pdf %}<a class="rf-link" href="{{ pub.pdf }}" target="_blank" rel="noopener">PDF ↗</a>{% endif %}
+                {% unless pub.doi or pub.url or pub.pdf %}<span class="rf-muted">no links yet</span>{% endunless %}
+                <details>
+                  <summary style="cursor: pointer; color: var(--rf-muted);">BibTeX</summary>
+                  <pre class="rf-mono" style="white-space: pre-wrap; color: var(--rf-text-soft);">{{ pub.bibtex }}</pre>
+                </details>
+              </div>
+            </div>
+          </article>
+        {% endfor %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

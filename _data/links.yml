@@ -1,0 +1,13 @@
+contact:
+  - label: Email
+    url: "mailto:your.email@example.com"
+    note: "placeholder — replace with your address"
+  - label: GitHub
+    url: "https://github.com/luc-zorrilla"
+    external: true
+footer:
+  - label: Email
+    url: "mailto:your.email@example.com"
+  - label: GitHub
+    url: "https://github.com/luc-zorrilla"
+    external: true

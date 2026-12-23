@@ -1,0 +1,17 @@
+<header class="site-header">
+  <nav class="rf-shell site-nav" aria-label="Main navigation">
+    <a class="site-brand" href="{{ '/' | relative_url }}">
+      <span class="rf-dot" aria-hidden="true"></span>
+      {{ site.title }}
+    </a>
+    <ul class="site-links">
+      {% assign nav_items = "Home:/,Projects:/projects/,Publications:/publications/,CV:/cv/" | split: "," %}
+      {% for item in nav_items %}
+        {% assign parts = item | split: ":" %}
+        {% assign href = parts[1] | relative_url %}
+        {% assign href_index = parts[1] | append: "index.html" %}
+        <li><a href="{{ href }}" {% if page.url == parts[1] or page.url == href_index %}aria-current="page"{% endif %}>{{ parts[0] }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+</header>

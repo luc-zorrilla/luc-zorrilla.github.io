@@ -1,0 +1,16 @@
+title: Luc Zorrilla
+description: Computational physics, scientific software, interactive simulation.
+url: https://luc-zorrilla.github.io
+baseurl: ""
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: pretty
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - bibliography.bib
+  - README.md
+  - THEME.md
+  - .gitignore

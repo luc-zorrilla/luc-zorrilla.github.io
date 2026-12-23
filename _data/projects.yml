@@ -1,0 +1,41 @@
+- title: RheoFlag Lab
+  eyebrow: "FLAGSHIP · INTERACTIVE SIMULATION"
+  summary: >
+    Browser-only simulation of a viscoelastic filament: Python physics core
+    compiled to WebAssembly via Pyodide, TypeScript UI, real-time plotting and
+    shareable runs. No backend.
+  tags:
+    - { label: "Python / NumPy / SciPy", tone: accent }
+    - { label: "Pyodide · WebAssembly", tone: purple }
+    - { label: "TypeScript · Vite", tone: orange }
+  url: "https://luc-zorrilla.github.io/RheoFlag/"
+  cta: "Launch interactive lab"
+  accent: true
+  stats:
+    - { value: "200", label: "frames / run" }
+    - { value: "0", label: "server compute" }
+    - { value: "100%", label: "client-side" }
+
+- title: Project placeholder
+  eyebrow: "PLACEHOLDER"
+  summary: >
+    One-sentence description of a second project: the problem, your method,
+    and the outcome. Replace this entry in _data/projects.yml.
+  tags:
+    - { label: "Python", tone: accent }
+    - { label: "Method", tone: purple }
+  url: "https://github.com/luc-zorrilla"
+  cta: "Code"
+  placeholder: true
+
+- title: Project placeholder
+  eyebrow: "PLACEHOLDER"
+  summary: >
+    One-sentence description of a third project. Keep it short — evidence of
+    skills, not a full report. Replace this entry in _data/projects.yml.
+  tags:
+    - { label: "Julia", tone: accent }
+    - { label: "Simulation", tone: orange }
+  url: "https://github.com/luc-zorrilla"
+  cta: "Code"
+  placeholder: true
