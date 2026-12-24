@@ -5,11 +5,11 @@ Visual style: Totem/Ecublens-inspired dark ink + emerald + electric lime, purple
 
 ## Structure
 
-- `_projects/` — one walkthrough per project (Markdown + LaTeX, `/projects/<slug>/`)
+- `_projects/` — one entry per project (`/projects/<slug>/`); RheoFlag is a metadata stub that redirects to its project site, others are full walkthroughs
 - `_layouts/walkthrough.html` — walkthrough shell with TOC, hero actions and prev/next
 - `_includes/media-figure.html` — reusable image/video figure for walkthrough media
 - `assets/css/walkthrough.css`, `assets/js/walkthrough.js` — prose, math, TOC, media gallery and clip playback
-- `assets/media/projects/` — compressed walkthrough clips and figures (RheoFlag media is generated in `RheoFlag/Web/Walkthrough/`)
+- `assets/media/projects/` — compressed walkthrough clips and figures for portfolio-hosted walkthroughs (RheoFlag media lives in the `RheoFlag` repo under `Web/public/walkthrough/`)
 - `assets/css/theme.css` — portable design system reusable by other projects (see `THEME.md`)
 - `assets/css/site.css` — portfolio-specific layout on top of the theme
 - `_data/links.yml` — contact and footer links
@@ -39,4 +39,4 @@ Or with Docker / Actions' `actions/jekyll-build-pages@v1`.
 ## Live URLs
 
 - Portfolio: https://luc-zorrilla.github.io/
-- Interactive lab: https://luc-zorrilla.github.io/RheoFlag/ (separate `RheoFlag` repo, GitHub Actions, no Jekyll)
+- RheoFlag project site (walkthrough + simulation/inference labs): https://luc-zorrilla.github.io/RheoFlag/ (separate `RheoFlag` repo, GitHub Actions, no Jekyll)
