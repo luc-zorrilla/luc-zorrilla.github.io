@@ -1,0 +1,25 @@
+{% if include.src %}
+  <figure class="media-figure{% if include.card %} media-figure--card{% endif %}">
+    {% if include.video %}
+      <video
+        controls
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="{{ include.poster | relative_url }}"
+        data-autoplay
+        aria-label="{{ include.alt | default: include.title | escape }}">
+        <source src="{{ include.src | relative_url }}" type="video/mp4">
+      </video>
+    {% else %}
+      <img src="{{ include.src | relative_url }}" alt="{{ include.alt | default: include.title | escape }}" loading="lazy" decoding="async">
+    {% endif %}
+    {% if include.title or include.caption %}
+      <figcaption>
+        {% if include.title %}<strong>{{ include.title }}</strong>{% endif %}
+        {% if include.caption %}{{ include.caption }}{% endif %}
+      </figcaption>
+    {% endif %}
+  </figure>
+{% endif %}

@@ -1,4 +1,4 @@
-/* Walkthrough pages: build in-page TOC and load GUI embeds on demand. */
+/* Walkthrough pages: build in-page TOC and play visible preset clips. */
 (function () {
   "use strict";
 
@@ -66,34 +66,27 @@
     }
   }
 
-  /* ---- Deferred GUI embeds -------------------------------------------- */
-  document.querySelectorAll("[data-gui-embed]").forEach(function (root) {
-    var button = root.querySelector("[data-gui-load]");
-    var frameHost = root.querySelector("[data-gui-frame]");
-    var src = root.getAttribute("data-src");
-    if (!button || !frameHost || !src) return;
+  /* ---- Visible preset clips ------------------------------------------ */
+  var videos = Array.prototype.slice.call(document.querySelectorAll("video[data-autoplay]"));
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    button.addEventListener("click", function () {
-      if (root.classList.contains("is-loading") || root.classList.contains("is-loaded")) return;
+  if (videos.length && !reduceMotion) {
+    var play = function (video) {
+      var attempt = video.play();
+      if (attempt && attempt.catch) attempt.catch(function () {});
+    };
 
-      root.classList.add("is-loading");
-      button.disabled = true;
-      button.textContent = "Loading simulation…";
+    if ("IntersectionObserver" in window) {
+      var videoObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) play(entry.target);
+          else entry.target.pause();
+        });
+      }, { threshold: 0.35 });
 
-      var iframe = document.createElement("iframe");
-      iframe.src = src;
-      iframe.title = root.getAttribute("data-title") || "Interactive simulation";
-      iframe.className = "gui-embed-iframe";
-      iframe.loading = "lazy";
-      iframe.setAttribute("allow", "fullscreen");
-
-      iframe.addEventListener("load", function () {
-        root.classList.remove("is-loading");
-        root.classList.add("is-loaded");
-        button.hidden = true;
-      });
-
-      frameHost.appendChild(iframe);
-    });
-  });
+      videos.forEach(function (video) { videoObserver.observe(video); });
+    } else {
+      videos.forEach(play);
+    }
+  }
 })();

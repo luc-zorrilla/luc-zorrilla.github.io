@@ -2,12 +2,12 @@
 layout: walkthrough
 title: RheoFlag Lab
 order: 1
-eyebrow: "FLAGSHIP · INTERACTIVE SIMULATION"
-description: "Walkthrough of RheoFlag: the viscoelastic filament model, its forward problem, and parameter inference, with a browser lab you can run in the page."
+eyebrow: "FLAGSHIP · SIMULATION & INFERENCE"
+description: "Walkthrough of RheoFlag: the viscoelastic filament model, forward simulation presets, and parameter inference, illustrated with fresh solver output."
 summary: >
-  Browser-only simulation of a viscoelastic filament: Python physics core compiled to WebAssembly via Pyodide, TypeScript UI, real-time plotting and shareable runs. No backend.
+  Viscoelastic filament simulation and parameter inference in Python/NumPy/SciPy, with a client-side Pyodide lab, desktop inverse application, and reproducible simulation media.
 lede: >
-  A guided tour of the viscoelastic filament model — from the forward mechanics to the inverse problem — with a live simulation you can run in the page.
+  A guided tour of the viscoelastic filament model — from four forward presets to reduced parameter inference — illustrated with clips and figures generated directly from the solver.
 tags:
   - { label: "Python / NumPy / SciPy", tone: accent }
   - { label: "Pyodide · WebAssembly", tone: purple }
@@ -18,9 +18,9 @@ math: true
 featured: true
 accent: true
 stats:
-  - { value: "200", label: "frames / run" }
-  - { value: "0", label: "server compute" }
-  - { value: "100%", label: "client-side" }
+  - { value: "4", label: "forward presets" }
+  - { value: "3", label: "simulation clips" }
+  - { value: "1", label: "inverse recovery" }
 ---
 
 ## The physical system
@@ -47,9 +47,16 @@ $$
 \mathbf{O} = \mathcal{F}\!\left(\mathbf{P}_{\text{int}}, \mathbf{P}_{\text{ext}}\right).
 $$
 
-Static equilibria are found from the equilibrium equations together with a stability check. Dynamic trajectories are obtained by integrating the equations of motion with a BDF solver; the Web lab runs the same solver in the browser.
+Static equilibria are found from the equilibrium equations together with a stability check. Dynamic trajectories are obtained by integrating the equations of motion with a BDF solver; all media below are generated directly from the Python solver used by the Web lab.
 
-{% include gui-embed.html url=page.gui title="Try the forward model" note="Pick a preset — relaxation, steady bend, oscillatory flow, or a viscous filament — to run it locally in your browser. The Python runtime downloads once on first run." %}
+<div class="media-grid">
+{% include media-figure.html card=true video=true src="/assets/media/projects/rheoflag/relaxation.mp4" poster="/assets/media/projects/rheoflag/relaxation.webp" title="Relaxation" caption="No imposed flow. Shared parameters: Sp<sup>4</sup> = 1, τ<sub>b</sub> = τ<sub>s</sub> = 0, N = 10." alt="Animation of the relaxing filament and its tip coordinates." %}
+{% include media-figure.html card=true src="/assets/media/projects/rheoflag/steady-bend.webp" title="Steady bend" caption="Static equilibrium under steady transverse flow (A = 0.1, ω<sub>0</sub> = 0, ψ = π/2), found by root solve with a stability check; tip at (1.97, 8.79)." alt="Steady bent equilibrium shape under transverse flow." %}
+{% include media-figure.html card=true video=true src="/assets/media/projects/rheoflag/oscillatory-flow.mp4" poster="/assets/media/projects/rheoflag/oscillatory-flow.webp" title="Oscillatory flow" caption="Time-periodic transverse flow (A = 0.1, ω<sub>0</sub> = 1, ψ = π/2). Arrows show the instantaneous flow; tip coordinates oscillate in response." alt="Animation of the oscillatory-flow preset with tip coordinates." %}
+{% include media-figure.html card=true video=true src="/assets/media/projects/rheoflag/viscous-filament.mp4" poster="/assets/media/projects/rheoflag/viscous-filament.webp" title="Viscous filament" caption="Same forcing as oscillatory flow, with bending and shear viscosity τ<sub>b</sub> = τ<sub>s</sub> = 1; the viscous terms shift the tip phase and slightly reshape the oscillation." alt="Animation of the viscous-filament preset with tip coordinates." %}
+</div>
+
+<p class="media-note">Tip x is green and tip y is orange in the right-hand chart of each clip. <a href="{{ page.gui }}" target="_blank" rel="noopener">Open the full interactive lab ↗</a> to change all parameters.</p>
 
 ## Inverse problem
 
@@ -61,7 +68,9 @@ $$
 C(\mathbf{P}) = \left\| \mathcal{F}(\mathbf{P}) - \mathbf{O}_{\text{obs}} \right\|^{2}.
 $$
 
-The workflow pre-computes model libraries across parameter grids, then runs multi-pass optimisation with checkpointing and parallel execution. A reduced tip model is used to test focused hypotheses before full-system inference. The current inverse interface is a desktop PySide6 application; a browser inverse lab is planned.
+{% include media-figure.html src="/assets/media/projects/rheoflag/inverse-recovery.webp" title="Reduced inference on the steady-bend equilibrium" caption="Observed data at Sp<sup>4</sup> = 1 (white) versus the initial guess Sp<sup>4</sup> = 0.25 (purple) and the inferred fit Sp<sup>4</sup> = 0.99985 (green), with the cost landscape over a log-spaced grid. L-BFGS-B recovers the true value in 8 iterations and 18 model evaluations (relative error 0.015%)." alt="Two-panel figure showing equilibrium shapes and a cost landscape for observed, initial and inferred Sp4 values." %}
+
+The workflow pre-computes model libraries across parameter grids, then runs multi-pass optimisation with checkpointing and parallel execution. A reduced tip model is used to test focused hypotheses before full-system inference. The figure above is a fresh one-parameter reduced run; the current inverse interface is a desktop PySide6 application, and a browser inverse lab is planned.
 
 ## Under the hood
 

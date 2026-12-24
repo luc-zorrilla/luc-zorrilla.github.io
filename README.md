@@ -6,9 +6,10 @@ Visual style: Totem/Ecublens-inspired dark ink + emerald + electric lime, purple
 ## Structure
 
 - `_projects/` — one walkthrough per project (Markdown + LaTeX, `/projects/<slug>/`)
-- `_layouts/walkthrough.html` — walkthrough shell with TOC, GUI embed and prev/next
-- `_includes/gui-embed.html` — deferred inline GUI embed (`?embed=1` preset view)
-- `assets/css/walkthrough.css`, `assets/js/walkthrough.js` — prose, math, TOC, embed loader
+- `_layouts/walkthrough.html` — walkthrough shell with TOC, hero actions and prev/next
+- `_includes/media-figure.html` — reusable image/video figure for walkthrough media
+- `assets/css/walkthrough.css`, `assets/js/walkthrough.js` — prose, math, TOC, media gallery and clip playback
+- `assets/media/projects/` — compressed walkthrough clips and figures (RheoFlag media is generated in `RheoFlag/Web/Walkthrough/`)
 - `assets/css/theme.css` — portable design system reusable by other projects (see `THEME.md`)
 - `assets/css/site.css` — portfolio-specific layout on top of the theme
 - `_data/links.yml` — contact and footer links
