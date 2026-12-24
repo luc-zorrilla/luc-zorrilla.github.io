@@ -1,0 +1,22 @@
+---
+layout: walkthrough
+title: DataDrivenLearning
+order: 4
+eyebrow: "LEARNING · PHYSICAL SYSTEMS"
+description: "Data-driven learning methods for physical systems."
+summary: >
+  Data-driven learning methods for physical systems. A work-in-progress project exploring machine-learning approaches for modelling complex phenomena.
+tags:
+  - { label: "Python", tone: accent }
+  - { label: "Machine learning", tone: purple }
+  - { label: "Physical systems", tone: orange }
+repo: "https://github.com/luc-zorrilla/DataDrivenLearning"
+---
+
+## Overview
+
+This project is an ongoing exploration of data-driven learning methods for physical systems — combining simulation data, dynamical-systems structure, and machine-learning models.
+
+## Status
+
+Work in progress. Code, experiments, and figures will be added as the project develops.

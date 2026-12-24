@@ -5,7 +5,18 @@ baseurl: ""
 markdown: kramdown
 kramdown:
   input: GFM
+  math_engine: mathjax
 permalink: pretty
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: walkthrough
 exclude:
   - Gemfile
   - Gemfile.lock

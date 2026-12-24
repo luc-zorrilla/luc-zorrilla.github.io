@@ -5,9 +5,12 @@ Visual style: Totem/Ecublens-inspired dark ink + emerald + electric lime, purple
 
 ## Structure
 
+- `_projects/` — one walkthrough per project (Markdown + LaTeX, `/projects/<slug>/`)
+- `_layouts/walkthrough.html` — walkthrough shell with TOC, GUI embed and prev/next
+- `_includes/gui-embed.html` — deferred inline GUI embed (`?embed=1` preset view)
+- `assets/css/walkthrough.css`, `assets/js/walkthrough.js` — prose, math, TOC, embed loader
 - `assets/css/theme.css` — portable design system reusable by other projects (see `THEME.md`)
 - `assets/css/site.css` — portfolio-specific layout on top of the theme
-- `_data/projects.yml` — project cards
 - `_data/links.yml` — contact and footer links
 - `bibliography.bib` — single source of truth for publications
 - `scripts/build_publications.py` — stdlib-only BibTeX → `_data/publications.json`
@@ -27,7 +30,7 @@ Or with Docker / Actions' `actions/jekyll-build-pages@v1`.
 ## Replace placeholders
 
 1. `_data/links.yml`: email and any other contact links.
-2. `_data/projects.yml`: replace the two placeholder project entries.
+2. `_projects/*.md`: edit walkthrough metadata and content (RheoFlag is the template).
 3. `bibliography.bib`: real publications, then `python3 scripts/build_publications.py` and commit `_data/publications.json`.
 4. `assets/cv/CV.pdf`: your actual CV.
 5. `cv.md` and `index.md`: real experience/education and positioning line.

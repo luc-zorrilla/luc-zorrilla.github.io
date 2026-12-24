@@ -107,6 +107,8 @@ body { margin: 0; }
   gap: 1.15rem;
 }
 .card-title { font-size: 1.2rem; margin-bottom: 0.5rem; }
+.card-title a, .featured-title-link { color: inherit; }
+.card-title a:hover, .featured-title-link:hover { color: var(--rf-accent); text-decoration: none; }
 .card-desc { color: var(--rf-text-soft); font-size: 0.93rem; margin: 0 0 1rem; }
 .card-meta { display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
 .card-foot { display: flex; gap: 0.8rem; align-items: center; flex-wrap: wrap; margin-top: auto; }

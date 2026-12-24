@@ -1,0 +1,72 @@
+---
+layout: default
+---
+<article class="walkthrough">
+  <header class="walkthrough-hero rf-grid-bg">
+    <div class="rf-shell">
+      <p class="rf-eyebrow">{{ page.eyebrow }}</p>
+      <h1>{{ page.title }}</h1>
+      {% if page.lede %}
+        <p class="walkthrough-lede">{{ page.lede | strip }}</p>
+      {% elsif page.summary %}
+        <p class="walkthrough-lede">{{ page.summary | strip }}</p>
+      {% endif %}
+      {% if page.tags %}
+        <div class="card-meta">
+          {% for tag in page.tags %}
+            <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}">{{ tag.label }}</span>
+          {% endfor %}
+        </div>
+      {% endif %}
+      <div class="rf-row walkthrough-actions">
+        {% if page.gui %}
+          <a class="rf-btn rf-btn--primary" href="{{ page.gui }}" target="_blank" rel="noopener">Launch interactive lab ↗</a>
+        {% endif %}
+        {% if page.repo %}
+          <a class="rf-btn" href="{{ page.repo }}" target="_blank" rel="noopener">Source code ↗</a>
+        {% endif %}
+        <a class="rf-btn" href="{{ '/projects/' | relative_url }}">← All projects</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="rf-shell walkthrough-shell">
+    <aside class="walkthrough-toc" aria-label="On this page">
+      <p class="rf-eyebrow">On this page</p>
+      <nav class="walkthrough-toc-nav" data-walkthrough-toc></nav>
+    </aside>
+    <div class="walkthrough-body" data-walkthrough-body>
+      {{ content }}
+    </div>
+  </div>
+
+  {% assign projects = site.projects | sort: "order" %}
+  {% assign current_index = nil %}
+  {% for project in projects %}
+    {% if project.url == page.url %}
+      {% assign current_index = forloop.index0 %}
+    {% endif %}
+  {% endfor %}
+  {% if current_index != nil %}
+    <nav class="rf-shell walkthrough-pager" aria-label="Project navigation">
+      {% assign prev_index = current_index | minus: 1 %}
+      {% assign next_index = current_index | plus: 1 %}
+      {% if prev_index >= 0 %}
+        {% assign prev_project = projects[prev_index] %}
+        <a class="walkthrough-pager-link walkthrough-pager-link--prev" href="{{ prev_project.url | relative_url }}">
+          <span class="rf-eyebrow">← Previous</span>
+          <strong>{{ prev_project.title }}</strong>
+        </a>
+      {% else %}
+        <span></span>
+      {% endif %}
+      {% if next_index < projects.size %}
+        {% assign next_project = projects[next_index] %}
+        <a class="walkthrough-pager-link walkthrough-pager-link--next" href="{{ next_project.url | relative_url }}">
+          <span class="rf-eyebrow">Next →</span>
+          <strong>{{ next_project.title }}</strong>
+        </a>
+      {% endif %}
+    </nav>
+  {% endif %}
+</article>

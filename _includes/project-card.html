@@ -1,0 +1,17 @@
+{% assign project = include.project %}
+<article class="rf-card {% if project.accent %}rf-card--glow{% else %}rf-card--accent-bar{% endif %}">
+  <p class="rf-eyebrow">{{ project.eyebrow }}</p>
+  <h3 class="card-title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+  <p class="card-desc">{{ project.summary | strip }}</p>
+  <div class="card-meta">
+    {% for tag in project.tags %}
+      <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}">{{ tag.label }}</span>
+    {% endfor %}
+  </div>
+  <div class="card-foot">
+    <a class="rf-btn rf-btn--small {% if project.accent %}rf-btn--primary{% endif %}" href="{{ project.url | relative_url }}">Read walkthrough →</a>
+    {% if project.gui %}
+      <a class="rf-btn rf-btn--small" href="{{ project.gui }}" target="_blank" rel="noopener">Launch live lab ↗</a>
+    {% endif %}
+  </div>
+</article>

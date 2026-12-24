@@ -11,7 +11,8 @@ description: Computational physics, scientific software, and interactive simulat
     <p class="pitch">I model complex fluids and build scientific software that turns physics into interactive, browser-ready tools.</p>
     <p class="status-line"><span class="rf-dot" aria-hidden="true"></span> Open to roles in simulation, scientific computing, and research engineering.</p>
     <div class="actions">
-      <a class="rf-btn rf-btn--primary" href="https://luc-zorrilla.github.io/RheoFlag/" target="_blank" rel="noopener">Launch RheoFlag Lab ↗</a>
+      <a class="rf-btn rf-btn--primary" href="{{ '/projects/rheoflag/' | relative_url }}">Explore the RheoFlag walkthrough →</a>
+      <a class="rf-btn" href="{{ '/RheoFlag/' | relative_url }}" target="_blank" rel="noopener">Launch RheoFlag Lab ↗</a>
       <a class="rf-btn" href="{{ '/cv/' | relative_url }}">CV</a>
       <a class="rf-btn" href="{{ '/projects/' | relative_url }}">Projects</a>
     </div>
@@ -24,22 +25,26 @@ description: Computational physics, scientific software, and interactive simulat
   </div>
 </section>
 
+{% assign projects = site.projects | sort: "order" %}
+{% assign flagship = projects | where: "featured", true | first %}
+
 <section class="rf-section">
   <div class="rf-shell">
     <div class="section-head">
       <h2>Selected work</h2>
-      <p>One live demo. More to come.</p>
+      <p>Walkthroughs and live simulations.</p>
     </div>
 
-    {% assign flagship = site.data.projects | first %}
     <article class="rf-card rf-card--glow featured">
       <div>
         <p class="rf-eyebrow">{{ flagship.eyebrow }}</p>
-        <h3>{{ flagship.title }}</h3>
-        <p>{{ flagship.summary }}</p>
+        <h3><a class="featured-title-link" href="{{ flagship.url | relative_url }}">{{ flagship.title }}</a></h3>
+        <p>{{ flagship.summary | strip }}</p>
         <div class="rf-row">
-          <a class="rf-btn rf-btn--primary" href="{{ flagship.url }}" target="_blank" rel="noopener">{{ flagship.cta }} ↗</a>
-          <a class="rf-btn rf-btn--small" href="{{ '/projects/rheoflag/' | relative_url }}">Details</a>
+          <a class="rf-btn rf-btn--primary" href="{{ flagship.url | relative_url }}">Read the walkthrough →</a>
+          {% if flagship.gui %}
+            <a class="rf-btn" href="{{ flagship.gui }}" target="_blank" rel="noopener">Launch live lab ↗</a>
+          {% endif %}
         </div>
       </div>
       <div class="stat-row">
@@ -48,6 +53,22 @@ description: Computational physics, scientific software, and interactive simulat
         {% endfor %}
       </div>
     </article>
+  </div>
+</section>
+
+<section class="rf-section" style="padding-top: 0;">
+  <div class="rf-shell">
+    <div class="section-head">
+      <h2>More projects</h2>
+      <p><a class="rf-link" href="{{ '/projects/' | relative_url }}">All projects →</a></p>
+    </div>
+    <div class="card-grid">
+      {% for project in projects %}
+        {% unless project.url == flagship.url %}
+          {% include project-card.html project=project %}
+        {% endunless %}
+      {% endfor %}
+    </div>
   </div>
 </section>
 
