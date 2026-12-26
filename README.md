@@ -31,7 +31,7 @@ Or with Docker / Actions' `actions/jekyll-build-pages@v1`.
 ## Replace placeholders
 
 1. `_data/links.yml`: contact and footer links (email and social profiles set; adjust as needed).
-2. `index.md`: placeholder hero/About/Now copy and the SVG placeholder images in `assets/media/`.
+2. `index.md`: placeholder hero/About copy and the SVG placeholder images in `assets/media/`.
 3. `_projects/*.md`: placeholder personal sentences and copy (RheoFlag metadata is live).
 4. `assets/cv/CV.pdf` and `cv.md`: real CV.
 5. `bibliography.bib`: publications are populated from ORCID, with a placeholder incoming RheoFlag entry — replace that entry when details are available, then run `python3 scripts/build_publications.py` and commit `_data/publications.json`.
