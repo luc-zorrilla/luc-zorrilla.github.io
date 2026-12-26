@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative viscoelastic filament simulation</title>
+  <desc id="desc">Placeholder scientific illustration of glowing undulating filaments on a dark dotted background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07101d"/>
+      <stop offset="0.55" stop-color="#081827"/>
+      <stop offset="1" stop-color="#0a1f1a"/>
+    </linearGradient>
+    <radialGradient id="emeraldGlow" cx="0.2" cy="0.35" r="0.65">
+      <stop offset="0" stop-color="#05df72" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#05df72" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="0.86" cy="0.7" r="0.55">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="filamentA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#05df72"/>
+      <stop offset="0.55" stop-color="#a3e635"/>
+      <stop offset="1" stop-color="#05df72"/>
+    </linearGradient>
+    <linearGradient id="filamentB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="0.5" stop-color="#05df72"/>
+      <stop offset="1" stop-color="#a3e635"/>
+    </linearGradient>
+    <linearGradient id="filamentC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a3e635" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#f8fafc" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#05df72" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ffffff" fill-opacity="0.14"/>
+    </pattern>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="tinyGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.045"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+  <rect width="1200" height="900" fill="url(#emeraldGlow)"/>
+  <rect width="1200" height="900" fill="url(#violetGlow)"/>
+
+  <!-- ambient flow field -->
+  <g fill="none" stroke-linecap="round" opacity="0.55">
+    <path d="M-60 250 C 160 150, 320 390, 540 260 S 880 130, 1260 255" stroke="#05df72" stroke-width="26" opacity="0.18" filter="url(#softGlow)"/>
+    <path d="M-60 700 C 180 610, 400 760, 620 610 S 980 450, 1260 610" stroke="#8b5cf6" stroke-width="24" opacity="0.18" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- primary filaments -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-90 620 C 110 430, 280 760, 460 540 S 760 245, 1290 430" stroke="#05df72" stroke-width="34" opacity="0.22" filter="url(#softGlow)"/>
+    <path d="M-90 620 C 110 430, 280 760, 460 540 S 760 245, 1290 430" stroke="url(#filamentA)" stroke-width="7.5" filter="url(#tinyGlow)"/>
+    <path d="M-90 620 C 110 430, 280 760, 460 540 S 760 245, 1290 430" stroke="#ecfdf5" stroke-width="2.2" opacity="0.85"/>
+
+    <path d="M-80 260 C 170 380, 300 130, 540 310 S 880 520, 1290 235" stroke="#a3e635" stroke-width="28" opacity="0.18" filter="url(#softGlow)"/>
+    <path d="M-80 260 C 170 380, 300 130, 540 310 S 880 520, 1290 235" stroke="url(#filamentB)" stroke-width="5.5" filter="url(#tinyGlow)" opacity="0.9"/>
+    <path d="M-80 260 C 170 380, 300 130, 540 310 S 880 520, 1290 235" stroke="#f7fee7" stroke-width="1.5" opacity="0.65"/>
+
+    <path d="M-100 790 C 150 720, 320 850, 520 745 S 860 670, 1290 805" stroke="#05df72" stroke-width="22" opacity="0.16" filter="url(#softGlow)"/>
+    <path d="M-100 790 C 150 720, 320 850, 520 745 S 860 670, 1290 805" stroke="url(#filamentC)" stroke-width="4.5" opacity="0.82"/>
+
+    <!-- slimmer companion filaments -->
+    <path d="M-80 510 C 140 600, 340 470, 520 610 S 820 760, 1280 610" stroke="#05df72" stroke-width="3" opacity="0.48" stroke-dasharray="3 13"/>
+    <path d="M-70 160 C 190 90, 360 290, 590 175 S 920 75, 1280 165" stroke="#a3e635" stroke-width="2.4" opacity="0.35" stroke-dasharray="2 12"/>
+    <path d="M-60 410 C 170 300, 330 490, 580 400 S 910 320, 1270 435" stroke="#8b5cf6" stroke-width="2" opacity="0.42"/>
+  </g>
+
+  <!-- beads / nodes -->
+  <g filter="url(#tinyGlow)">
+    <circle cx="460" cy="540" r="5" fill="#f7fee7"/>
+    <circle cx="630" cy="440" r="4" fill="#a3e635"/>
+    <circle cx="808" cy="392" r="5.5" fill="#05df72"/>
+    <circle cx="540" cy="310" r="4" fill="#c4b5fd"/>
+    <circle cx="228" cy="291" r="4.5" fill="#a3e635"/>
+    <circle cx="842" cy="476" r="4" fill="#8b5cf6"/>
+  </g>
+  <g fill="#ecfdf5" opacity="0.35">
+    <circle cx="152" cy="574" r="2"/>
+    <circle cx="318" cy="500" r="2.2"/>
+    <circle cx="712" cy="326" r="1.8"/>
+    <circle cx="1010" cy="358" r="2"/>
+    <circle cx="1088" cy="676" r="1.8"/>
+    <circle cx="386" cy="786" r="1.7"/>
+    <circle cx="652" cy="690" r="2.1"/>
+    <circle cx="932" cy="737" r="1.9"/>
+  </g>
+
+  <!-- subtle vignette and grain -->
+  <rect width="1200" height="900" fill="url(#bg)" opacity="0.28"/>
+  <rect width="1200" height="900" filter="url(#grain)" opacity="0.7"/>
+</svg>

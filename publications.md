@@ -8,7 +8,7 @@ description: Publications and preprints.
   <div class="rf-shell">
     <div class="section-head">
       <h2>Publications</h2>
-      <p>Generated from <span class="rf-mono">bibliography.bib</span>. Entries below are placeholders.</p>
+      <p>Generated from <span class="rf-mono">bibliography.bib</span>.</p>
     </div>
 
     {% assign groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}

@@ -1,11 +1,12 @@
 ---
 layout: redirect
-title: RheoFlag Lab
+title: RheoFlag
+hero_title: "Rheology of Viscoelastic filaments"
 order: 1
-eyebrow: "FLAGSHIP · SIMULATION & INFERENCE"
-description: "RheoFlag Lab: client-side viscoelastic filament simulation and parameter inference walkthrough, hosted on the project site."
+eyebrow: "SIMULATION & INFERENCE"
+description: "RheoFlag: client-side viscoelastic filament simulation and parameter inference walkthrough, hosted on the project site."
 summary: >
-  Viscoelastic filament simulation and parameter inference in Python/NumPy/SciPy, with a client-side Pyodide lab, desktop inverse application, and reproducible simulation media.
+  Viscoelastic filament simulation and parameter inference in Python/NumPy/SciPy, with a client-side Pyodide GUI, desktop forward/inverse application, and reproducible media. Soon under scientific review.
 tags:
   - { label: "Python / NumPy / SciPy", tone: accent }
   - { label: "Pyodide · WebAssembly", tone: purple }
@@ -17,7 +18,6 @@ redirect_to: "https://luc-zorrilla.github.io/RheoFlag/"
 featured: true
 accent: true
 stats:
-  - { value: "4", label: "forward presets" }
-  - { value: "3", label: "simulation clips" }
-  - { value: "1", label: "inverse recovery" }
+  - { value: "2", label: "desktop apps" }
+  - { value: "2", label: "web apps" }
 ---

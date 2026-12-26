@@ -5,7 +5,7 @@ order: 5
 eyebrow: "INFORMATION THEORY · DYNAMICAL SYSTEMS"
 description: "Exact and variational information bottleneck analysis of dynamical systems."
 summary: >
-  Information bottleneck analysis for dynamical systems: exact IB utilities, variational IB building blocks, and system models spanning Lorenz, Stuart-Landau, Kuramoto, and more.
+  Information bottleneck analysis for dynamical systems: exact IB utilities, variational IB building blocks, and system models spanning Lorenz, Stuart-Landau, Kuramoto, and more. I built it as a compact toolkit for comparing exact and variational bottlenecks across the dynamical systems I care about.
 tags:
   - { label: "Python", tone: accent }
   - { label: "Information bottleneck", tone: purple }

@@ -9,7 +9,7 @@ Visual style: Totem/Ecublens-inspired dark ink + emerald + electric lime, purple
 - `_layouts/walkthrough.html` — walkthrough shell with TOC, hero actions and prev/next
 - `_includes/media-figure.html` — reusable image/video figure for walkthrough media
 - `assets/css/walkthrough.css`, `assets/js/walkthrough.js` — prose, math, TOC, media gallery and clip playback
-- `assets/media/projects/` — compressed walkthrough clips and figures for portfolio-hosted walkthroughs (RheoFlag media lives in the `RheoFlag` repo under `Web/public/walkthrough/`)
+- `assets/media/` — placeholder simulation preview and About illustration (RheoFlag walkthrough media lives in the `RheoFlag` repo under `Web/public/walkthrough/`)
 - `assets/css/theme.css` — portable design system reusable by other projects (see `THEME.md`)
 - `assets/css/site.css` — portfolio-specific layout on top of the theme
 - `_data/links.yml` — contact and footer links
@@ -30,11 +30,11 @@ Or with Docker / Actions' `actions/jekyll-build-pages@v1`.
 
 ## Replace placeholders
 
-1. `_data/links.yml`: email and any other contact links.
-2. `_projects/*.md`: edit walkthrough metadata and content (RheoFlag is the template).
-3. `bibliography.bib`: real publications, then `python3 scripts/build_publications.py` and commit `_data/publications.json`.
-4. `assets/cv/CV.pdf`: your actual CV.
-5. `cv.md` and `index.md`: real experience/education and positioning line.
+1. `_data/links.yml`: contact and footer links (email and social profiles set; adjust as needed).
+2. `index.md`: placeholder hero/About/Now copy and the SVG placeholder images in `assets/media/`.
+3. `_projects/*.md`: placeholder personal sentences and copy (RheoFlag metadata is live).
+4. `assets/cv/CV.pdf` and `cv.md`: real CV.
+5. `bibliography.bib`: publications are populated from ORCID, with a placeholder incoming RheoFlag entry — replace that entry when details are available, then run `python3 scripts/build_publications.py` and commit `_data/publications.json`.
 
 ## Live URLs
 

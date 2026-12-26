@@ -1,28 +1,41 @@
 [
   {
-    "key": "zorrilla2026placeholder",
-    "type": "article",
+    "key": "zorrilla2026rheoflag",
+    "type": "unpublished",
     "author": "Zorrilla, Luc",
-    "title": "Placeholder Publication Title — Viscoelastic Filament Dynamics",
+    "title": "RheoFlag: Viscoelastic Filament Simulation and Parameter Inference",
     "year": "2026",
-    "venue": "Placeholder Journal",
-    "doi": "10.0000/placeholder.2026.001",
+    "venue": "",
+    "doi": "",
     "url": "",
     "pdf": "",
-    "note": "placeholder",
-    "bibtex": "@article{zorrilla2026placeholder,\n  author  = {Zorrilla, Luc},\n  title   = {Placeholder Publication Title — Viscoelastic Filament Dynamics},\n  year    = {2026},\n  journal = {Placeholder Journal},\n  note    = {placeholder},\n  doi     = {10.0000/placeholder.2026.001}\n}"
+    "note": "Incoming",
+    "bibtex": "@unpublished{zorrilla2026rheoflag,\n  author = {Zorrilla, Luc},\n  title  = {RheoFlag: Viscoelastic Filament Simulation and Parameter Inference},\n  year   = {2026},\n  note   = {Incoming}\n}"
   },
   {
-    "key": "zorrilla2025placeholder",
-    "type": "inproceedings",
-    "author": "Zorrilla, Luc",
-    "title": "Placeholder Conference Paper Title",
+    "key": "zorrilla2025hydrodynamics",
+    "type": "article",
+    "author": "Zorrilla, Luc and Allard, Antoine and Desai, Krish and Polin, Marco",
+    "title": "Role of Hydrodynamics in the Synchronization of Chlamydomonas Flagella",
     "year": "2025",
-    "venue": "Placeholder Conference",
-    "doi": "",
-    "url": "https://arxiv.org/abs/0000.00000",
+    "venue": "Physical Review Letters",
+    "doi": "10.1103/zjr8-3tyj",
+    "url": "",
     "pdf": "",
-    "note": "placeholder",
-    "bibtex": "@inproceedings{zorrilla2025placeholder,\n  author    = {Zorrilla, Luc},\n  title     = {Placeholder Conference Paper Title},\n  year      = {2025},\n  booktitle = {Placeholder Conference},\n  note      = {placeholder},\n  url       = {https://arxiv.org/abs/0000.00000}\n}"
+    "note": "",
+    "bibtex": "@article{zorrilla2025hydrodynamics,\n  author  = {Zorrilla, Luc and Allard, Antoine and Desai, Krish and Polin, Marco},\n  title   = {Role of Hydrodynamics in the Synchronization of Chlamydomonas Flagella},\n  year    = {2025},\n  journal = {Physical Review Letters},\n  volume  = {135},\n  number  = {21},\n  pages   = {218402},\n  doi     = {10.1103/zjr8-3tyj}\n}"
+  },
+  {
+    "key": "metra2021temperature",
+    "type": "article",
+    "author": "Metra, Matteo and Zorrilla, Luc and Zani, Maurizio and Puppin, Ezio and Biscari, Paolo",
+    "title": "Temperature-dependent criticality in random 2D Ising models",
+    "year": "2021",
+    "venue": "The European Physical Journal Plus",
+    "doi": "10.1140/epjp/s13360-021-01939-2",
+    "url": "",
+    "pdf": "",
+    "note": "",
+    "bibtex": "@article{metra2021temperature,\n  author  = {Metra, Matteo and Zorrilla, Luc and Zani, Maurizio and Puppin, Ezio and Biscari, Paolo},\n  title   = {Temperature-dependent criticality in random 2D Ising models},\n  year    = {2021},\n  journal = {The European Physical Journal Plus},\n  volume  = {136},\n  number  = {9},\n  pages   = {939},\n  doi     = {10.1140/epjp/s13360-021-01939-2}\n}"
   }
 ]

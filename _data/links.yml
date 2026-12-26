@@ -1,13 +1,24 @@
 contact:
   - label: Email
-    url: "mailto:your.email@example.com"
-    note: "placeholder — replace with your address"
+    url: "mailto:luc.zorrilla@epfl.ch"
   - label: GitHub
     url: "https://github.com/luc-zorrilla"
     external: true
+  - label: LinkedIn
+    url: "https://www.linkedin.com/in/luc-zorrilla/"
+    external: true
+  - label: ORCID
+    url: "https://orcid.org/0009-0000-2341-7587"
+    external: true
 footer:
   - label: Email
-    url: "mailto:your.email@example.com"
+    url: "mailto:luc.zorrilla@epfl.ch"
   - label: GitHub
     url: "https://github.com/luc-zorrilla"
+    external: true
+  - label: LinkedIn
+    url: "https://www.linkedin.com/in/luc-zorrilla/"
+    external: true
+  - label: ORCID
+    url: "https://orcid.org/0009-0000-2341-7587"
     external: true

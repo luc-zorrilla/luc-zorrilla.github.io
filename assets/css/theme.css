@@ -83,8 +83,8 @@
   color: var(--rf-text);
 }
 
-.rf-root a { color: var(--rf-accent); text-decoration: none; }
-.rf-root a:hover { text-decoration: underline; text-underline-offset: 3px; }
+:where(.rf-root) a { color: var(--rf-accent); text-decoration: none; }
+:where(.rf-root) a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .rf-root :focus-visible {
   outline: 2px solid var(--rf-accent);
   outline-offset: 3px;
