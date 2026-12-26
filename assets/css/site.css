@@ -260,9 +260,13 @@ body { margin: 0; }
 
 /* About ------------------------------------------------------------------ */
 .about-section {
-  background: linear-gradient(180deg, #edf2e8 0%, #e4ecdf 100%);
-  border-block: 1px solid #0d38221c;
+  background:
+    linear-gradient(180deg, #080c19 0%, rgba(8, 12, 25, 0) clamp(3rem, 7vw, 5rem)),
+    linear-gradient(0deg, #080c19 0%, rgba(8, 12, 25, 0) clamp(3rem, 7vw, 5rem)),
+    linear-gradient(180deg, #edf2e8 0%, #e4ecdf 100%);
+  border-block: 0;
   color: #3f4d46;
+  padding-block: clamp(4.5rem, 8vw, 6rem);
 }
 .about-section h2 {
   color: #13231c;

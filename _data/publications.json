@@ -20,10 +20,10 @@
     "year": "2025",
     "venue": "Physical Review Letters",
     "doi": "10.1103/zjr8-3tyj",
-    "url": "",
+    "url": "https://arxiv.org/abs/2504.02680",
     "pdf": "",
     "note": "",
-    "bibtex": "@article{zorrilla2025hydrodynamics,\n  author  = {Zorrilla, Luc and Allard, Antoine and Desai, Krish and Polin, Marco},\n  title   = {Role of Hydrodynamics in the Synchronization of Chlamydomonas Flagella},\n  year    = {2025},\n  journal = {Physical Review Letters},\n  volume  = {135},\n  number  = {21},\n  pages   = {218402},\n  doi     = {10.1103/zjr8-3tyj}\n}"
+    "bibtex": "@article{zorrilla2025hydrodynamics,\n  author  = {Zorrilla, Luc and Allard, Antoine and Desai, Krish and Polin, Marco},\n  title   = {Role of Hydrodynamics in the Synchronization of Chlamydomonas Flagella},\n  year    = {2025},\n  journal = {Physical Review Letters},\n  volume  = {135},\n  number  = {21},\n  pages   = {218402},\n  doi     = {10.1103/zjr8-3tyj},\n  url     = {https://arxiv.org/abs/2504.02680}\n}"
   },
   {
     "key": "metra2021temperature",
@@ -33,9 +33,9 @@
     "year": "2021",
     "venue": "The European Physical Journal Plus",
     "doi": "10.1140/epjp/s13360-021-01939-2",
-    "url": "",
+    "url": "https://arxiv.org/abs/2108.13725",
     "pdf": "",
     "note": "",
-    "bibtex": "@article{metra2021temperature,\n  author  = {Metra, Matteo and Zorrilla, Luc and Zani, Maurizio and Puppin, Ezio and Biscari, Paolo},\n  title   = {Temperature-dependent criticality in random 2D Ising models},\n  year    = {2021},\n  journal = {The European Physical Journal Plus},\n  volume  = {136},\n  number  = {9},\n  pages   = {939},\n  doi     = {10.1140/epjp/s13360-021-01939-2}\n}"
+    "bibtex": "@article{metra2021temperature,\n  author  = {Metra, Matteo and Zorrilla, Luc and Zani, Maurizio and Puppin, Ezio and Biscari, Paolo},\n  title   = {Temperature-dependent criticality in random 2D Ising models},\n  year    = {2021},\n  journal = {The European Physical Journal Plus},\n  volume  = {136},\n  number  = {9},\n  pages   = {939},\n  doi     = {10.1140/epjp/s13360-021-01939-2},\n  url     = {https://arxiv.org/abs/2108.13725}\n}"
   }
 ]
