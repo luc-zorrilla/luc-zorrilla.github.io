@@ -429,7 +429,19 @@ body { margin: 0; }
   color: var(--rf-muted);
   font-size: 0.85rem;
 }
-.site-footer .rf-row { justify-content: space-between; gap: 1rem; }
+.site-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+.site-footer-links {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+}
 .site-footer-label {
   font-family: var(--rf-font-mono);
   font-size: 0.72rem;
@@ -437,6 +449,7 @@ body { margin: 0; }
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--rf-muted);
+  line-height: inherit;
 }
 .site-footer a { color: var(--rf-text-soft); }
 .site-footer a:hover { color: var(--rf-accent); }
