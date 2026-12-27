@@ -67,10 +67,6 @@ description: Computational physics, scientific software, data science, and inter
       </figure>
     </article>
 
-    <div class="selected-work-actions">
-      <a class="rf-btn rf-btn--small" href="{{ '/projects/' | relative_url }}">Other projects →</a>
-      <a class="rf-btn rf-btn--small" href="{{ '/cv/' | relative_url }}">CV</a>
-    </div>
   </div>
 </section>
 
