@@ -1,6 +1,6 @@
 # Portfolio (`luc-zorrilla.github.io`)
 
-Minimal, skills-first Jekyll portfolio deployed to GitHub Pages via GitHub Actions.
+Minimal, skills-first Jekyll portfolio deployed to GitHub Pages via its built-in Jekyll build.
 Visual style: Totem/Ecublens-inspired dark ink + emerald + electric lime, purple and orange accents.
 
 ## Structure
@@ -16,7 +16,6 @@ Visual style: Totem/Ecublens-inspired dark ink + emerald + electric lime, purple
 - `bibliography.bib` — single source of truth for publications
 - `scripts/build_publications.py` — stdlib-only BibTeX → `_data/publications.json`
 - `assets/cv/CV.pdf` — downloadable CV placeholder
-- `.github/workflows/pages.yml` — generate publications, Jekyll build, Pages deploy
 
 ## Local build
 
@@ -26,7 +25,7 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Or with Docker / Actions' `actions/jekyll-build-pages@v1`.
+Or with `jekyll/jekyll` in Docker.
 
 ## Replace placeholders
 
