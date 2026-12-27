@@ -22,8 +22,8 @@
     "doi": "10.1103/zjr8-3tyj",
     "url": "https://arxiv.org/abs/2504.02680",
     "pdf": "",
-    "note": "",
-    "bibtex": "@article{zorrilla2025hydrodynamics,\n  author  = {Zorrilla, Luc and Allard, Antoine and Desai, Krish and Polin, Marco},\n  title   = {Role of Hydrodynamics in the Synchronization of Chlamydomonas Flagella},\n  year    = {2025},\n  journal = {Physical Review Letters},\n  volume  = {135},\n  number  = {21},\n  pages   = {218402},\n  doi     = {10.1103/zjr8-3tyj},\n  url     = {https://arxiv.org/abs/2504.02680}\n}"
+    "note": "Editors' Suggestion",
+    "bibtex": "@article{zorrilla2025hydrodynamics,\n  author  = {Zorrilla, Luc and Allard, Antoine and Desai, Krish and Polin, Marco},\n  title   = {Role of Hydrodynamics in the Synchronization of Chlamydomonas Flagella},\n  year    = {2025},\n  journal = {Physical Review Letters},\n  volume  = {135},\n  number  = {21},\n  pages   = {218402},\n  doi     = {10.1103/zjr8-3tyj},\n  url     = {https://arxiv.org/abs/2504.02680},\n  note    = {Editors' Suggestion}\n}"
   },
   {
     "key": "metra2021temperature",
