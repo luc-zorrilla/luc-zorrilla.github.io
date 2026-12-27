@@ -385,10 +385,11 @@ body { margin: 0; }
 .pub-list { display: flex; flex-direction: column; gap: 0.9rem; }
 .pub-year {
   font-family: var(--rf-font-mono);
-  font-size: 0.8rem;
+  font-size: 1.2rem;
+  font-weight: 600;
   color: var(--rf-accent);
-  letter-spacing: 0.1em;
-  margin-top: 1.2rem;
+  letter-spacing: 0.08em;
+  margin-top: 1.5rem;
 }
 .pub-item {
   display: flex;
