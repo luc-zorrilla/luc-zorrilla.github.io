@@ -395,10 +395,12 @@ body { margin: 0; }
   gap: 1rem;
   align-items: flex-start;
   padding: 1.1rem 1.25rem;
-  border: 1px solid var(--rf-border);
+  border: 1px solid #ffffff30;
   border-radius: var(--rf-radius-sm);
-  background: var(--rf-glass);
+  background: linear-gradient(135deg, #162033 0%, #0f1725 100%);
+  box-shadow: 0 10px 26px #00000038;
 }
+.pub-item:hover { border-color: #7ee2a866; }
 .pub-item h3 { font-size: 1rem; margin-bottom: 0.3rem; }
 .pub-authors { color: var(--rf-text-soft); font-size: 0.88rem; margin: 0 0 0.4rem; }
 .pub-venue { color: var(--rf-muted); font-size: 0.85rem; font-style: italic; margin: 0 0 0.6rem; }
