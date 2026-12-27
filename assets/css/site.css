@@ -446,7 +446,7 @@ body { margin: 0; }
   flex-wrap: wrap;
   gap: 0.35rem 0.9rem;
   margin-left: auto;
-  flex-shrink: 0;
+  max-width: 100%;
 }
 .site-footer-label {
   font-family: var(--rf-font-mono);
