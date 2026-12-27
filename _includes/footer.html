@@ -2,6 +2,7 @@
   <div class="rf-shell rf-row">
     <span>{{ site.title }} · {{ site.description }}</span>
     <span class="rf-row">
+      <span class="site-footer-label">Contact</span>
       {% for link in site.data.links.footer %}
         <a href="{{ link.url }}" {% if link.external %}target="_blank" rel="noopener"{% endif %}>{{ link.label }}</a>
       {% endfor %}

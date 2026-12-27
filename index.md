@@ -101,12 +101,3 @@ description: Computational physics, scientific software, data science, and inter
     </div>
   </div>
 </section>
-
-<section class="rf-section" style="padding-top: 0;">
-  <div class="rf-shell rf-row">
-    <span class="rf-eyebrow">Contact</span>
-    {% for link in site.data.links.contact %}
-      <a class="rf-btn rf-btn--small" href="{{ link.url }}" {% if link.external %}target="_blank" rel="noopener"{% endif %}>{{ link.label }} ↗</a>
-    {% endfor %}
-  </div>
-</section>
