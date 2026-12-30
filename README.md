@@ -38,4 +38,4 @@ Or with `jekyll/jekyll` in Docker.
 ## Live URLs
 
 - Portfolio: https://luc-zorrilla.github.io/
-- RheoFlag project site (walkthrough + simulation/inference labs): https://luc-zorrilla.github.io/RheoFlag/ (separate `RheoFlag` repo, GitHub Actions, no Jekyll)
+- RheoFlag project site: https://luc-zorrilla.github.io/RheoFlag/forward/ (preset-first forward showcase) and https://luc-zorrilla.github.io/RheoFlag/inverse/ (future inverse showcase); root `/RheoFlag/` redirects to `/RheoFlag/forward/` (separate `RheoFlag` repo, GitHub Actions, no Jekyll)

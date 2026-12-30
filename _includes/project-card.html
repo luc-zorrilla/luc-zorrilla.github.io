@@ -10,9 +10,9 @@
     {% endfor %}
   </div>
   <div class="card-foot">
-    <a class="rf-btn rf-btn--small {% if project.accent %}rf-btn--primary{% endif %}" href="{{ project_link }}">Read walkthrough →</a>
+    <a class="rf-btn rf-btn--small {% if project.accent %}rf-btn--primary{% endif %}" href="{{ project_link }}">{{ project.project_label | default: "Read walkthrough →" }}</a>
     {% if project.gui %}
-      <a class="rf-btn rf-btn--small" href="{{ project.gui }}" target="_blank" rel="noopener">Launch live lab ↗</a>
+      <a class="rf-btn rf-btn--small" href="{{ project.gui }}" target="_blank" rel="noopener">{{ project.gui_label | default: "Launch live lab ↗" }}</a>
     {% endif %}
   </div>
 </article>

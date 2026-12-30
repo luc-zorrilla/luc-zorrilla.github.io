@@ -49,9 +49,9 @@ description: Computational physics, scientific software, data science, and inter
         </div>
         <p class="sw-summary">{{ flagship.summary | strip }}</p>
         <div class="rf-row">
-          <a class="rf-btn rf-btn--primary" href="{{ flagship_link }}">Read the walkthrough →</a>
+          <a class="rf-btn rf-btn--primary" href="{{ flagship_link }}">{{ flagship.project_label | default: "Read the walkthrough →" }}</a>
           {% if flagship.gui %}
-            <a class="rf-btn" href="{{ flagship.gui }}" target="_blank" rel="noopener">Online tool ↗</a>
+            <a class="rf-btn" href="{{ flagship.gui }}" target="_blank" rel="noopener">{{ flagship.gui_label | default: "Online tool ↗" }}</a>
           {% endif %}
         </div>
       </div>
