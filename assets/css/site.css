@@ -557,7 +557,7 @@ body { margin: 0; }
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
   gap: 1.15rem;
 }
-.card-grid > .rf-card { padding-inline: 1.15rem; }
+.card-grid > .rf-card { padding-inline: 1.15rem; padding-block: 1rem; }
 .card-title { font-size: 1.2rem; margin-bottom: 0.65rem; }
 .card-title a { color: inherit; }
 .card-title a:hover { color: var(--rf-accent); text-decoration: none; }
@@ -613,11 +613,12 @@ body { margin: 0; }
   margin: 0 0 1.4rem;
 }
 .card-meta { display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
-.card-meta--after-media { margin-top: 1rem; margin-bottom: 0; }
+.card-meta--after-media { margin-top: auto; margin-bottom: 0; }
 .card-foot { display: flex; gap: 0.8rem; align-items: center; flex-wrap: wrap; margin-top: auto; }
 .card-image-link {
   display: block;
-  margin-top: auto;
+  margin-top: 0.4rem;
+  margin-bottom: 1rem;
   border: 1px solid var(--rf-border);
   border-radius: var(--rf-radius-sm);
   overflow: hidden;
@@ -632,7 +633,7 @@ body { margin: 0; }
 
 /* Compact showcase diagram on the RheoFlag project card ---------------- */
 .rf-card--showcase { container-type: inline-size; }
-.card-showcase { margin-top: auto; }
+.card-showcase { margin-top: 0.4rem; margin-bottom: 1rem; }
 .card-showcase .sw-loop {
   display: none;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr) minmax(0, 1fr);
