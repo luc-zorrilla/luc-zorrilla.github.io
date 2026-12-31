@@ -2,6 +2,7 @@
 layout: default
 title: Home
 description: Computational physics, scientific software, data science, and interactive simulation.
+walkthrough_js: true
 ---
 
 {% assign projects = site.projects | sort: "order" %}
@@ -56,14 +57,18 @@ description: Computational physics, scientific software, data science, and inter
         </div>
       </div>
 
-      <div class="sw-stats">
-        {% for stat in flagship.stats %}
-          <div class="stat"><strong>{{ stat.value }}</strong><span>{{ stat.label }}</span></div>
-        {% endfor %}
-      </div>
-
       <figure class="sw-media">
-        <img src="{{ '/assets/media/projects/rheoflag/selected-work-preview.svg' | relative_url }}" alt="Placeholder plot of viscoelastic filament relaxation curves" loading="lazy" decoding="async">
+        <video
+          controls
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="{{ '/assets/media/projects/rheoflag/selected-work-preview-poster.jpg' | relative_url }}"
+          data-autoplay
+          aria-label="Animated RheoFlag filament sweep under oscillatory cross-flow with tip trajectory">
+          <source src="{{ '/assets/media/projects/rheoflag/selected-work-preview.mp4' | relative_url }}" type="video/mp4">
+        </video>
       </figure>
     </article>
 

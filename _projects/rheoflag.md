@@ -20,7 +20,4 @@ repo: "https://github.com/luc-zorrilla/RheoFlag"
 redirect_to: "https://luc-zorrilla.github.io/RheoFlag/forward/"
 featured: true
 accent: true
-stats:
-  - { value: "2", label: "desktop apps" }
-  - { value: "2", label: "web apps" }
 ---
