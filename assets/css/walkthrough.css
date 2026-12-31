@@ -17,7 +17,10 @@
   gap: clamp(1.5rem, 2vw, 2rem);
   align-items: stretch;
 }
-.walkthrough-hero-grid h1 { margin-top: 0; }
+.walkthrough-hero-grid h1 {
+  margin-top: 0;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+}
 .walkthrough-hero-head {
   display: flex;
   align-items: center;
@@ -70,13 +73,8 @@
   justify-content: space-between;
   gap: 1rem;
 }
-.walkthrough-hero-grid .walkthrough-hero-head {
-  flex-direction: column-reverse;
-  align-items: flex-start;
-  flex-wrap: nowrap;
-  gap: 0.5rem;
-  margin-bottom: 0;
-}
+.walkthrough-hero-grid .walkthrough-hero-head { display: contents; }
+.walkthrough-hero-grid .walkthrough-actions { order: -1; }
 .walkthrough-hero-grid .walkthrough-hero-head h1 { margin: 0; }
 .walkthrough-hero-grid .walkthrough-lede { margin: 0; }
 .walkthrough-hero-grid .card-meta { margin: 0; }
