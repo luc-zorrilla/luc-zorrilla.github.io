@@ -30,7 +30,7 @@ description: Computational physics, scientific software, data science, and inter
       </div>
 
       <figure class="hero-media">
-        <img src="{{ '/assets/media/projects/rheoflag/simulation-preview.svg' | relative_url }}" alt="Illustrative placeholder of a viscoelastic filament simulation" decoding="async">
+        <img src="{{ '/assets/media/hero/luc-hiking-800.webp' | relative_url }}" srcset="{{ '/assets/media/hero/luc-hiking-800.webp' | relative_url }} 800w, {{ '/assets/media/hero/luc-hiking.webp' | relative_url }} 1400w" sizes="(max-width: 900px) 100vw, 50vw" alt="Luc Zorrilla standing on a grassy hillside overlooking a lake and mountains, arms raised in thumbs-up" width="1400" height="1050" fetchpriority="high" decoding="async">
       </figure>
     </div>
   </div>
