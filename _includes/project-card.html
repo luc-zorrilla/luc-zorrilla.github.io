@@ -12,11 +12,13 @@
     <p class="card-question">{{ project.question }}</p>
   {% endif %}
   <p class="card-desc">{{ project.summary | strip }}</p>
-  <div class="card-meta">
-    {% for tag in project.tags %}
-      <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}">{{ tag.label }}</span>
-    {% endfor %}
-  </div>
+  {% unless project.loop_diagram or project.card_image %}
+    <div class="card-meta">
+      {% for tag in project.tags %}
+        <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}">{{ tag.label }}</span>
+      {% endfor %}
+    </div>
+  {% endunless %}
   {% if project.loop_diagram %}
     <div class="card-showcase">
       {% include rheoflag-loop.html forward_url=project_link inverse_url=project.gui %}
@@ -41,6 +43,13 @@
           <a class="rf-btn rf-btn--small" href="{{ project.gui }}" target="_blank" rel="noopener">{{ project.gui_label | default: "Launch live lab ↗" }}</a>
         {% endif %}
       {% endif %}
+    </div>
+  {% endif %}
+  {% if project.loop_diagram or project.card_image %}
+    <div class="card-meta card-meta--after-media">
+      {% for tag in project.tags %}
+        <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}">{{ tag.label }}</span>
+      {% endfor %}
     </div>
   {% endif %}
 </article>

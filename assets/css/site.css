@@ -613,6 +613,7 @@ body { margin: 0; }
   margin: 0 0 1.4rem;
 }
 .card-meta { display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
+.card-meta--after-media { margin-top: 1rem; margin-bottom: 0; }
 .card-foot { display: flex; gap: 0.8rem; align-items: center; flex-wrap: wrap; margin-top: auto; }
 .card-image-link {
   display: block;
