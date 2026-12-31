@@ -558,7 +558,7 @@ body { margin: 0; }
   gap: 1.15rem;
 }
 .card-grid > .rf-card { padding-inline: 1.15rem; padding-block: 1rem; }
-.card-title { font-size: 1.2rem; margin-bottom: 0.65rem; }
+.card-title { font-size: 1.2rem; margin-bottom: 0.9rem; }
 .card-title a { color: inherit; }
 .card-title a:hover { color: var(--rf-accent); text-decoration: none; }
 .card-question {
