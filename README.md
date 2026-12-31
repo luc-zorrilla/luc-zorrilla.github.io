@@ -1,5 +1,7 @@
 # Portfolio (`luc-zorrilla.github.io`)
 
+**Live portfolio:** https://luc-zorrilla.github.io/
+
 Minimal, skills-first Jekyll portfolio deployed to GitHub Pages via its built-in Jekyll build.
 Visual style: Totem/Ecublens-inspired dark ink + emerald + electric lime, purple and orange accents.
 
@@ -15,7 +17,8 @@ Visual style: Totem/Ecublens-inspired dark ink + emerald + electric lime, purple
 - `_data/links.yml` — contact and footer links
 - `bibliography.bib` — single source of truth for publications
 - `scripts/build_publications.py` — stdlib-only BibTeX → `_data/publications.json`
-- `assets/cv/CV.pdf` — downloadable CV placeholder
+- `_data/cv.yml`, `_layouts/cv.html` — shared CV content and timeline layout
+- `cv/` — unlisted, noindex role-specific CV variants (main CV at `/cv/`)
 
 ## Local build
 
@@ -32,7 +35,7 @@ Or with `jekyll/jekyll` in Docker.
 1. `_data/links.yml`: contact and footer links (email and social profiles set; adjust as needed).
 2. `index.md` and `about.md`: placeholder hero/About copy and the SVG placeholder images in `assets/media/`.
 3. `_projects/*.md`: placeholder personal sentences and copy (RheoFlag walkthrough and metadata are live).
-4. `assets/cv/CV.pdf` and `cv.md`: real CV.
+4. `_data/cv.yml`: shared CV timeline, skills, languages, and role-specific variant overrides.
 5. `bibliography.bib`: publications are populated from ORCID, with a placeholder incoming RheoFlag entry — replace that entry when details are available, then run `python3 scripts/build_publications.py` and commit `_data/publications.json`.
 
 ## Live URLs
