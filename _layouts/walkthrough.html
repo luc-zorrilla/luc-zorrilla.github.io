@@ -24,6 +24,9 @@ layout: default
         {% if page.repo %}
           <a class="rf-btn" href="{{ page.repo }}" target="_blank" rel="noopener">Source code ↗</a>
         {% endif %}
+        {% if page.paper %}
+          <a class="rf-btn" href="{{ page.paper }}" target="_blank" rel="noopener">Read paper ↗</a>
+        {% endif %}
         <a class="rf-btn" href="{{ '/projects/' | relative_url }}">← All projects</a>
       </div>
     </div>

@@ -200,6 +200,35 @@
   margin-top: 0.55rem;
 }
 
+/* FlagSync overview with PRL key image ----------------------------------- */
+.flagsync-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(11rem, 16rem);
+  gap: clamp(1.25rem, 4vw, 2rem);
+  align-items: start;
+}
+.flagsync-overview-copy > :last-child { margin-bottom: 0; }
+.flagsync-links {
+  color: var(--rf-muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+.walkthrough-body .flagsync-figure { margin: 0; }
+.walkthrough-body .flagsync-figure img {
+  width: 100%;
+  margin: 0;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+.walkthrough-body .flagsync-figure figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.78rem;
+}
+@media (max-width: 720px) {
+  .flagsync-overview { grid-template-columns: 1fr; }
+  .flagsync-figure { max-width: 20rem; }
+}
+
 /* Equations -------------------------------------------------------------- */
 .walkthrough-body mjx-container {
   color: var(--rf-text);
