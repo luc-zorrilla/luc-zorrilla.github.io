@@ -557,6 +557,7 @@ body { margin: 0; }
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
   gap: 1.15rem;
 }
+.card-grid > .rf-card { padding-inline: 1.15rem; }
 .card-title { font-size: 1.2rem; margin-bottom: 0.65rem; }
 .card-title a { color: inherit; }
 .card-title a:hover { color: var(--rf-accent); text-decoration: none; }
