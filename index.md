@@ -26,7 +26,7 @@ description: Computational physics, scientific software, data science, and inter
           </div>
         </div>
         <p class="pitch">I'm a postdoctoral researcher at <a class="hero-inline-link" href="https://www.epfl.ch/labs/lpl/" target="_blank" rel="noopener">EPFL's Living Patterns Lab</a>, working at the intersection of computational physics, scientific software, and data science. I model complex fluids and living systems — and build interactive tools that turn numerical methods into experiments anyone can explore.</p>
-        <p class="status-line"><span class="rf-dot" aria-hidden="true"></span> Open to roles in mathematical modelling, scientific computing, research and data science.</p>
+        <p class="status-line"><span class="rf-dot" aria-hidden="true"></span> Open to roles in mathematical modelling, scientific computing, software engineering, and research and data science.</p>
       </div>
 
       <figure class="hero-media">
