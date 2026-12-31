@@ -13,7 +13,7 @@ description: About Luc Zorrilla — postdoctoral researcher at EPFL's Living Pat
     <div class="about-copy">
       <h2>Hi, I'm Luc.</h2>
       <p>I'm currently a postdoctoral researcher at <a href="https://www.epfl.ch/labs/lpl/" target="_blank" rel="noopener">EPFL's Living Patterns Lab</a>, where I study how collective dynamics emerge in living systems. My work sits between theory, simulation, and data analysis: I like building models and tools that make complex physics easier to explore, test, and share.</p>
-      <p>Before moving to Lausanne, I completed my PhD in Physics at the University of the Balearic Islands (IMEDEA) under the supervision Marco Polin, and I've been working on mathematical methods to understand living systems ever since.</p>
+      <p>Before moving to Lausanne, I completed my PhD in Physics at the University of the Balearic Islands (<a href="https://imedea.uib-csic.es/en/" target="_blank" rel="noopener">IMEDEA</a>) under the supervision <a href="https://mpolin.com/" target="_blank" rel="noopener">Marco Polin</a>, and I've been working on mathematical methods to understand living systems ever since.</p>
       <p>Outside the lab, you have chances to find me on a hiking trail with a good view and perhaps no phone reception. If not, I might be playing board games in a warm place.</p>
       <p class="about-personal">Feel free to reach out for collaborations, scientific chat and - if you're a PhD or master student - for personal advice.</p>
     </div>
