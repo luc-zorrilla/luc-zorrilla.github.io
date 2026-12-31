@@ -614,6 +614,20 @@ body { margin: 0; }
 }
 .card-meta { display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
 .card-foot { display: flex; gap: 0.8rem; align-items: center; flex-wrap: wrap; margin-top: auto; }
+.card-image-link {
+  display: block;
+  margin-top: auto;
+  border: 1px solid var(--rf-border);
+  border-radius: var(--rf-radius-sm);
+  overflow: hidden;
+  background: #0c1422;
+  transition: border-color 0.25s var(--rf-ease), box-shadow 0.25s var(--rf-ease);
+}
+.card-image-link:hover, .card-image-link:focus-visible {
+  border-color: var(--rf-accent);
+  box-shadow: 0 0 24px #05df7226;
+}
+.card-image-link img { display: block; width: 100%; height: auto; }
 
 /* Compact showcase diagram on the RheoFlag project card ---------------- */
 .rf-card--showcase { container-type: inline-size; }

@@ -27,6 +27,10 @@
         {% endif %}
       </div>
     </div>
+  {% elsif project.card_image %}
+    <a class="card-image-link" href="{{ project.url | relative_url }}" aria-label="Read {{ project.title }} walkthrough">
+      <img src="{{ project.card_image | relative_url }}" alt="{{ project.card_image_alt | default: project.title | escape }}" width="1450" height="460" loading="lazy" decoding="async">
+    </a>
   {% else %}
     <div class="card-foot">
       {% if project.coming_soon %}
