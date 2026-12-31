@@ -16,19 +16,16 @@ tags:
   - { label: "Synchronisation", tone: orange }
   - { label: "Python", tone: accent }
 paper: "https://doi.org/10.1103/zjr8-3tyj"
+hero_image: "/assets/media/projects/flagsync/prl-key-image.webp"
+hero_image_alt: "Chlamydomonas cell with its two flagella traced in blue, cyan, and purple beside a thin cantilever blocking flow between them"
+hero_image_caption: "PRL key image: two flagella separated by a tip-less cantilever."
 repo: "https://github.com/luc-zorrilla/FlagSync"
 ---
 
 ## Overview
 
-<div class="flagsync-overview">
-  <div class="flagsync-overview-copy">
-    <p>Flagella are the tiny beating appendages that let organisms such as <em>Chlamydomonas</em> swim and move fluid across cell surfaces. For a long time, physicists thought neighbouring flagella stay in sync mainly because each one pushes on the fluid around the other. But experiments on single cells showed that internal mechanical connections between the flagella are essential, leaving it unclear whether fluid-based coupling matters at all.</p>
-    <p>To test this directly, we placed a very thin, tip-less cantilever between the two flagella of individual <em>Chlamydomonas</em> cells, blocking the flow from each flagellum from reaching the other. Wild-type cells kept beating in sync, showing that internal coupling is enough. In <em>ptx1</em> mutants, which have weaker internal coupling, blocking the flow shortened the periods when the flagella beat out of phase, showing that fluid-mediated coupling still helps stabilise that state. At the single-cell level, flagellar coordination therefore depends on a balance between internal and external forces.</p>
-    <p class="flagsync-links">For more information, see the <a href="https://arxiv.org/abs/2504.02680" target="_blank" rel="noopener">arXiv preprint</a>, the <a href="https://doi.org/10.1103/zjr8-3tyj" target="_blank" rel="noopener">PRL paper</a>, and the <a href="https://github.com/luc-zorrilla/FlagSync" target="_blank" rel="noopener">GitHub repository</a>.</p>
-  </div>
-  <figure class="flagsync-figure">
-    <img src="{{ '/assets/media/projects/flagsync/prl-key-image.webp' | relative_url }}" alt="Chlamydomonas cell with its two flagella traced in blue, cyan, and purple beside a thin cantilever blocking flow between them" width="400" height="400" loading="lazy" decoding="async">
-    <figcaption>PRL key image: two flagella separated by a tip-less cantilever.</figcaption>
-  </figure>
-</div>
+Flagella are the tiny beating appendages that let organisms such as *Chlamydomonas* swim and move fluid across cell surfaces. For a long time, physicists thought neighbouring flagella stay in sync mainly because each one pushes on the fluid around the other. But experiments on single cells showed that internal mechanical connections between the flagella are essential, leaving it unclear whether fluid-based coupling matters at all.
+
+To test this directly, we placed a very thin, tip-less cantilever — roughly 0.2 microns thick — between the two flagella of individual *Chlamydomonas* cells, blocking the flow from each flagellum from reaching the other. Wild-type cells kept beating in phase, showing that internal coupling is enough. In *ptx1* mutants, which have weaker internal coupling, the flagella exhibit a different form of synchrony — anti-phase — compared with the in-phase synchrony of wild-type cells. With the cantilever in place, and therefore without hydrodynamic coupling, they do not synchronise in anti-phase. At the single-cell level, flagellar coordination therefore depends on a balance between internal and external forces.
+
+<p class="flagsync-links">For more information, see the <a href="https://arxiv.org/abs/2504.02680" target="_blank" rel="noopener">arXiv preprint</a>, the <a href="https://doi.org/10.1103/zjr8-3tyj" target="_blank" rel="noopener">PRL paper</a>, and the <a href="https://github.com/luc-zorrilla/FlagSync" target="_blank" rel="noopener">GitHub repository</a>.</p>
