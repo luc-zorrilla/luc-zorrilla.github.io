@@ -7,7 +7,7 @@ eyebrow: "INFORMATION THEORY · DYNAMICAL SYSTEMS"
 question: "How much detail can we discard without losing a system's relevant information?"
 description: "Exact and variational information bottleneck analysis of dynamical systems."
 summary: >
-  Information bottleneck analysis for dynamical systems: exact IB utilities, variational IB building blocks, and system models spanning Lorenz, Stuart-Landau, Kuramoto, and more. I built it as a compact toolkit for comparing exact and variational bottlenecks across the dynamical systems I care about.
+  Cilia arrays are high-dimensional systems and yet show long-range coordinated states called metachronal waves. Using information bottleneck techniques, I analyze experimental data of Didinium cilia arrays to obtain a low-dimensional representation of this dynamical system, uncovering most relevant physical phenomena. Ongoing Work.
 tags:
   - { label: "Dynamical Systems", tone: accent }
   - { label: "Deep Learning", tone: purple }

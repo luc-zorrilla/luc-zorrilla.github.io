@@ -3,10 +3,10 @@ layout: walkthrough
 title: FlagSync
 order: 2
 eyebrow: "ANALYSIS · SIGNAL PROCESSING"
-question: "How can we extract clean phase and gait signals from noisy PIV data?"
+question: "Is flagella synchronisation driven internally or by hydrodynamics?"
 description: "PIV data analysis and signal-processing pipeline for phase and gait characterisation."
 summary: >
-  PIV (Particle Image Velocimetry) data analysis and signal-processing pipeline. Python scripts for TIFF to PIV conversion, spectrogram and phase analysis, gait identification, and head-circle analysis. It grew out of my PhD work on flagellar dynamics, where clean signal processing made the difference between noisy traces and usable physics.
+  Fine-tuned experiments with high-speed recording and particle-image velocimetry, along with physical analysis of complex time-series, show that intracellular coupling is necessary and sufficient for flagellar coupling in single eukaryotic cells. Published in PRL with editor's highlight.
 tags:
   - { label: "High-speed recording", tone: accent }
   - { label: "Microscopy", tone: purple }

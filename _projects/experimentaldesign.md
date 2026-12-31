@@ -6,12 +6,13 @@ eyebrow: "RESEARCH · BAYESIAN OPTIMIZATION"
 question: "How can we choose experiments that are as informative as possible?"
 description: "Optimal experiment design with adjoint-accelerated Bayesian inference."
 summary: >
-  Optimal experiment design with adjoint-accelerated Bayesian inference. Python implementations of 1D Poisson and spherical Poisson experiment design problems, benchmark analyses, and desktop GUI applications. I started this project to make Bayesian experiment design easier to explore interactively, and it has become a testing ground for adjoint methods and numerical benchmarks.
+  Optimal experiment design with adjoint-based Bayesian model inference. Python implementations of 1D Poisson and spherical Poisson experiment design problems. Ongoing work.
 tags:
   - { label: "Design of Experiments", tone: accent }
   - { label: "Bayesian Inference", tone: purple }
   - { label: "Adjoint-based Optimization", tone: orange }
   - { label: "Python", tone: accent }
+  - { label: "Information theory", tone: purple }
 repo: "https://github.com/luc-zorrilla/ExperimentalDesign"
 ---
 
