@@ -50,52 +50,7 @@ walkthrough_js: true
         </div>
         <p class="sw-summary">{{ flagship.summary | strip }}</p>
         <p class="sw-hint"><strong>Play with showcases below!</strong></p>
-        <nav class="sw-loop" aria-label="RheoFlag forward and inverse showcases">
-          <div class="sw-loop-pane sw-loop-pane--params">
-            <span class="sw-loop-pane-label">Parameters</span>
-            <svg class="sw-loop-glyph" viewBox="0 0 160 90" aria-hidden="true" focusable="false">
-              <ellipse cx="80" cy="45" rx="62" ry="37" fill="none" stroke="#8b5cf6" stroke-opacity=".16" stroke-width="1.2"/>
-              <ellipse cx="80" cy="45" rx="41" ry="24" fill="none" stroke="#8b5cf6" stroke-opacity=".28" stroke-width="1.2"/>
-              <ellipse cx="80" cy="45" rx="21" ry="12" fill="none" stroke="#8b5cf6" stroke-opacity=".48" stroke-width="1.2"/>
-              <path d="M 45 29 C 54 29, 67 36, 80 45" fill="none" stroke="#c4b5fd" stroke-opacity=".75" stroke-width="1.7" stroke-dasharray="3 4" stroke-linecap="round"/>
-              <circle cx="45" cy="29" r="4.2" fill="#0b1424" stroke="#c4b5fd" stroke-width="1.7"/>
-              <circle cx="80" cy="45" r="11" fill="#05df72" fill-opacity=".13"/>
-              <circle cx="80" cy="45" r="5.4" fill="#05df72"/>
-              <circle cx="80" cy="45" r="5.4" fill="none" stroke="#ffffff" stroke-opacity=".8" stroke-width="1"/>
-            </svg>
-          </div>
-
-          <a class="sw-loop-route sw-loop-route--forward" href="{{ flagship_link }}">
-            <span class="sw-loop-label">Forward showcase</span>
-            <span class="sw-loop-arrow" aria-hidden="true"></span>
-          </a>
-
-          <div class="sw-loop-pane sw-loop-pane--filament">
-            <span class="sw-loop-pane-label">Filament</span>
-            <svg class="sw-loop-glyph" viewBox="0 0 160 90" aria-hidden="true" focusable="false">
-              <g fill="none" stroke="#ff9d3c" stroke-width="1.1" stroke-linecap="round">
-                <path d="M 24 52 Q 72 52 126 82" stroke-opacity=".14"/>
-                <path d="M 24 52 Q 72 52 136 72" stroke-opacity=".18"/>
-                <path d="M 24 52 Q 72 52 143 61" stroke-opacity=".20"/>
-                <path d="M 24 52 Q 72 52 145 50" stroke-opacity=".16"/>
-                <path d="M 24 52 Q 72 52 142 39" stroke-opacity=".20"/>
-                <path d="M 24 52 Q 72 51 135 28" stroke-opacity=".23"/>
-                <path d="M 24 52 Q 70 51 124 18" stroke-opacity=".16"/>
-              </g>
-              <path d="M 24 52 Q 71 50 134 26" fill="none" stroke="#ff9d3c" stroke-opacity=".16" stroke-width="7" stroke-linecap="round"/>
-              <path d="M 24 52 Q 71 50 134 26" fill="none" stroke="#ffd9a1" stroke-width="2.8" stroke-linecap="round"/>
-              <circle cx="24" cy="52" r="2.8" fill="#f3f7f5"/>
-              <circle cx="134" cy="26" r="8" fill="#ff9d3c" fill-opacity=".16"/>
-              <circle cx="134" cy="26" r="4.2" fill="#ff9d3c"/>
-              <circle cx="134" cy="26" r="4.2" fill="none" stroke="#ffffff" stroke-opacity=".85" stroke-width=".9"/>
-            </svg>
-          </div>
-
-          <a class="sw-loop-route sw-loop-route--inverse" href="{{ flagship.gui }}" target="_blank" rel="noopener">
-            <span class="sw-loop-label">Inverse showcase</span>
-            <span class="sw-loop-arrow" aria-hidden="true"></span>
-          </a>
-        </nav>
+        {% include rheoflag-loop.html forward_url=flagship_link inverse_url=flagship.gui %}
       </div>
 
       <figure class="sw-media">

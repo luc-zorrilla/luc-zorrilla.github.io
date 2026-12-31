@@ -16,9 +16,10 @@ tags:
   - { label: "Python", tone: purple }
   - { label: "Vite", tone: orange }
 project_url: "https://luc-zorrilla.github.io/RheoFlag/forward/"
-project_label: "Forward showcase →"
+loop_diagram: true
+project_label: "Forward showcase"
 gui: "https://luc-zorrilla.github.io/RheoFlag/inverse/"
-gui_label: "Inverse showcase ↗"
+gui_label: "Inverse showcase"
 repo: "https://github.com/luc-zorrilla/RheoFlag"
 redirect_to: "https://luc-zorrilla.github.io/RheoFlag/forward/"
 featured: true

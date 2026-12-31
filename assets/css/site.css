@@ -614,6 +614,57 @@ body { margin: 0; }
 }
 .card-meta { display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
 .card-foot { display: flex; gap: 0.8rem; align-items: center; flex-wrap: wrap; margin-top: auto; }
+
+/* Compact showcase diagram on the RheoFlag project card ---------------- */
+.rf-card--showcase { container-type: inline-size; }
+.card-showcase { margin-top: auto; }
+.card-showcase .sw-loop {
+  display: none;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr) minmax(0, 1fr);
+  grid-template-rows: 1fr 1fr;
+  gap: 0.2rem 0.35rem;
+  margin-top: 0;
+  padding: 0.5rem;
+}
+.card-showcase .sw-loop-pane { gap: 0.35rem; padding: 0.4rem 0.3rem; }
+.card-showcase .sw-loop-pane--params { grid-column: 1; grid-row: 1 / span 2; }
+.card-showcase .sw-loop-pane--filament { grid-column: 3; grid-row: 1 / span 2; }
+.card-showcase .sw-loop-pane-label { font-size: 0.5rem; letter-spacing: 0.06em; }
+.card-showcase .sw-loop-glyph { height: 2.8rem; }
+.card-showcase .sw-loop-route {
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.3rem 0.1rem;
+}
+.card-showcase .sw-loop-route--forward { grid-column: 2; grid-row: 1; }
+.card-showcase .sw-loop-route--inverse { grid-column: 2; grid-row: 2; }
+.card-showcase .sw-loop-label {
+  padding: 0.28rem 0.38rem;
+  font-size: 0.66rem;
+}
+.card-showcase .sw-loop-arrow {
+  width: calc(100% - 0.35rem);
+  margin-inline: 0.175rem;
+  transform: none;
+}
+.card-showcase .sw-loop-route:hover .sw-loop-arrow { transform: scaleX(1.03); }
+.card-showcase-fallback {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: nowrap;
+}
+.card-showcase-fallback .rf-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0.42rem 0.35rem;
+  font-size: 0.74rem;
+  white-space: nowrap;
+}
+@container (min-width: 18rem) {
+  .card-showcase .sw-loop { display: grid; }
+  .card-showcase-fallback { display: none; }
+}
 .rf-card { display: flex; flex-direction: column; }
 .rf-card .rf-eyebrow { color: var(--rf-muted); letter-spacing: 0.12em; margin-bottom: 0.45rem; }
 .rf-card:hover, .rf-card:focus-within { transform: translateY(-1px); }

@@ -1,6 +1,6 @@
 {% assign project = include.project %}
 {% assign project_link = project.project_url | default: project.url %}
-<article class="rf-card {% if project.accent %}rf-card--glow{% else %}rf-card--accent-bar{% endif %}">
+<article class="rf-card {% if project.accent %}rf-card--glow{% else %}rf-card--accent-bar{% endif %}{% if project.loop_diagram %} rf-card--showcase{% endif %}">
   <h3 class="card-title">
     {% if project.coming_soon %}
       {{ project.title }}
@@ -17,14 +17,26 @@
       <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}">{{ tag.label }}</span>
     {% endfor %}
   </div>
-  <div class="card-foot">
-    {% if project.coming_soon %}
-      <span class="rf-btn rf-btn--small card-coming-soon">Coming soon</span>
-    {% else %}
-      <a class="rf-btn rf-btn--small {% if project.accent %}rf-btn--primary{% endif %}" href="{{ project_link }}">{{ project.project_label | default: "Read walkthrough →" }}</a>
-      {% if project.gui %}
-        <a class="rf-btn rf-btn--small" href="{{ project.gui }}" target="_blank" rel="noopener">{{ project.gui_label | default: "Launch live lab ↗" }}</a>
+  {% if project.loop_diagram %}
+    <div class="card-showcase">
+      {% include rheoflag-loop.html forward_url=project_link inverse_url=project.gui %}
+      <div class="card-showcase-fallback">
+        <a class="rf-btn rf-btn--small {% if project.accent %}rf-btn--primary{% endif %}" href="{{ project_link }}">{{ project.project_label | default: "Forward showcase" }}</a>
+        {% if project.gui %}
+          <a class="rf-btn rf-btn--small" href="{{ project.gui }}" target="_blank" rel="noopener">{{ project.gui_label | default: "Inverse showcase" }}</a>
+        {% endif %}
+      </div>
+    </div>
+  {% else %}
+    <div class="card-foot">
+      {% if project.coming_soon %}
+        <span class="rf-btn rf-btn--small card-coming-soon">Coming soon</span>
+      {% else %}
+        <a class="rf-btn rf-btn--small {% if project.accent %}rf-btn--primary{% endif %}" href="{{ project_link }}">{{ project.project_label | default: "Read walkthrough →" }}</a>
+        {% if project.gui %}
+          <a class="rf-btn rf-btn--small" href="{{ project.gui }}" target="_blank" rel="noopener">{{ project.gui_label | default: "Launch live lab ↗" }}</a>
+        {% endif %}
       {% endif %}
-    {% endif %}
-  </div>
+    </div>
+  {% endif %}
 </article>
