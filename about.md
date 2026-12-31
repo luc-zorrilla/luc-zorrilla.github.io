@@ -8,7 +8,7 @@ description: About Luc Zorrilla — postdoctoral researcher at EPFL's Living Pat
 <section class="rf-section about-section" id="about">
   <div class="rf-shell about-grid">
     <figure class="about-portrait">
-      <img src="{{ '/assets/media/about/portrait-placeholder.svg' | relative_url }}" alt="Illustrated placeholder: a hiker looking out over an alpine landscape" loading="lazy" decoding="async">
+      <img src="{{ '/assets/media/about/luc-hiking.webp' | relative_url }}" alt="Luc Zorrilla standing on a grassy hillside overlooking a lake and mountains, arms raised in thumbs-up" width="800" height="1000" loading="lazy" decoding="async">
     </figure>
     <div class="about-copy">
       <p class="about-label">About</p>
