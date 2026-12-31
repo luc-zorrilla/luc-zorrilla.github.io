@@ -46,6 +46,7 @@ description: Computational physics, scientific software, data science, and inter
           <h3><a class="sw-title-link" href="{{ flagship_link }}">{{ flagship.title }}</a></h3>
           <span class="sw-sep" aria-hidden="true">—</span>
           <p class="rf-eyebrow sw-tag">{{ flagship.eyebrow }}</p>
+          <p class="sw-question">How can one infer optimal model parameters from experimental data?</p>
         </div>
         <p class="sw-summary">{{ flagship.summary | strip }}</p>
         <div class="rf-row">

@@ -217,6 +217,14 @@ body { margin: 0; }
   font-size: 0.78rem;
   align-self: center;
 }
+.sw-heading p.sw-question {
+  color: var(--rf-text-soft);
+  margin: 0;
+  font-size: 0.92rem;
+  font-style: italic;
+  line-height: 1.4;
+  align-self: center;
+}
 .sw-title-link { color: inherit; }
 .sw-title-link:hover { color: var(--rf-accent); text-decoration: none; }
 .sw-summary {
