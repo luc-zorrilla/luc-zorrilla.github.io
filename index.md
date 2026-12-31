@@ -65,7 +65,7 @@ walkthrough_js: true
           </div>
 
           <a class="sw-loop-route sw-loop-route--forward" href="{{ flagship_link }}">
-            <span class="sw-loop-label">Forward showcase →</span>
+            <span class="sw-loop-label">Forward showcase</span>
             <span class="sw-loop-arrow" aria-hidden="true"></span>
           </a>
 
@@ -91,7 +91,7 @@ walkthrough_js: true
           </div>
 
           <a class="sw-loop-route sw-loop-route--inverse" href="{{ flagship.gui }}" target="_blank" rel="noopener">
-            <span class="sw-loop-label">Inverse showcase ↗</span>
+            <span class="sw-loop-label">Inverse showcase</span>
             <span class="sw-loop-arrow" aria-hidden="true"></span>
           </a>
         </nav>
