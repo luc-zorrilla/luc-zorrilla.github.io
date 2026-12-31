@@ -13,8 +13,8 @@
 }
 .walkthrough-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(12rem, 16rem);
-  gap: clamp(2rem, 5vw, 4rem);
+  grid-template-columns: minmax(0, 1fr) clamp(16rem, 30vw, 24rem);
+  gap: clamp(1.5rem, 2vw, 2rem);
   align-items: start;
 }
 .walkthrough-hero-grid h1 { margin-top: 0; }
@@ -34,6 +34,7 @@
 .walkthrough-hero-media {
   margin: 0;
   width: 100%;
+  max-width: 24rem;
   justify-self: end;
 }
 .walkthrough-hero-media img {
@@ -63,14 +64,14 @@
 .walkthrough-actions { gap: 0.65rem; }
 @media (max-width: 860px) {
   .walkthrough-hero-grid { grid-template-columns: 1fr; gap: 1.5rem; }
-  .walkthrough-hero-media { justify-self: start; max-width: 15rem; }
+  .walkthrough-hero-media { justify-self: start; max-width: 22rem; }
 }
 
 /* Two-column shell: prose + sticky TOC ----------------------------------- */
 .walkthrough-shell {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 14rem;
-  gap: clamp(1.5rem, 4vw, 3.5rem);
+  grid-template-columns: minmax(0, 1fr) 8rem;
+  gap: clamp(1.5rem, 2vw, 2rem);
   padding-block: clamp(2.5rem, 6vw, 4.5rem);
   align-items: start;
 }
@@ -78,7 +79,7 @@
   grid-column: 1;
   grid-row: 1;
   min-width: 0;
-  max-width: 48rem;
+  max-width: 56rem;
   color: var(--rf-text-soft);
   font-size: 1rem;
   line-height: 1.75;
@@ -89,6 +90,9 @@
   position: sticky;
   top: 5.75rem;
   align-self: start;
+  justify-self: end;
+  width: max-content;
+  max-width: 100%;
 }
 .walkthrough-toc-nav {
   display: flex;
@@ -119,6 +123,9 @@
     position: static;
     grid-column: 1;
     grid-row: 1;
+    justify-self: stretch;
+    width: auto;
+    max-width: none;
   }
   .walkthrough-body {
     grid-column: 1;
