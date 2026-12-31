@@ -1,0 +1,145 @@
+---
+layout: default
+---
+{% assign cv = site.data.cv %}
+{% assign variant = cv.variants[page.cv_variant] %}
+
+{% assign tagline = cv.profile.tagline %}
+{% assign summary = cv.profile.summary %}
+{% assign core_skills = cv.core_skills %}
+{% if variant %}
+  {% assign tagline = variant.tagline | default: tagline %}
+  {% assign summary = variant.summary | default: summary %}
+  {% assign core_skills = variant.core_skills | default: core_skills %}
+{% endif %}
+
+<section class="rf-section cv-page">
+  <div class="rf-shell cv-shell">
+    <header class="cv-header">
+      <p class="rf-eyebrow">Curriculum vitae</p>
+      <h1 class="cv-name">{{ cv.profile.name }}</h1>
+      <p class="cv-tagline">{{ tagline }}</p>
+      <p class="cv-summary">{{ summary }}</p>
+      <div class="cv-contact">
+        <span class="cv-location"><span class="rf-dot" aria-hidden="true"></span>{{ cv.profile.location }}</span>
+        {% for link in site.data.links.contact %}
+          <a href="{{ link.url }}" {% if link.external %}target="_blank" rel="noopener"{% endif %}>{{ link.label }}{% if link.external %} ↗{% endif %}</a>
+        {% endfor %}
+      </div>
+    </header>
+
+    <section class="cv-skills-band rf-card" aria-labelledby="cv-core-skills">
+      <div class="cv-band-head">
+        <h2 id="cv-core-skills" class="cv-section-label">Core skills</h2>
+      </div>
+      <div class="cv-chip-row">
+        {% for skill in core_skills %}
+          {% assign tone = cv.skill_tones[skill] %}
+          <span class="rf-chip cv-skill-chip{% if tone %} rf-chip--{{ tone }}{% endif %}">{{ skill }}</span>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="cv-section" aria-labelledby="cv-timeline-title">
+      <div class="cv-section-head">
+        <h2 id="cv-timeline-title">Where I've been</h2>
+      </div>
+      <ol class="cv-timeline">
+        {% for exp in cv.timeline %}
+          {% assign exp_summary = exp.summary %}
+          {% assign exp_projects = exp.projects %}
+          {% if variant %}
+            {% assign focus_summary = variant.focus[exp.id] %}
+            {% if focus_summary %}{% assign exp_summary = focus_summary %}{% endif %}
+            {% assign ordered_projects = variant.project_order[exp.id] %}
+            {% if ordered_projects %}{% assign exp_projects = ordered_projects %}{% endif %}
+          {% endif %}
+          {% assign dates = exp.dates %}
+          {% if variant.exact_dates and exp.dates_exact %}{% assign dates = exp.dates_exact %}{% endif %}
+          <li class="cv-entry">
+            <span class="cv-entry-dot" aria-hidden="true"></span>
+            <article class="cv-entry-card rf-card">
+              <div class="cv-entry-meta">
+                <span class="cv-dates">{{ dates }}</span>
+                <span class="cv-place">{{ exp.place }}</span>
+              </div>
+              <h3 class="cv-role">{{ exp.role }}</h3>
+              <p class="cv-institution">
+                <a href="{{ exp.institution_url }}" target="_blank" rel="noopener">{{ exp.institution }}</a>{% if exp.lab %}<span class="cv-lab"> · {{ exp.lab }}</span>{% endif %}
+                {% if exp.institution_full %}<span class="cv-institution-full">{{ exp.institution_full }}</span>{% endif %}
+              </p>
+              <p class="cv-entry-summary">{{ exp_summary }}</p>
+
+              {% if exp_projects %}
+                <div class="cv-projects">
+                  {% for project_name in exp_projects %}
+                    {% assign project = site.projects | where: "title", project_name | first %}
+                    {% if project %}
+                      {% assign project_url = project.url | relative_url %}
+                      <div class="cv-project">
+                        <a class="cv-project-name" href="{{ project_url }}">{{ project.title }}</a>
+                        <div class="cv-project-chips">
+                          {% for tag in project.tags %}
+                            <a class="rf-chip cv-skill-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}" href="{{ project_url }}">{{ tag.label }}</a>
+                          {% endfor %}
+                          {% assign extras = cv.project_extras[project_name] %}
+                          {% for extra in extras %}
+                            <a class="rf-chip cv-skill-chip cv-chip--extra" href="{{ project_url }}">{{ extra }}</a>
+                          {% endfor %}
+                        </div>
+                      </div>
+                    {% endif %}
+                  {% endfor %}
+                </div>
+              {% endif %}
+
+              {% if exp.skills %}
+                <div class="cv-entry-skills">
+                  {% for skill in exp.skills %}
+                    {% assign tone = cv.skill_tones[skill] %}
+                    <span class="rf-chip cv-skill-chip{% if tone %} rf-chip--{{ tone }}{% endif %}">{{ skill }}</span>
+                  {% endfor %}
+                </div>
+              {% endif %}
+            </article>
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+
+    <div class="cv-bottom">
+      <section class="rf-card cv-info-card" aria-labelledby="cv-languages-title">
+        <h2 id="cv-languages-title" class="cv-section-label">Languages</h2>
+        <ul class="cv-languages">
+          {% for language in cv.languages %}
+            <li><strong>{{ language.label }}</strong><span>{{ language.level }}</span></li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <section class="rf-card cv-info-card" aria-labelledby="cv-publications-title">
+        <div class="cv-info-head">
+          <h2 id="cv-publications-title" class="cv-section-label">Selected publications</h2>
+          <a class="rf-link cv-info-link" href="{{ '/publications/' | relative_url }}">All publications →</a>
+        </div>
+        <ul class="cv-pubs">
+          {% for pub_key in cv.publications %}
+            {% assign pub = site.data.publications | where: "key", pub_key | first %}
+            {% if pub %}
+              <li class="cv-pub">
+                <p class="cv-pub-title">
+                  {% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
+                </p>
+                <p class="cv-pub-meta">
+                  {{ pub.author }} · <em>{{ pub.venue }}</em> ({{ pub.year }})
+                  {% assign pub_note = pub.note | strip %}
+                  {% if pub_note != "" %} · <span class="rf-chip rf-chip--orange cv-pub-note">{{ pub_note }}</span>{% endif %}
+                </p>
+              </li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </section>
+    </div>
+  </div>
+</section>
