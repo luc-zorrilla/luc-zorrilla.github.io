@@ -74,7 +74,7 @@
   gap: 1rem;
 }
 .walkthrough-hero-grid .walkthrough-hero-head { display: contents; }
-.walkthrough-hero-grid .walkthrough-actions { order: -1; }
+.walkthrough-hero-grid .walkthrough-actions { order: 1; }
 .walkthrough-hero-grid .walkthrough-hero-head h1 { margin: 0; }
 .walkthrough-hero-grid .walkthrough-lede { margin: 0; }
 .walkthrough-hero-grid .card-meta { margin: 0; }
