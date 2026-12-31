@@ -49,21 +49,6 @@ walkthrough_js: true
           <p class="sw-question">{{ flagship.question }}</p>
         </div>
         <p class="sw-summary">{{ flagship.summary | strip }}</p>
-      </div>
-
-      <figure class="sw-media">
-        <video
-          controls
-          muted
-          loop
-          playsinline
-          preload="metadata"
-          poster="{{ '/assets/media/projects/rheoflag/selected-work-preview-poster.jpg' | relative_url }}"
-          data-autoplay
-          aria-label="Animated RheoFlag filament sweep under oscillatory cross-flow with tip trajectory">
-          <source src="{{ '/assets/media/projects/rheoflag/selected-work-preview.mp4' | relative_url }}" type="video/mp4">
-        </video>
-
         <nav class="sw-loop" aria-label="RheoFlag forward and inverse showcases">
           <div class="sw-loop-pane sw-loop-pane--params">
             <span class="sw-loop-pane-label">Parameters</span>
@@ -87,9 +72,6 @@ walkthrough_js: true
           <div class="sw-loop-pane sw-loop-pane--filament">
             <span class="sw-loop-pane-label">Filament</span>
             <svg class="sw-loop-glyph" viewBox="0 0 160 90" aria-hidden="true" focusable="false">
-              <g stroke="#26b8ff" stroke-opacity=".10" stroke-width="1">
-                <path d="M 22 8 V 82 M 48 8 V 82 M 74 8 V 82 M 100 8 V 82 M 126 8 V 82 M 148 8 V 82"/>
-              </g>
               <g fill="none" stroke="#ff9d3c" stroke-width="1.1" stroke-linecap="round">
                 <path d="M 24 52 Q 72 52 126 82" stroke-opacity=".14"/>
                 <path d="M 24 52 Q 72 52 136 72" stroke-opacity=".18"/>
@@ -113,6 +95,20 @@ walkthrough_js: true
             <span class="sw-loop-arrow" aria-hidden="true"></span>
           </a>
         </nav>
+      </div>
+
+      <figure class="sw-media">
+        <video
+          controls
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="{{ '/assets/media/projects/rheoflag/selected-work-preview-poster.jpg' | relative_url }}"
+          data-autoplay
+          aria-label="Animated RheoFlag filament sweep under oscillatory cross-flow with tip trajectory">
+          <source src="{{ '/assets/media/projects/rheoflag/selected-work-preview.mp4' | relative_url }}" type="video/mp4">
+        </video>
       </figure>
     </article>
 
