@@ -4,7 +4,7 @@ title: CV
 description: Curriculum vitae — placeholder outline and downloadable PDF.
 ---
 
-<section class="rf-section rf-grid-bg">
+<section class="rf-section">
   <div class="rf-shell">
     <div class="section-head">
       <h2>CV</h2>
