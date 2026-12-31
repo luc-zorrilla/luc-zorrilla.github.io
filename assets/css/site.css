@@ -569,6 +569,49 @@ body { margin: 0; }
   margin: 0 0 0.6rem;
 }
 .card-desc { color: var(--rf-text-soft); font-size: 0.93rem; margin: 0 0 1rem; }
+.card-coming-soon {
+  color: var(--rf-muted);
+  border-color: var(--rf-border);
+  background: transparent;
+  cursor: default;
+  pointer-events: none;
+}
+
+/* Coming soon project pages --------------------------------------------- */
+.coming-soon-card {
+  max-width: 44rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+}
+.coming-soon-card h1 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin: 0 0 0.5rem;
+}
+.coming-soon-question {
+  color: var(--rf-text-soft);
+  font-style: italic;
+  line-height: 1.5;
+  margin: 0 0 1rem;
+}
+.coming-soon-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid #7ee2a866;
+  background: #7ee2a81a;
+  color: var(--rf-accent);
+  font-family: var(--rf-font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0 0 1.2rem;
+}
+.coming-soon-copy {
+  color: var(--rf-text-soft);
+  line-height: 1.7;
+  margin: 0 0 1.4rem;
+}
 .card-meta { display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
 .card-foot { display: flex; gap: 0.8rem; align-items: center; flex-wrap: wrap; margin-top: auto; }
 .rf-card { display: flex; flex-direction: column; }

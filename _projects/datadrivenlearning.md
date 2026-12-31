@@ -1,5 +1,6 @@
 ---
-layout: walkthrough
+layout: coming-soon
+coming_soon: true
 title: DataDrivenLearning
 order: 5
 eyebrow: "LEARNING · PHYSICAL SYSTEMS"
@@ -13,11 +14,3 @@ tags:
   - { label: "Physical systems", tone: orange }
 repo: "https://github.com/luc-zorrilla/DataDrivenLearning"
 ---
-
-## Overview
-
-This project is an ongoing exploration of data-driven learning methods for physical systems — combining simulation data, dynamical-systems structure, and machine-learning models.
-
-## Status
-
-Work in progress. Code, experiments, and figures will be added as the project develops.

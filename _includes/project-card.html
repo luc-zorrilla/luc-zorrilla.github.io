@@ -1,7 +1,13 @@
 {% assign project = include.project %}
 {% assign project_link = project.project_url | default: project.url %}
 <article class="rf-card {% if project.accent %}rf-card--glow{% else %}rf-card--accent-bar{% endif %}">
-  <h3 class="card-title"><a href="{{ project_link }}">{{ project.title }}</a></h3>
+  <h3 class="card-title">
+    {% if project.coming_soon %}
+      {{ project.title }}
+    {% else %}
+      <a href="{{ project_link }}">{{ project.title }}</a>
+    {% endif %}
+  </h3>
   {% if project.question %}
     <p class="card-question">{{ project.question }}</p>
   {% endif %}
@@ -12,9 +18,13 @@
     {% endfor %}
   </div>
   <div class="card-foot">
-    <a class="rf-btn rf-btn--small {% if project.accent %}rf-btn--primary{% endif %}" href="{{ project_link }}">{{ project.project_label | default: "Read walkthrough →" }}</a>
-    {% if project.gui %}
-      <a class="rf-btn rf-btn--small" href="{{ project.gui }}" target="_blank" rel="noopener">{{ project.gui_label | default: "Launch live lab ↗" }}</a>
+    {% if project.coming_soon %}
+      <span class="rf-btn rf-btn--small card-coming-soon">Coming soon</span>
+    {% else %}
+      <a class="rf-btn rf-btn--small {% if project.accent %}rf-btn--primary{% endif %}" href="{{ project_link }}">{{ project.project_label | default: "Read walkthrough →" }}</a>
+      {% if project.gui %}
+        <a class="rf-btn rf-btn--small" href="{{ project.gui }}" target="_blank" rel="noopener">{{ project.gui_label | default: "Launch live lab ↗" }}</a>
+      {% endif %}
     {% endif %}
   </div>
 </article>

@@ -1,5 +1,6 @@
 ---
-layout: walkthrough
+layout: coming-soon
+coming_soon: true
 title: InformationBottleneck
 order: 4
 eyebrow: "INFORMATION THEORY · DYNAMICAL SYSTEMS"
@@ -12,17 +13,3 @@ tags:
   - { label: "Information bottleneck", tone: purple }
   - { label: "Dynamical systems", tone: orange }
 ---
-
-## Overview
-
-This project studies dimensionality reduction in dynamical systems through information theory. It provides reusable implementations of the exact information bottleneck and variational information bottleneck, together with simulations and analysis for a family of physical systems.
-
-## What is in the project
-
-- **Exact IB** — discrete information bottleneck on binned transition operators.
-- **Variational IB** — neural-network building blocks for continuous systems.
-- **Systems and analysis** — Lorenz, Stuart-Landau, Kuramoto, and related models, with scripts reproducing paper figures from modular libraries.
-
-## Status
-
-The Python package and reproduction workflows are in place. A source repository link, figures, and an interactive page will be added once the repository is published.

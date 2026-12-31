@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<section class="rf-section rf-grid-bg">
+  <div class="rf-shell">
+    <div class="rf-card coming-soon-card">
+      <h1>{{ page.title }}</h1>
+      {% if page.question %}
+        <p class="coming-soon-question">{{ page.question }}</p>
+      {% endif %}
+      <p class="coming-soon-status">Coming soon</p>
+      {% if page.summary %}
+        <p class="coming-soon-copy">{{ page.summary | strip }}</p>
+      {% endif %}
+      <div class="rf-row">
+        <a class="rf-btn rf-btn--small" href="{{ '/projects/' | relative_url }}">← All projects</a>
+      </div>
+    </div>
+  </div>
+</section>
