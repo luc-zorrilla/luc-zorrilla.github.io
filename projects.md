@@ -4,7 +4,7 @@ title: Projects
 description: Selected projects and interactive simulations.
 ---
 
-<section class="rf-section rf-grid-bg">
+<section class="rf-section">
   <div class="rf-shell">
     <div class="section-head">
       <h2>Projects</h2>

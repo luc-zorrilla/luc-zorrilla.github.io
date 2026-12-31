@@ -468,7 +468,6 @@ body { margin: 0; }
 .about-section {
   position: relative;
   background:
-    radial-gradient(circle, #ffffff10 0 1px, transparent 1.7px) 0 0 / 24px 24px,
     radial-gradient(at 12% 18%, #05df7214, transparent 45%),
     radial-gradient(at 88% 82%, #8b5cf616, transparent 50%),
     linear-gradient(180deg, var(--rf-bg-alt) 0%, #0a1120 100%);
