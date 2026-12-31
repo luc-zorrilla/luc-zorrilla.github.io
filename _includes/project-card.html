@@ -5,7 +5,7 @@
     {% if project.coming_soon %}
       {{ project.title }}
     {% else %}
-      <a href="{{ project_link }}">{{ project.title }}</a>
+      <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
     {% endif %}
   </h3>
   {% if project.question %}

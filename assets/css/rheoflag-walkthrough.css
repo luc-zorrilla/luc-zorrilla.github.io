@@ -1,0 +1,55 @@
+/* RheoFlag paper walkthrough figures */
+
+.rf-paper-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;
+  margin: 1.35rem 0 1.6rem;
+}
+
+.rf-paper-figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.rf-paper-figure--single {
+  max-width: 29rem;
+  margin: 1.35rem auto 1.65rem;
+}
+
+.rf-paper-figure--wide {
+  max-width: 40rem;
+  margin: 1.35rem auto 1.65rem;
+}
+
+.rf-paper-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0.55rem;
+  border: 1px solid var(--rf-border-strong);
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.rf-paper-figure figcaption {
+  margin-top: 0.5rem;
+  color: var(--rf-muted);
+  font-size: 0.78rem;
+  line-height: 1.48;
+}
+
+.rf-paper-figure figcaption strong {
+  display: block;
+  margin-bottom: 0.12rem;
+  color: var(--rf-text);
+  font-family: var(--rf-font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .rf-paper-grid { grid-template-columns: 1fr; }
+}

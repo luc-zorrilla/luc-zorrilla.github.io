@@ -8,8 +8,11 @@ layout: default
         <div class="walkthrough-hero-head">
           <h1>{{ page.title }}</h1>
           <div class="rf-row walkthrough-actions">
+            {% if page.project_url %}
+              <a class="rf-btn rf-btn--primary" href="{{ page.project_url }}" target="_blank" rel="noopener">{{ page.project_label | default: "Open project" }} ↗</a>
+            {% endif %}
             {% if page.gui %}
-              <a class="rf-btn rf-btn--primary" href="{{ page.gui }}" target="_blank" rel="noopener">Launch interactive lab ↗</a>
+              <a class="rf-btn{% unless page.project_url %} rf-btn--primary{% endunless %}" href="{{ page.gui }}" target="_blank" rel="noopener">{{ page.gui_label | default: "Launch interactive lab" }} ↗</a>
             {% endif %}
             {% if page.repo %}
               <a class="rf-btn" href="{{ page.repo }}" target="_blank" rel="noopener">Source code ↗</a>

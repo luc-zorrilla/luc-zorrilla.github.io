@@ -5,11 +5,11 @@ Visual style: Totem/Ecublens-inspired dark ink + emerald + electric lime, purple
 
 ## Structure
 
-- `_projects/` — one entry per project (`/projects/<slug>/`); RheoFlag is a metadata stub that redirects to its project site, others are full walkthroughs
+- `_projects/` — one entry per project (`/projects/<slug>/`); all are walkthroughs, with RheoFlag also linking to its forward/inverse showcase site
 - `_layouts/walkthrough.html` — walkthrough shell with TOC, hero actions and prev/next
 - `_includes/media-figure.html` — reusable image/video figure for walkthrough media
 - `assets/css/walkthrough.css`, `assets/js/walkthrough.js` — prose, math, TOC, media gallery and clip playback
-- `assets/media/` — placeholder simulation/selected-work previews and About illustration (RheoFlag walkthrough media lives in the `RheoFlag` repo under `Web/public/walkthrough/`)
+- `assets/media/` — project media, including Selected Work simulation previews, paper figures for the RheoFlag walkthrough under `projects/rheoflag/paper/`, and About illustration (legacy generated clips live in the `RheoFlag` repo under `Web/public/walkthrough/`)
 - `assets/css/theme.css` — portable design system reusable by other projects (see `THEME.md`)
 - `assets/css/site.css` — portfolio-specific layout on top of the theme
 - `_data/links.yml` — contact and footer links
@@ -31,11 +31,12 @@ Or with `jekyll/jekyll` in Docker.
 
 1. `_data/links.yml`: contact and footer links (email and social profiles set; adjust as needed).
 2. `index.md` and `about.md`: placeholder hero/About copy and the SVG placeholder images in `assets/media/`.
-3. `_projects/*.md`: placeholder personal sentences and copy (RheoFlag metadata is live).
+3. `_projects/*.md`: placeholder personal sentences and copy (RheoFlag walkthrough and metadata are live).
 4. `assets/cv/CV.pdf` and `cv.md`: real CV.
 5. `bibliography.bib`: publications are populated from ORCID, with a placeholder incoming RheoFlag entry — replace that entry when details are available, then run `python3 scripts/build_publications.py` and commit `_data/publications.json`.
 
 ## Live URLs
 
 - Portfolio: https://luc-zorrilla.github.io/
-- RheoFlag project site: https://luc-zorrilla.github.io/RheoFlag/forward/ (preset-first forward showcase) and https://luc-zorrilla.github.io/RheoFlag/inverse/ (future inverse showcase); root `/RheoFlag/` redirects to `/RheoFlag/forward/` (separate `RheoFlag` repo, GitHub Actions, no Jekyll)
+- RheoFlag walkthrough: https://luc-zorrilla.github.io/projects/rheoflag/
+- RheoFlag project site: https://luc-zorrilla.github.io/RheoFlag/forward/ (preset-first forward showcase) and https://luc-zorrilla.github.io/RheoFlag/inverse/ (inverse showcase); root `/RheoFlag/` redirects to `/RheoFlag/forward/` (separate `RheoFlag` repo, GitHub Actions, no Jekyll)
