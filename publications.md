@@ -20,7 +20,8 @@ description: Publications and preprints.
             <div>
               <h3>{{ pub.title }}</h3>
               <p class="pub-authors">{{ pub.author }}</p>
-              <p class="pub-venue">{{ pub.venue }}{% if pub.note %} · <span class="rf-chip rf-chip--orange">{{ pub.note }}</span>{% endif %}</p>
+              {% assign pub_note = pub.note | strip %}
+              <p class="pub-venue">{{ pub.venue }}{% if pub_note != "" %} · <span class="rf-chip rf-chip--orange">{{ pub_note }}</span>{% endif %}</p>
               <div class="pub-links">
                 {% if pub.doi %}<a class="rf-link" href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">DOI ↗</a>{% endif %}
                 {% if pub.url %}<a class="rf-link" href="{{ pub.url }}" target="_blank" rel="noopener">Preprint ↗</a>{% endif %}
