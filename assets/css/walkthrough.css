@@ -96,9 +96,12 @@
   margin-inline: auto;
 }
 .walkthrough-hero-loop .sw-loop-route {
+  position: relative;
   flex-direction: column;
-  gap: 0.35rem;
-  padding: 0.3rem 0.25rem;
+  justify-content: center;
+  gap: 0;
+  min-height: 6.25rem;
+  padding: 0.45rem 0.25rem;
 }
 .walkthrough-hero-loop .sw-loop-route--forward {
   grid-column: 1;
@@ -108,14 +111,35 @@
   grid-column: 2;
   grid-row: 2;
 }
+.walkthrough-hero-loop .sw-loop-label {
+  position: relative;
+  z-index: 1;
+  padding-block: 0.44rem;
+  background: linear-gradient(#ff9d3c24, #ff9d3c24), #0b1424;
+}
+.walkthrough-hero-loop .sw-loop-route--inverse .sw-loop-label {
+  background: linear-gradient(#8b5cf624, #8b5cf624), #0b1424;
+}
+.walkthrough-hero-loop .sw-loop-route--forward:hover .sw-loop-label,
+.walkthrough-hero-loop .sw-loop-route--forward:focus-visible .sw-loop-label {
+  background: linear-gradient(#ff9d3c3d, #ff9d3c3d), #0b1424;
+}
+.walkthrough-hero-loop .sw-loop-route--inverse:hover .sw-loop-label,
+.walkthrough-hero-loop .sw-loop-route--inverse:focus-visible .sw-loop-label {
+  background: linear-gradient(#8b5cf63d, #8b5cf63d), #0b1424;
+}
 .walkthrough-hero-loop .sw-loop-arrow {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
   width: 2px;
-  height: 2.4rem;
+  height: auto;
   margin: 0;
-  transform: none;
+  transform: translateX(-50%);
 }
 .walkthrough-hero-loop .sw-loop-route:hover .sw-loop-arrow {
-  transform: scaleY(1.03);
+  transform: translateX(-50%) scaleY(1.03);
 }
 .walkthrough-hero-loop .sw-loop-route--forward .sw-loop-arrow {
   background: linear-gradient(180deg, #ff9d3c, #ffd08a);
@@ -157,11 +181,31 @@
   border-bottom: 8px solid #c4b5fd;
   transform: translateX(-50%);
 }
+.walkthrough-hero-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-width: 46rem;
+  margin-bottom: 1.35rem;
+}
+.walkthrough-question {
+  margin: 0;
+  color: var(--rf-text-soft);
+  font-size: clamp(0.98rem, 1.6vw, 1.08rem);
+  font-style: italic;
+  line-height: 1.55;
+}
 .walkthrough-lede {
   font-size: clamp(1.02rem, 2vw, 1.22rem);
   color: var(--rf-text-soft);
   max-width: 46rem;
-  margin: 0 0 1.4rem;
+  margin: 0;
+}
+.walkthrough-summary {
+  margin: 0;
+  color: var(--rf-muted);
+  font-size: 0.9rem;
+  line-height: 1.62;
 }
 .walkthrough-hero .card-meta { margin-bottom: 1.35rem; }
 .walkthrough-actions { gap: 0.65rem; }
@@ -176,7 +220,7 @@
 .walkthrough-hero-grid .walkthrough-hero-head { display: contents; }
 .walkthrough-hero-grid .walkthrough-actions { order: 1; }
 .walkthrough-hero-grid .walkthrough-hero-head h1 { margin: 0; }
-.walkthrough-hero-grid .walkthrough-lede { margin: 0; }
+.walkthrough-hero-grid .walkthrough-hero-text { margin-bottom: 0; }
 .walkthrough-hero-grid .card-meta { margin: 0; }
 @media (max-width: 860px) {
   .walkthrough-hero-grid { grid-template-columns: 1fr; gap: 1.5rem; }

@@ -23,11 +23,19 @@ layout: default
             <a class="rf-btn" href="{{ '/projects/' | relative_url }}">← All projects</a>
           </div>
         </div>
-        {% if page.lede %}
-          <p class="walkthrough-lede">{{ page.lede | strip }}</p>
-        {% elsif page.summary %}
-          <p class="walkthrough-lede">{{ page.summary | strip }}</p>
-        {% endif %}
+        <div class="walkthrough-hero-text">
+          {% if page.question %}
+            <p class="walkthrough-question">{{ page.question }}</p>
+          {% endif %}
+          {% if page.lede %}
+            <p class="walkthrough-lede">{{ page.lede | strip }}</p>
+          {% elsif page.summary %}
+            <p class="walkthrough-lede">{{ page.summary | strip }}</p>
+          {% endif %}
+          {% if page.lede and page.summary %}
+            <p class="walkthrough-summary">{{ page.summary | strip }}</p>
+          {% endif %}
+        </div>
         {% if page.tags %}
           <div class="card-meta">
             {% for tag in page.tags %}
