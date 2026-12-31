@@ -6,7 +6,7 @@ order: 1
 eyebrow: "SIMULATION & INFERENCE"
 description: "RheoFlag: client-side viscoelastic filament simulation and parameter inference showcase, hosted on the project site."
 summary: >
-  Viscoelastic filament simulation and parameter inference in Python/NumPy/SciPy, with a client-side Pyodide GUI, desktop forward/inverse application, and reproducible media. Soon under scientific review.
+  Simulation (forward) and parameter inference (inverse) of a viscoelastic filament under an external flow field. Run showcase online, or full app on Desktop (Python). Soon under scientific review.
 tags:
   - { label: "Python / NumPy / SciPy", tone: accent }
   - { label: "Pyodide · WebAssembly", tone: purple }
