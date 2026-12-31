@@ -8,9 +8,13 @@ description: "PIV data analysis and signal-processing pipeline for phase and gai
 summary: >
   PIV (Particle Image Velocimetry) data analysis and signal-processing pipeline. Python scripts for TIFF to PIV conversion, spectrogram and phase analysis, gait identification, and head-circle analysis. It grew out of my PhD work on flagellar dynamics, where clean signal processing made the difference between noisy traces and usable physics.
 tags:
+  - { label: "High-speed recording", tone: accent }
+  - { label: "Microscopy", tone: purple }
+  - { label: "PIV", tone: orange }
+  - { label: "Time series", tone: accent }
+  - { label: "Signal Processing", tone: purple }
+  - { label: "Synchronisation", tone: orange }
   - { label: "Python", tone: accent }
-  - { label: "PIV analysis", tone: purple }
-  - { label: "Signal processing", tone: orange }
 repo: "https://github.com/luc-zorrilla/FlagSync"
 ---
 
