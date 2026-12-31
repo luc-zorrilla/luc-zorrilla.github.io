@@ -2,7 +2,7 @@
   {
     "key": "zorrilla2026rheoflag",
     "type": "unpublished",
-    "author": "Zorrilla, Luc",
+    "author": "Zorrilla, Luc and Polin, Marco",
     "title": "RheoFlag: Viscoelastic Filament Simulation and Parameter Inference",
     "year": "2026",
     "venue": "",
@@ -10,7 +10,7 @@
     "url": "",
     "pdf": "",
     "note": "Incoming",
-    "bibtex": "@unpublished{zorrilla2026rheoflag,\n  author = {Zorrilla, Luc},\n  title  = {RheoFlag: Viscoelastic Filament Simulation and Parameter Inference},\n  year   = {2026},\n  note   = {Incoming}\n}"
+    "bibtex": "@unpublished{zorrilla2026rheoflag,\n  author = {Zorrilla, Luc and Polin, Marco},\n  title  = {RheoFlag: Viscoelastic Filament Simulation and Parameter Inference},\n  year   = {2026},\n  note   = {Incoming}\n}"
   },
   {
     "key": "zorrilla2025hydrodynamics",
