@@ -1,5 +1,5 @@
 {% if include.src %}
-  <figure class="media-figure{% if include.card %} media-figure--card{% endif %}">
+  <figure class="media-figure{% if include.card %} media-figure--card{% endif %}{% if include.class %} {{ include.class }}{% endif %}">
     {% if include.video %}
       <video
         controls

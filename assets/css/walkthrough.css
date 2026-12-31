@@ -314,7 +314,7 @@
   font-size: 0.84rem;
   line-height: 1.55;
 }
-.media-figure figcaption strong {
+.media-figure figcaption > strong:first-child {
   display: block;
   margin-bottom: 0.2rem;
   color: var(--rf-text);
@@ -347,10 +347,21 @@
   font-size: 0.8rem;
   line-height: 1.5;
 }
-.walkthrough-body .media-figure--card figcaption strong {
+.walkthrough-body .media-figure--card figcaption > strong:first-child {
   margin-bottom: 0.2rem;
   font-size: 0.95rem;
 }
+/* Published paper figures: white page cards on the dark theme. */
+.walkthrough-body .media-figure--paper {
+  max-width: 44rem;
+}
+.walkthrough-body .media-figure--paper img {
+  background: #ffffff;
+  padding: clamp(0.5rem, 1.6vw, 0.9rem);
+  border-color: var(--rf-border-strong);
+  border-radius: 10px;
+}
+.walkthrough-body .media-figure--narrow { max-width: 32rem; }
 .media-note {
   margin: 0 0 1.1rem;
   color: var(--rf-muted);
