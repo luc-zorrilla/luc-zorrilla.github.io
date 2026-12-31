@@ -510,7 +510,8 @@ body { margin: 0; }
 .about-portrait img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  height: auto;
+  aspect-ratio: 719 / 1040;
   object-fit: cover;
   border-radius: 18px;
   border: 1px solid var(--rf-border-strong);
