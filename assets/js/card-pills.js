@@ -32,9 +32,8 @@
     var tolerance = 0.01;
 
     function score(perm) {
-      var rows = 1;
+      var unusedRows = [];
       var rowWidth = 0;
-      var ragged = 0;
 
       for (var i = 0; i < n; i++) {
         var width = widths[perm[i]];
@@ -43,15 +42,12 @@
         } else if (rowWidth + gap + width <= available + tolerance) {
           rowWidth += gap + width;
         } else {
-          var unused = Math.max(0, available - rowWidth);
-          ragged += unused * unused;
-          rows++;
+          unusedRows.push(Math.max(0, available - rowWidth));
           rowWidth = width;
         }
       }
 
-      var lastUnused = Math.max(0, available - rowWidth);
-      ragged += lastUnused * lastUnused;
+      unusedRows.push(Math.max(0, available - rowWidth));
 
       var inversions = 0;
       for (var a = 0; a < n; a++) {
@@ -60,15 +56,24 @@
         }
       }
 
-      return { rows: rows, ragged: ragged, inversions: inversions };
+      return {
+        rows: unusedRows.length,
+        unusedRows: unusedRows,
+        inversions: inversions,
+      };
     }
 
     function isBetter(candidate, best) {
       if (!best) return true;
       if (candidate.rows !== best.rows) return candidate.rows < best.rows;
-      if (Math.abs(candidate.ragged - best.ragged) > 0.01) {
-        return candidate.ragged < best.ragged;
+
+      /* Fill earlier rows first so pills only spill onto later lines. */
+      for (var i = 0; i < candidate.rows; i++) {
+        if (Math.abs(candidate.unusedRows[i] - best.unusedRows[i]) > 0.01) {
+          return candidate.unusedRows[i] < best.unusedRows[i];
+        }
       }
+
       return candidate.inversions < best.inversions;
     }
 
