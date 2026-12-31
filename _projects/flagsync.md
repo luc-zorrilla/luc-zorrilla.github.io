@@ -41,7 +41,7 @@ To find out, we need to keep the internal connections intact while blocking only
 
 We held single cells on a micropipette and recorded their beating flagella at high speed through a microscope. Tracer beads in the surrounding fluid and particle-image velocimetry (PIV) gave the instantaneous flow field. A tip-less silicon-nitride cantilever, only 0.65 µm thick, was then placed sideways between the two flagella to act as a local wall. In a uniflagellated mutant, where only one flagellum beats, the cantilever clearly confined the flow to one side without disturbing the beating itself (Fig. 1).
 
-{% include media-figure.html src="/assets/media/projects/flagsync/fig1-blocking.webp" alt="Flow field around a uniflagellated cell without and with the cantilever, showing that the cantilever confines the flow to one side" title="Figure 1 · Blocking the flow between flagella" caption=fig1_caption class="media-figure--paper" %}
+{% include media-figure.html src="/assets/media/projects/flagsync/fig1-blocking-dark.webp" alt="Flow field around a uniflagellated cell without and with the cantilever, showing that the cantilever confines the flow to one side" title="Figure 1 · Blocking the flow between flagella" caption=fig1_caption class="media-figure--paper" %}
 
 ## Reading the beat
 
@@ -81,13 +81,13 @@ yields the effective temperature $T_{\mathrm{eff}}$ from the slope of $P(\Delta\
 
 In wild-type cells, the flagella keep beating in phase whether the cantilever is present or not. The waveform, flow field, and phase difference look essentially the same in both configurations, and $\Delta\phi$ stays near the same in-phase plateau (Fig. 2).
 
-{% include media-figure.html src="/assets/media/projects/flagsync/fig2-wt-phase.webp" alt="Wild-type phase difference over time with and without the cantilever, both staying near the in-phase plateau" title="Figure 2 · Wild-type synchrony survives the cantilever" caption=fig2_caption class="media-figure--paper" %}
+{% include media-figure.html src="/assets/media/projects/flagsync/fig2-wt-phase-dark.webp" alt="Wild-type phase difference over time with and without the cantilever, both staying near the in-phase plateau" title="Figure 2 · Wild-type synchrony survives the cantilever" caption=fig2_caption class="media-figure--paper" %}
 
 We can go further by measuring the effective potential $U(\Delta\phi)$ that confines the phase difference around its plateau. In wild type, the fitted coupling strength is essentially unchanged by the cantilever: $\epsilon_{\mathrm{bulk}} = 0.434 \pm 0.04$ versus $\epsilon_{\mathrm{ctl}} = 0.402 \pm 0.06$ (Fig. 3). Internal coupling alone is enough for in-phase synchrony. The cantilever does make the phase fluctuations larger and slightly raises the beating frequency in bulk, a small hint that the flagella sense their mechanical surroundings.
 
 {% capture fig3_caption %}Effective potential U(Δφ) for wild-type cells, obtained by integrating the measured drift. The quadratic fit gives the coupling strength; with and without the cantilever the curves nearly coincide.{% endcapture %}
 
-{% include media-figure.html src="/assets/media/projects/flagsync/fig3-wt-potential.webp" alt="Effective potential of the wild-type phase difference with and without the cantilever, showing nearly identical quadratic curves" title="Figure 3 · The coupling well is unchanged" caption=fig3_caption class="media-figure--paper media-figure--narrow" %}
+{% include media-figure.html src="/assets/media/projects/flagsync/fig3-wt-potential-dark.webp" alt="Effective potential of the wild-type phase difference with and without the cantilever, showing nearly identical quadratic curves" title="Figure 3 · The coupling well is unchanged" caption=fig3_caption class="media-figure--paper media-figure--narrow" %}
 
 ## ptx1: anti-phase needs hydrodynamics
 
@@ -95,7 +95,7 @@ We can go further by measuring the effective potential $U(\Delta\phi)$ that conf
 
 The *ptx1* mutant has weaker internal coupling. In bulk, its flagella alternate between in-phase and anti-phase synchrony. With the cantilever in place, the long anti-phase intervals vanish: the cell stays in phase except for brief anti-phase-like excursions lasting less than 200 ms (Fig. 4). Its in-phase synchrony remains, with a similar coupling strength to bulk. Anti-phase synchrony, by contrast, requires the hydrodynamic coupling that the cantilever removes — its effective potential is shallower and has the opposite sign in the Adler description.
 
-{% include media-figure.html src="/assets/media/projects/flagsync/fig4-ptx1-traces.webp" alt="ptx1 phase-difference traces in bulk and with the cantilever, showing long anti-phase plateaus disappearing with the cantilever" title="Figure 4 · Anti-phase disappears without hydrodynamic coupling" caption=fig4_caption class="media-figure--paper" %}
+{% include media-figure.html src="/assets/media/projects/flagsync/fig4-ptx1-traces-dark.webp" alt="ptx1 phase-difference traces in bulk and with the cantilever, showing long anti-phase plateaus disappearing with the cantilever" title="Figure 4 · Anti-phase disappears without hydrodynamic coupling" caption=fig4_caption class="media-figure--paper" %}
 
 ## Takeaway
 
