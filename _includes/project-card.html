@@ -3,6 +3,9 @@
 <article class="rf-card {% if project.accent %}rf-card--glow{% else %}rf-card--accent-bar{% endif %}">
   <p class="rf-eyebrow">{{ project.eyebrow }}</p>
   <h3 class="card-title"><a href="{{ project_link }}">{{ project.title }}</a></h3>
+  {% if project.question %}
+    <p class="card-question">{{ project.question }}</p>
+  {% endif %}
   <p class="card-desc">{{ project.summary | strip }}</p>
   <div class="card-meta">
     {% for tag in project.tags %}

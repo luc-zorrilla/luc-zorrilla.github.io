@@ -4,6 +4,7 @@ title: RheoFlag
 hero_title: "Rheology of Viscoelastic filaments"
 order: 1
 eyebrow: "SIMULATION & INFERENCE"
+question: "How can one infer optimal model parameters from experimental data?"
 description: "RheoFlag: client-side viscoelastic filament simulation and parameter inference showcase, hosted on the project site."
 summary: >
   Simulation (forward) and parameter inference (inverse) of a viscoelastic filament under an external flow field. Run showcase online, or full app on Desktop (Python). Soon under scientific review.

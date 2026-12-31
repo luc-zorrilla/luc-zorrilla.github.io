@@ -3,6 +3,7 @@ layout: walkthrough
 title: FlagSync
 order: 3
 eyebrow: "ANALYSIS · SIGNAL PROCESSING"
+question: "How can we extract clean phase and gait signals from noisy PIV data?"
 description: "PIV data analysis and signal-processing pipeline for phase and gait characterisation."
 summary: >
   PIV (Particle Image Velocimetry) data analysis and signal-processing pipeline. Python scripts for TIFF to PIV conversion, spectrogram and phase analysis, gait identification, and head-circle analysis. It grew out of my PhD work on flagellar dynamics, where clean signal processing made the difference between noisy traces and usable physics.

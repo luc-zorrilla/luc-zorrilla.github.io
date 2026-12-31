@@ -362,6 +362,13 @@ body { margin: 0; }
 .card-title { font-size: 1.2rem; margin-bottom: 0.5rem; }
 .card-title a { color: inherit; }
 .card-title a:hover { color: var(--rf-accent); text-decoration: none; }
+.card-question {
+  color: var(--rf-text-soft);
+  font-size: 0.93rem;
+  font-style: italic;
+  line-height: 1.45;
+  margin: 0 0 0.6rem;
+}
 .card-desc { color: var(--rf-text-soft); font-size: 0.93rem; margin: 0 0 1rem; }
 .card-meta { display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
 .card-foot { display: flex; gap: 0.8rem; align-items: center; flex-wrap: wrap; margin-top: auto; }

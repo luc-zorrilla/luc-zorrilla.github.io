@@ -3,6 +3,7 @@ layout: walkthrough
 title: ExperimentalDesign
 order: 2
 eyebrow: "RESEARCH · BAYESIAN OPTIMIZATION"
+question: "How can we choose experiments that are as informative as possible?"
 description: "Optimal experiment design with adjoint-accelerated Bayesian inference."
 summary: >
   Optimal experiment design with adjoint-accelerated Bayesian inference. Python implementations of 1D Poisson and spherical Poisson experiment design problems, benchmark analyses, and desktop GUI applications. I started this project to make Bayesian experiment design easier to explore interactively, and it has become a testing ground for adjoint methods and numerical benchmarks.

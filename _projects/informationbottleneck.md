@@ -3,6 +3,7 @@ layout: walkthrough
 title: InformationBottleneck
 order: 5
 eyebrow: "INFORMATION THEORY · DYNAMICAL SYSTEMS"
+question: "How much detail can we discard without losing a system's relevant information?"
 description: "Exact and variational information bottleneck analysis of dynamical systems."
 summary: >
   Information bottleneck analysis for dynamical systems: exact IB utilities, variational IB building blocks, and system models spanning Lorenz, Stuart-Landau, Kuramoto, and more. I built it as a compact toolkit for comparing exact and variational bottlenecks across the dynamical systems I care about.
