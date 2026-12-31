@@ -18,7 +18,7 @@ tags:
 paper: "https://doi.org/10.1103/zjr8-3tyj"
 hero_image: "/assets/media/projects/flagsync/prl-key-image.webp"
 hero_image_alt: "Chlamydomonas cell with its two flagella traced in blue, cyan, and purple beside a thin cantilever blocking flow between them"
-hero_image_caption: "PRL key image: two <em>Chlamydomonas reinhardtii</em> flagella separated by a tip-less cantilever."
+hero_image_caption: "Two <em>Chlamydomonas reinhardtii</em> flagella separated by a tip-less cantilever."
 repo: "https://github.com/luc-zorrilla/FlagSync"
 ---
 
