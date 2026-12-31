@@ -24,5 +24,4 @@ exclude:
   - bibliography.bib
   - README.md
   - THEME.md
-  - about-proposal.txt
   - .gitignore
