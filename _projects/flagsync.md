@@ -8,13 +8,16 @@ description: "PIV data analysis and signal-processing pipeline for phase and gai
 summary: >
   Fine-tuned experiments with high-speed recording and particle-image velocimetry, along with physical analysis of complex time-series, show that intracellular coupling is necessary and sufficient for flagellar coupling in single eukaryotic cells. Published in PRL with editor's highlight.
 tags:
-  - { label: "High-speed recording", tone: accent }
-  - { label: "Microscopy", tone: purple }
-  - { label: "PIV", tone: orange }
-  - { label: "Time series", tone: accent }
-  - { label: "Signal Processing", tone: purple }
-  - { label: "Synchronisation", tone: orange }
-  - { label: "Python", tone: accent }
+  - { label: "High-speed recording", tone: blue }
+  - { label: "Microscopy", tone: blue }
+  - { label: "PIV", tone: blue }
+  - { label: "Time series", tone: blue }
+  - { label: "Signal Processing", tone: blue }
+  - { label: "Synchronisation", tone: blue }
+  - { label: "Python", tone: purple }
+  - { label: "Teamwork & collaboration", tone: rose }
+  - { label: "Project delivery & deadlines", tone: rose }
+  - { label: "Communication", tone: rose }
 paper: "https://doi.org/10.1103/zjr8-3tyj"
 hero_image: "/assets/media/projects/flagsync/prl-key-image.webp"
 hero_image_alt: "Chlamydomonas cell with its two flagella traced in blue, cyan, and purple beside a thin cantilever blocking flow between them"

@@ -9,6 +9,6 @@ description: "Data-driven learning methods for physical systems."
 summary: >
   Data-driven learning methods for physical systems. A work-in-progress project exploring systematic approaches for modelling complex phenomena from experimental data.
 tags:
-  - { label: "Physics-constrained machine learning", tone: accent }
+  - { label: "Physics-constrained machine learning", tone: blue }
 repo: "https://github.com/luc-zorrilla/DataDrivenLearning"
 ---

@@ -9,11 +9,14 @@ description: "Exact and variational information bottleneck analysis of dynamical
 summary: >
   Cilia arrays are high-dimensional systems and yet show long-range coordinated states called metachronal waves. Using information bottleneck techniques, I analyze experimental data of Didinium cilia arrays to obtain a low-dimensional representation of this dynamical system, uncovering most relevant physical phenomena. Ongoing Work.
 tags:
-  - { label: "Dynamical Systems", tone: accent }
-  - { label: "Deep Learning", tone: purple }
+  - { label: "Dynamical Systems", tone: orange }
+  - { label: "Deep Learning", tone: blue }
   - { label: "Dimensionality Reduction", tone: orange }
-  - { label: "Information theory", tone: accent }
-  - { label: "Optimisation", tone: purple }
+  - { label: "Information theory", tone: orange }
+  - { label: "Optimisation", tone: orange }
   - { label: "Variational methods", tone: orange }
-  - { label: "Python", tone: accent }
+  - { label: "Python", tone: purple }
+  - { label: "Teamwork & collaboration", tone: rose }
+  - { label: "Project delivery & deadlines", tone: rose }
+  - { label: "Communication", tone: rose }
 ---

@@ -224,6 +224,8 @@
 .rf-chip--accent { border-color: #05df7266; background: #05df7215; color: var(--rf-accent); }
 .rf-chip--purple { border-color: #8b5cf666; background: #8b5cf615; color: #c4b5fd; }
 .rf-chip--orange { border-color: #ff9d3c66; background: #ff9d3c15; color: #ffc785; }
+.rf-chip--blue { border-color: #38bdf866; background: #38bdf815; color: #bae6fd; }
+.rf-chip--rose { border-color: #fb718566; background: #fb718515; color: #fecdd3; }
 
 .rf-eyebrow {
   font-family: var(--rf-font-mono);

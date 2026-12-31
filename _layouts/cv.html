@@ -32,10 +32,26 @@ layout: default
       <div class="cv-band-head">
         <h2 id="cv-core-skills" class="cv-section-label">Core skills</h2>
       </div>
-      <div class="cv-chip-row">
-        {% for skill in core_skills %}
-          {% assign tone = cv.skill_tones[skill] %}
-          <span class="rf-chip cv-skill-chip{% if tone %} rf-chip--{{ tone }}{% endif %}">{{ skill }}</span>
+      <div class="cv-skill-groups">
+        {% for group in cv.skill_groups %}
+          {% assign group_has_skill = false %}
+          {% for skill in core_skills %}
+            {% assign tone = cv.skill_tones[skill] %}
+            {% if tone == group.tone %}{% assign group_has_skill = true %}{% endif %}
+          {% endfor %}
+          {% if group_has_skill %}
+            <div class="cv-skill-group">
+              <span class="cv-skill-group-label">{{ group.label }}</span>
+              <div class="cv-chip-row">
+                {% for skill in core_skills %}
+                  {% assign tone = cv.skill_tones[skill] %}
+                  {% if tone == group.tone %}
+                    <span class="rf-chip cv-skill-chip rf-chip--{{ group.tone }}">{{ skill }}</span>
+                  {% endif %}
+                {% endfor %}
+              </div>
+            </div>
+          {% endif %}
         {% endfor %}
       </div>
     </section>
@@ -84,7 +100,8 @@ layout: default
                           {% endfor %}
                           {% assign extras = cv.project_extras[project_name] %}
                           {% for extra in extras %}
-                            <a class="rf-chip cv-skill-chip cv-chip--extra" href="{{ project_url }}">{{ extra }}</a>
+                            {% assign extra_tone = cv.skill_tones[extra] %}
+                            <a class="rf-chip cv-skill-chip{% if extra_tone %} rf-chip--{{ extra_tone }}{% endif %}" href="{{ project_url }}">{{ extra }}</a>
                           {% endfor %}
                         </div>
                       </div>

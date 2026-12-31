@@ -8,11 +8,11 @@ description: "Optimal experiment design with adjoint-accelerated Bayesian infere
 summary: >
   Optimal experiment design with adjoint-based Bayesian model inference. Python implementations of 1D Poisson and spherical Poisson experiment design problems. Ongoing work.
 tags:
-  - { label: "Design of Experiments", tone: accent }
-  - { label: "Bayesian Inference", tone: purple }
+  - { label: "Design of Experiments", tone: orange }
+  - { label: "Bayesian Inference", tone: orange }
   - { label: "Adjoint-based Optimization", tone: orange }
-  - { label: "Python", tone: accent }
-  - { label: "Information theory", tone: purple }
+  - { label: "Python", tone: purple }
+  - { label: "Information theory", tone: orange }
 repo: "https://github.com/luc-zorrilla/ExperimentalDesign"
 ---
 

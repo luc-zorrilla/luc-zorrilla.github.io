@@ -14,7 +14,7 @@ walkthrough_js: true
     <div class="hero-top">
       <div class="hero-copy">
         <h1>{{ site.title }}</h1>
-        <div class="hero-pills" aria-label="Research areas and tools">
+        <div class="hero-pills" aria-label="Research areas, technical skills, and soft skills">
           <div class="hero-pill-row">
             <span class="hero-pill hero-pill--accent">Computational Physics</span>
             <span class="hero-pill hero-pill--accent">Scientific Software</span>
@@ -22,8 +22,15 @@ walkthrough_js: true
           </div>
           <div class="hero-pill-row">
             <span class="hero-pill hero-pill--purple">Python · Julia · R · MATLAB</span>
-            <span class="hero-pill hero-pill--purple">Inverse Problems</span>
-            <span class="hero-pill hero-pill--purple">Bayesian Inference</span>
+          </div>
+          <div class="hero-pill-row">
+            <span class="hero-pill hero-pill--orange">Inverse Problems</span>
+            <span class="hero-pill hero-pill--orange">Bayesian Inference</span>
+          </div>
+          <div class="hero-pill-row">
+            <span class="hero-pill hero-pill--rose">Teamwork &amp; collaboration</span>
+            <span class="hero-pill hero-pill--rose">Project delivery &amp; deadlines</span>
+            <span class="hero-pill hero-pill--rose">Communication</span>
           </div>
         </div>
         <p class="pitch">I'm a postdoctoral researcher at <a class="hero-inline-link" href="https://www.epfl.ch/labs/lpl/" target="_blank" rel="noopener">EPFL's Living Patterns Lab</a>, working at the intersection of computational physics, scientific software, and data science. I analyze noisy high-dimensional data to model living systems — and build interactive tools that turn numerical methods into experiments anyone can explore.</p>

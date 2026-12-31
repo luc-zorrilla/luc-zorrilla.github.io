@@ -29,7 +29,7 @@ Optional light theme: `<html class="rf-theme-light">`.
 - **Layout:** `.rf-shell`, `.rf-section`, `.rf-stack`, `.rf-row`, `.rf-spacer`, `.rf-divider`
 - **Cards:** `.rf-card`, `.rf-card--glow`, `.rf-card--accent-bar`
 - **Interactive:** `.rf-btn`, `.rf-btn--primary`, `.rf-btn--purple`, `.rf-btn--small`
-- **Labels:** `.rf-chip`, `.rf-chip--accent`, `.rf-chip--purple`, `.rf-chip--orange`, `.rf-eyebrow`, `.rf-dot`, `.rf-muted`, `.rf-soft`, `.rf-mono`, `.rf-link`
+- **Labels:** `.rf-chip`, `.rf-chip--accent`, `.rf-chip--purple`, `.rf-chip--orange`, `.rf-chip--blue`, `.rf-chip--rose`, `.rf-eyebrow`, `.rf-dot`, `.rf-muted`, `.rf-soft`, `.rf-mono`, `.rf-link`
 
 ## Adapting RheoFlag Lab later
 

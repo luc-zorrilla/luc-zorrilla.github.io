@@ -7,6 +7,18 @@ profile:
     physics, data analysis, and scientific software. I turn complex, noisy data
     into models and tools that are easy to explore, test, and share.
 
+skill_groups:
+  - tone: accent
+    label: "Domains & research"
+  - tone: purple
+    label: "Programming & software"
+  - tone: orange
+    label: "Mathematical & statistical"
+  - tone: blue
+    label: "Data, ML & experimental"
+  - tone: rose
+    label: "Soft skills"
+
 core_skills:
   - "Computational Physics"
   - "Scientific Software"
@@ -18,39 +30,58 @@ core_skills:
   - "pandas"
   - "Deep Learning"
   - "MCMC methods"
+  - "Teamwork & collaboration"
+  - "Project delivery & deadlines"
+  - "Communication"
 
 skill_tones:
   "Computational Physics": accent
   "Scientific Software": accent
   "Data Science": accent
+  "Theoretical Biophysics": accent
+  "Active & Soft Matter": accent
+  "Collective Dynamics": accent
+
   "Python · Julia · R · MATLAB": purple
+  "Python": purple
   "C++": purple
-  "Inverse Problems": purple
-  "Inverse Problem": purple
-  "Bayesian Inference": purple
   "pandas": purple
-  "Deep Learning": purple
-  "Dimensionality Reduction": orange
-  "Optimisation": purple
-  "Variational methods": orange
-  "Adjoint-based Optimization": orange
-  "Time series": accent
-  "Signal Processing": purple
-  "Numerical methods": accent
-  "Statistical modelling": accent
+  "Vite": purple
+  "Software": purple
+
+  "Inverse Problems": orange
+  "Inverse Problem": orange
+  "Bayesian Inference": orange
+  "Parameter Inference": orange
   "MCMC methods": orange
   "Probabilistic programming": orange
-  "Statistical production workflow": orange
-  "Data quality & validation": orange
-  "Simulation": accent
-  "Dynamical Systems": accent
-  "Information theory": purple
-  "Physics-constrained machine learning": accent
-  "Design of Experiments": accent
-  "Theoretical Biophysics": accent
-  "Active & Soft Matter": purple
-  "Collective Dynamics": orange
+  "Optimisation": orange
+  "Variational methods": orange
+  "Adjoint-based Optimization": orange
+  "Dimensionality Reduction": orange
+  "PCA": orange
+  "Information theory": orange
+  "Design of Experiments": orange
+  "Numerical methods": orange
+  "Dynamical Systems": orange
+  "Simulation": orange
+  "Statistical modelling": orange
   "Stochastic modelling": orange
+
+  "Deep Learning": blue
+  "Physics-constrained machine learning": blue
+  "High-speed recording": blue
+  "Microscopy": blue
+  "PIV": blue
+  "Time series": blue
+  "Signal Processing": blue
+  "Synchronisation": blue
+  "Data quality & validation": blue
+  "Statistical production workflow": blue
+
+  "Teamwork & collaboration": rose
+  "Project delivery & deadlines": rose
+  "Communication": rose
 
 timeline:
   - id: epfl
@@ -163,6 +194,9 @@ variants:
       - "Data quality & validation"
       - "Deep Learning"
       - "C++"
+      - "Teamwork & collaboration"
+      - "Project delivery & deadlines"
+      - "Communication"
     focus:
       epfl: >-
         Building analysis workflows and interactive tools for high-dimensional
@@ -206,6 +240,9 @@ variants:
       - "Data Science"
       - "Inverse Problems"
       - "Scientific Software"
+      - "Teamwork & collaboration"
+      - "Project delivery & deadlines"
+      - "Communication"
     focus:
       epfl: >-
         Analysing high-dimensional biological data with statistical and
@@ -245,6 +282,9 @@ variants:
       - "Signal Processing"
       - "Scientific Software"
       - "Computational Physics"
+      - "Teamwork & collaboration"
+      - "Project delivery & deadlines"
+      - "Communication"
     focus:
       epfl: >-
         Exploring high-dimensional datasets with PCA, variational methods, and
@@ -284,6 +324,9 @@ variants:
       - "Physics-constrained machine learning"
       - "Inverse Problems"
       - "Data quality & validation"
+      - "Teamwork & collaboration"
+      - "Project delivery & deadlines"
+      - "Communication"
     focus:
       epfl: >-
         Developing information-bottleneck and physics-constrained learning
@@ -324,6 +367,10 @@ variants:
       - "Inverse Problems"
       - "Adjoint-based Optimization"
       - "Scientific Software"
+      - "Deep Learning"
+      - "Teamwork & collaboration"
+      - "Project delivery & deadlines"
+      - "Communication"
     focus:
       epfl: >-
         Working on dynamical-systems models of collective behaviour, combining
@@ -362,6 +409,9 @@ variants:
       - "C++"
       - "Bayesian Inference"
       - "Data quality & validation"
+      - "Teamwork & collaboration"
+      - "Project delivery & deadlines"
+      - "Communication"
     focus:
       epfl: >-
         Applying statistical-physics and information-theoretic methods to
@@ -402,6 +452,9 @@ variants:
       - "Deep Learning"
       - "Python · Julia · R · MATLAB"
       - "Scientific Software"
+      - "Teamwork & collaboration"
+      - "Project delivery & deadlines"
+      - "Communication"
     focus:
       epfl: >-
         Studying how collective dynamics emerge in living systems:

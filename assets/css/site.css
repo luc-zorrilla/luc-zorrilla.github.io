@@ -130,6 +130,24 @@ body { margin: 0; }
   background: linear-gradient(115deg, #8b5cf629, #8b5cf60f);
   box-shadow: 0 0 24px #8b5cf614;
 }
+.hero-pill--orange {
+  color: #ffd8a8;
+  border-color: #e6b27a66;
+  background: linear-gradient(115deg, #ff9d3c29, #e6b27a0f);
+  box-shadow: 0 0 24px #ff9d3c14;
+}
+.hero-pill--blue {
+  color: #bae6fd;
+  border-color: #38bdf866;
+  background: linear-gradient(115deg, #38bdf829, #38bdf80f);
+  box-shadow: 0 0 24px #38bdf814;
+}
+.hero-pill--rose {
+  color: #fecdd3;
+  border-color: #fb718566;
+  background: linear-gradient(115deg, #fb718529, #fb71850f);
+  box-shadow: 0 0 24px #fb718514;
+}
 .hero .pitch {
   font-size: clamp(1.02rem, 2vw, 1.2rem);
   color: var(--rf-text-soft);
@@ -702,6 +720,41 @@ body { margin: 0; }
 .rf-chip--accent { border-color: #7ee2a833; background: #7ee2a80d; color: #a3e6be; }
 .rf-chip--purple { border-color: #9b87d933; background: #9b87d90d; color: #cbbfed; }
 .rf-chip--orange { border-color: #e6b27a33; background: #e6b27a0d; color: #eac49f; }
+.rf-chip--blue { border-color: #38bdf833; background: #38bdf80d; color: #bae6fd; }
+.rf-chip--rose { border-color: #fb718533; background: #fb71850d; color: #fecdd3; }
+
+/* Skill group legend ----------------------------------------------------- */
+.skill-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.9rem;
+  margin: -0.5rem 0 1.5rem;
+  color: var(--rf-muted);
+  font-size: 0.76rem;
+}
+.skill-legend-title {
+  font-family: var(--rf-font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rf-text-soft);
+}
+.skill-legend-item { display: inline-flex; align-items: center; gap: 0.35rem; }
+.skill-legend-swatch {
+  width: 0.62rem;
+  height: 0.62rem;
+  border-radius: 50%;
+  border: 1px solid;
+  display: inline-block;
+  flex: none;
+}
+.skill-legend-swatch--accent { background: #7ee2a8; border-color: #7ee2a8; box-shadow: 0 0 8px #7ee2a866; }
+.skill-legend-swatch--purple { background: #9b87d9; border-color: #9b87d9; box-shadow: 0 0 8px #9b87d966; }
+.skill-legend-swatch--orange { background: #e6b27a; border-color: #e6b27a; box-shadow: 0 0 8px #e6b27a66; }
+.skill-legend-swatch--blue { background: #38bdf8; border-color: #38bdf8; box-shadow: 0 0 8px #38bdf866; }
+.skill-legend-swatch--rose { background: #fb7185; border-color: #fb7185; box-shadow: 0 0 8px #fb718566; }
 
 .stat { display: flex; flex-direction: column; }
 .stat strong { font-family: var(--rf-font-display); font-size: 1.35rem; color: var(--rf-lime); }
@@ -872,10 +925,27 @@ body { margin: 0; }
   margin: 0;
 }
 .cv-chip-row { display: flex; flex-wrap: wrap; gap: 0.42rem; }
+.cv-skill-groups { display: flex; flex-direction: column; gap: 0.65rem; }
+.cv-skill-group {
+  display: grid;
+  grid-template-columns: 11.5rem minmax(0, 1fr);
+  gap: 0.3rem 0.9rem;
+  align-items: start;
+}
+.cv-skill-group + .cv-skill-group { padding-top: 0.65rem; border-top: 1px solid var(--rf-border); }
+.cv-skill-group-label {
+  font-family: var(--rf-font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  text-transform: uppercase;
+  color: var(--rf-muted);
+  padding-top: 0.3rem;
+}
 .cv-skill-chip { font-size: 0.72rem; padding: 0.26rem 0.58rem; line-height: 1.35; white-space: normal; }
 a.cv-skill-chip { text-decoration: none; transition: border-color 0.2s var(--rf-ease), color 0.2s var(--rf-ease), background 0.2s var(--rf-ease); }
 a.cv-skill-chip:hover { border-color: var(--rf-accent); color: var(--rf-text); text-decoration: none; }
-.cv-chip--extra { border-color: #e6b27a33; background: #e6b27a0d; color: #eac49f; }
 
 .cv-section-head { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
 .cv-section-head h2 {
@@ -1016,6 +1086,8 @@ a.cv-skill-chip:hover { border-color: var(--rf-accent); color: var(--rf-text); t
 @media (max-width: 600px) {
   .cv-timeline { --cv-timeline-pad: 1.55rem; --cv-timeline-x: 0.34rem; }
   .cv-entry-card { padding: 1rem; }
+  .cv-skill-group { grid-template-columns: 1fr; gap: 0.25rem; }
+  .cv-skill-group-label { padding-top: 0; }
   .cv-project { grid-template-columns: 1fr; gap: 0.25rem; }
   .cv-project-name { padding-top: 0; }
   .cv-contact { gap: 0.35rem 0.8rem; }
