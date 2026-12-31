@@ -106,11 +106,7 @@
       return bestOrder;
     }
 
-    /* Fallback for unusually long tag lists: longest pills first. */
-    order.sort(function (a, b) {
-      if (Math.abs(widths[b] - widths[a]) > 0.01) return widths[b] - widths[a];
-      return a - b;
-    });
+    /* Fallback for long tag lists: keep authored order so skill groups stay together. */
     return order;
   }
 
