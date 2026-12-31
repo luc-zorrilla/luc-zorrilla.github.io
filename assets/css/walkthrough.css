@@ -64,13 +64,98 @@
 }
 .walkthrough-hero-loop .sw-loop {
   width: 100%;
-  min-height: 15.5rem;
+  min-height: 0;
   margin-top: 0;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: auto auto auto;
+  gap: 0.4rem 0.65rem;
+  padding: 0.65rem;
+}
+.walkthrough-hero-loop .sw-loop-pane {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.5rem 0.65rem;
+}
+.walkthrough-hero-loop .sw-loop-pane--params {
+  grid-column: 1 / -1;
+  grid-row: 1;
+}
+.walkthrough-hero-loop .sw-loop-pane--filament {
+  grid-column: 1 / -1;
+  grid-row: 3;
+}
+.walkthrough-hero-loop .sw-loop-pane-label {
+  flex: 0 0 4.5rem;
 }
 .walkthrough-hero-loop .sw-loop-glyph {
+  width: 100%;
   height: auto;
-  flex: 1;
-  min-height: 3.75rem;
+  max-width: 14rem;
+  min-height: 0;
+  margin-inline: auto;
+}
+.walkthrough-hero-loop .sw-loop-route {
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.3rem 0.25rem;
+}
+.walkthrough-hero-loop .sw-loop-route--forward {
+  grid-column: 1;
+  grid-row: 2;
+}
+.walkthrough-hero-loop .sw-loop-route--inverse {
+  grid-column: 2;
+  grid-row: 2;
+}
+.walkthrough-hero-loop .sw-loop-arrow {
+  width: 2px;
+  height: 2.4rem;
+  margin: 0;
+  transform: none;
+}
+.walkthrough-hero-loop .sw-loop-route:hover .sw-loop-arrow {
+  transform: scaleY(1.03);
+}
+.walkthrough-hero-loop .sw-loop-route--forward .sw-loop-arrow {
+  background: linear-gradient(180deg, #ff9d3c, #ffd08a);
+}
+.walkthrough-hero-loop .sw-loop-route--forward .sw-loop-arrow::before {
+  left: 50%;
+  top: -1px;
+  transform: translateX(-50%);
+}
+.walkthrough-hero-loop .sw-loop-route--forward .sw-loop-arrow::after {
+  left: 50%;
+  right: auto;
+  top: auto;
+  bottom: -4px;
+  border: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 8px solid #ffd08a;
+  transform: translateX(-50%);
+}
+.walkthrough-hero-loop .sw-loop-route--inverse .sw-loop-arrow {
+  background: repeating-linear-gradient(180deg, #8b5cf6 0 6px, transparent 6px 11px);
+}
+.walkthrough-hero-loop .sw-loop-route--inverse .sw-loop-arrow::before {
+  left: 50%;
+  right: auto;
+  top: auto;
+  bottom: -1px;
+  transform: translateX(-50%);
+}
+.walkthrough-hero-loop .sw-loop-route--inverse .sw-loop-arrow::after {
+  left: 50%;
+  right: auto;
+  top: -4px;
+  bottom: auto;
+  border: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 8px solid #c4b5fd;
+  transform: translateX(-50%);
 }
 .walkthrough-lede {
   font-size: clamp(1.02rem, 2vw, 1.22rem);
