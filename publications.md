@@ -4,6 +4,7 @@ title: Publications
 description: Publications and preprints.
 ---
 
+{% assign rheoflag_project = site.projects | where: "title", "RheoFlag" | first %}
 <section class="rf-section">
   <div class="rf-shell">
     <div class="section-head">
@@ -20,9 +21,13 @@ description: Publications and preprints.
           </div>
           <div class="pub-list">
             {% for pub in group.items %}
-              <article class="pub-item">
+              {% assign pub_has_media = false %}
+              {% if pub.key == "zorrilla2026rheoflag" or pub.key == "zorrilla2025hydrodynamics" %}
+                {% assign pub_has_media = true %}
+              {% endif %}
+              <article class="pub-item{% if pub_has_media %} pub-item--media{% endif %}">
                 <span class="pub-index">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span>
-                <div>
+                <div class="pub-content">
                   <h3>{{ pub.title }}</h3>
                   <p class="pub-authors">{{ pub.author }}</p>
                   {% assign pub_note = pub.note | strip %}
@@ -38,6 +43,17 @@ description: Publications and preprints.
                     </details>
                   </div>
                 </div>
+                {% if pub.key == "zorrilla2026rheoflag" %}
+                  <div class="pub-media pub-media--diagram">
+                    <div class="card-showcase">
+                      {% include rheoflag-loop.html forward_url=rheoflag_project.project_url inverse_url=rheoflag_project.gui %}
+                    </div>
+                  </div>
+                {% elsif pub.key == "zorrilla2025hydrodynamics" %}
+                  <div class="pub-media pub-media--image">
+                    <img src="{{ '/assets/media/projects/flagsync/card-cantilever.webp' | relative_url }}" alt="Chlamydomonas cell with two flagella and a thin cantilever blocking flow between them" width="1450" height="460" loading="lazy" decoding="async">
+                  </div>
+                {% endif %}
               </article>
             {% endfor %}
           </div>
