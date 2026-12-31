@@ -237,6 +237,12 @@ body { margin: 0; }
   line-height: 1.7;
   margin: 0 0 1.2rem;
 }
+.sw-hint {
+  color: var(--rf-text);
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0 0 0.75rem;
+}
 .sw-media {
   display: flex;
   flex-direction: column;

@@ -1,7 +1,7 @@
 ---
 layout: walkthrough
 title: FlagSync
-order: 3
+order: 2
 eyebrow: "ANALYSIS · SIGNAL PROCESSING"
 question: "How can we extract clean phase and gait signals from noisy PIV data?"
 description: "PIV data analysis and signal-processing pipeline for phase and gait characterisation."

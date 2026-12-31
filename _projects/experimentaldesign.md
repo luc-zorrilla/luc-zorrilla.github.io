@@ -1,7 +1,7 @@
 ---
 layout: walkthrough
 title: ExperimentalDesign
-order: 2
+order: 3
 eyebrow: "RESEARCH · BAYESIAN OPTIMIZATION"
 question: "How can we choose experiments that are as informative as possible?"
 description: "Optimal experiment design with adjoint-accelerated Bayesian inference."

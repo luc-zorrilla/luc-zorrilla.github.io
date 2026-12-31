@@ -49,6 +49,7 @@ walkthrough_js: true
           <p class="sw-question">{{ flagship.question }}</p>
         </div>
         <p class="sw-summary">{{ flagship.summary | strip }}</p>
+        <p class="sw-hint"><strong>Play with showcases below!</strong></p>
         <nav class="sw-loop" aria-label="RheoFlag forward and inverse showcases">
           <div class="sw-loop-pane sw-loop-pane--params">
             <span class="sw-loop-pane-label">Parameters</span>

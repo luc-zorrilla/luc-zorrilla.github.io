@@ -1,7 +1,7 @@
 ---
 layout: walkthrough
 title: InformationBottleneck
-order: 5
+order: 4
 eyebrow: "INFORMATION THEORY · DYNAMICAL SYSTEMS"
 question: "How much detail can we discard without losing a system's relevant information?"
 description: "Exact and variational information bottleneck analysis of dynamical systems."
