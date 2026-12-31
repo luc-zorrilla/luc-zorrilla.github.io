@@ -27,7 +27,11 @@ math: true
 
 Flagella are the tiny beating appendages that let organisms such as *Chlamydomonas* swim and move fluid across cell surfaces. It was previously thought that neighbouring flagella stay in sync mainly because each one pushes on the fluid around the other, i.e., inter-flagellar hydrodynamic coupling was the main driver of synchronisation. But experiments on single cells showed that internal mechanical connections between the flagella are essential, leaving it unclear whether fluid-based coupling matters at all.
 
+{% include media-figure.html src="/assets/media/projects/flagsync/fig-overview-coupling.webp" alt="Right-facing Chlamydomonas-like cell with two flagella. Outside the cell, two vertical arrows show reciprocal flow and hydrodynamic coupling between the flagella. Inside the cell, purple basal bodies continue each flagellum and are joined at their proximal ends by a short orange striated fibre labelled as mechanical coupling." class="media-figure--diagram" %}
+
 To test this directly, we placed a very thin, tip-less cantilever — roughly 0.65 microns thick — between the two flagella of individual *Chlamydomonas* cells, blocking the flow from each flagellum from reaching the other. Wild-type cells kept beating in phase, showing that internal coupling is enough. In *ptx1* mutants, which have weaker internal coupling, the flagella exhibit a different form of synchrony — anti-phase — compared with the in-phase synchrony of wild-type cells. With the cantilever in place, and therefore without hydrodynamic coupling, they do not synchronise in anti-phase. At the single-cell level, flagellar coordination therefore depends on a balance between internal and external forces.
+
+{% include media-figure.html src="/assets/media/projects/flagsync/fig-overview-cantilever.webp" alt="The same cell with a horizontal cantilever inserted between the flagella. Dashed flow arrows stop at the cantilever, showing that hydrodynamic coupling is blocked, while the basal bodies remain linked by the striated fibre inside the cell." class="media-figure--diagram" %}
 
 ## The question
 

@@ -20,6 +20,9 @@ layout: default
             <a class="rf-btn" href="{{ '/projects/' | relative_url }}">← All projects</a>
           </div>
         </div>
+        {% if page.question %}
+          <p class="walkthrough-question">{{ page.question }}</p>
+        {% endif %}
         {% if page.lede %}
           <p class="walkthrough-lede">{{ page.lede | strip }}</p>
         {% elsif page.summary %}
