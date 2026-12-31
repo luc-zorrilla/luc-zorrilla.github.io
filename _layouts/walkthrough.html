@@ -3,7 +3,7 @@ layout: default
 ---
 <article class="walkthrough">
   <header class="walkthrough-hero">
-    <div class="rf-shell{% if page.hero_image %} walkthrough-hero-grid{% endif %}">
+    <div class="rf-shell{% if page.hero_image or page.loop_diagram %} walkthrough-hero-grid{% endif %}">
       <div class="walkthrough-hero-copy">
         <div class="walkthrough-hero-head">
           <h1>{{ page.title }}</h1>
@@ -43,6 +43,10 @@ layout: default
             <figcaption>{{ page.hero_image_caption }}</figcaption>
           {% endif %}
         </figure>
+      {% elsif page.loop_diagram %}
+        <div class="walkthrough-hero-media walkthrough-hero-loop">
+          {% include rheoflag-loop.html forward_url=page.project_url inverse_url=page.gui %}
+        </div>
       {% endif %}
     </div>
   </header>

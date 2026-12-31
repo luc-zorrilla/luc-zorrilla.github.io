@@ -57,6 +57,21 @@
   line-height: 1.45;
   margin-top: 0.55rem;
 }
+.walkthrough-hero-loop {
+  display: flex;
+  align-items: center;
+  align-self: center;
+}
+.walkthrough-hero-loop .sw-loop {
+  width: 100%;
+  min-height: 15.5rem;
+  margin-top: 0;
+}
+.walkthrough-hero-loop .sw-loop-glyph {
+  height: auto;
+  flex: 1;
+  min-height: 3.75rem;
+}
 .walkthrough-lede {
   font-size: clamp(1.02rem, 2vw, 1.22rem);
   color: var(--rf-text-soft);
@@ -81,6 +96,8 @@
 @media (max-width: 860px) {
   .walkthrough-hero-grid { grid-template-columns: 1fr; gap: 1.5rem; }
   .walkthrough-hero-media { justify-self: start; max-width: 22rem; }
+  .walkthrough-hero-loop { align-self: start; }
+  .walkthrough-hero-loop .sw-loop { min-height: 0; }
 }
 
 /* Two-column shell: prose + sticky TOC ----------------------------------- */
