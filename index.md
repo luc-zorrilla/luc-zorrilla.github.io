@@ -44,7 +44,7 @@ walkthrough_js: true
         <div class="sw-heading">
           <h2>Selected Work</h2>
           <span class="sw-sep" aria-hidden="true">—</span>
-          <h3><a class="sw-title-link" href="{{ flagship_link }}">{{ flagship.title }}</a></h3>
+          <h3><a class="sw-title-link" href="{{ flagship.url | relative_url }}">{{ flagship.title }}</a></h3>
           <p class="rf-eyebrow sw-tag">{{ flagship.eyebrow }}</p>
           <p class="sw-question">{{ flagship.question }}</p>
         </div>

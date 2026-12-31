@@ -1,13 +1,13 @@
 ---
-layout: redirect
+layout: walkthrough
 title: RheoFlag
 hero_title: "Rheology of Viscoelastic filaments"
 order: 1
 eyebrow: "SIMULATION & INFERENCE"
 question: "How can one infer optimal model parameters from experimental data?"
-description: "RheoFlag: client-side viscoelastic filament simulation and parameter inference showcase, hosted on the project site."
+description: "RheoFlag: viscoelastic filament simulation and parameter inference, with a short guide to the paper storyline."
 summary: >
-  Simulation (forward) and parameter inference (inverse) of a viscoelastic filament under an external flow field. Run showcase online, or full app on Desktop (Python). Soon under scientific review.
+  How does a viscoelastic filament bend, relax and respond to flow — and how can we recover its material properties from what we observe? Here we implement a model of a viscoelastic filament under an external flow field, which we use as ground truth data to solve an inverse problem that retrieves model parameters. Run showcase online, or full app on Desktop (Python). Soon under scientific review.
 tags:
   - { label: "Simulation", tone: accent }
   - { label: "Inverse Problem", tone: purple }
@@ -21,7 +21,70 @@ project_label: "Forward showcase"
 gui: "https://luc-zorrilla.github.io/RheoFlag/inverse/"
 gui_label: "Inverse showcase"
 repo: "https://github.com/luc-zorrilla/RheoFlag"
-redirect_to: "https://luc-zorrilla.github.io/RheoFlag/forward/"
 featured: true
 accent: true
+math: true
+extra_css: "/assets/css/rheoflag-walkthrough.css"
 ---
+
+## A filament in flow
+
+A slender viscoelastic filament is clamped at one end and pushed sideways by an imposed flow. The flow bends it, elastic stresses resist the bend, and internal viscous stresses set how quickly its shape can change. The same balance appears in three guises: a steady bent shape, a relaxation after a perturbation, and an oscillating tip in time-varying flow.
+
+The **forward problem** predicts the shape from known parameters and flow. The **inverse problem** starts from observations and asks which parameters could have produced them. You can explore both directions in the [forward showcase](https://luc-zorrilla.github.io/RheoFlag/forward/) and the [inverse showcase](https://luc-zorrilla.github.io/RheoFlag/inverse/). This page follows the story that connects them, from the forward model to a practical inversion recipe.
+
+## Counterbend: when shear resists bending
+
+The filament is modelled as a chain of segments that carry bending and shear deformations. Static shapes are found by solving for equilibrium, while dynamic trajectories come from integrating the equations of motion over time. As the number of segments grows, small-deflection shapes converge to the analytical solutions.
+
+A more distinctive check is the **counterbend**. Twist a shear-resistant filament at its middle and an extra inflection develops away from the driven point. The effect becomes more pronounced as shear elasticity grows relative to bending elasticity, measured by the stiffness ratio $\beta$.
+
+<figure class="rf-walk-figure">
+  <img src="{{ '/assets/media/projects/rheoflag/walkthrough/counterbend.webp' | relative_url }}" width="1534" height="911" alt="Stationary filament shapes under a middle torque for increasing shear-to-bending stiffness ratio beta." loading="lazy" decoding="async">
+  <figcaption><strong>Counterbend</strong> Stationary shapes of a filament held by a torque at its middle, scaled by the shear-to-bending stiffness ratio $\beta$. Increasing $\beta$ concentrates the response near the driven point and makes the middle inflection more visible.</figcaption>
+</figure>
+
+## Relaxation reveals the dominant timescale
+
+Release an initially bent filament and its tip moves back towards the straight shape. On a logarithmic plot the decay is a straight line, meaning that the tip relaxes exponentially with a single dominant timescale. Changing the internal bending viscosity $\tau_b$ separates two regimes. When internal dissipation is weak, relaxation is limited by hydrodynamic drag through the elasto-hydrodynamic timescale $\tau_{\mathrm{EH}}$. Once internal bending dissipation becomes the slowest process, the fitted timescale follows $\tau_b$ closely, so the tip motion becomes a direct probe of internal viscosity.
+
+<figure class="rf-walk-figure">
+  <img src="{{ '/assets/media/projects/rheoflag/walkthrough/tip-relaxation.webp' | relative_url }}" width="1759" height="799" alt="Left: normalized tip position decaying exponentially over time for increasing internal bending timescales. Right: fitted relaxation timescale against the true internal bending timescale." loading="lazy" decoding="async">
+  <figcaption><strong>Exponential relaxation and the dominant timescale</strong> Left: normalized tip position versus time for increasing internal bending timescales $\tau_b$ (colour). Right: fitted relaxation timescale against the true internal bending timescale. The fit follows $\tau_{\mathrm{EH}}+\tau_b$, so the internal timescale is recoverable once it dominates over hydrodynamic drag.</figcaption>
+</figure>
+
+## A spring–dashpot view of the oscillating tip
+
+The full filament has many degrees of freedom, but its tip response can be summarised by a much smaller model: a two-dimensional spring–dashpot. In oscillatory flow the tip amplitude as a function of frequency is well described by this harmonic model, which is simple enough to fit directly. The knee where the response starts to fall moves to lower frequency as $\tau_b$ increases. Comparing the fitted knee with the elastic-only ($\tau_b = 0$) elasto-hydrodynamic knee therefore gives a first estimate of how much internal dissipation matters.
+
+<figure class="rf-walk-figure">
+  <img src="{{ '/assets/media/projects/rheoflag/walkthrough/harmonic-response.webp' | relative_url }}" width="1502" height="927" alt="Tip amplitude response versus flow frequency for increasing internal bending timescales, with full-model points and spring-dashpot fits." loading="lazy" decoding="async">
+  <figcaption><strong>Spring–dashpot fit to the tip response</strong> Normalized tip amplitude versus flow frequency $\omega_0$ for increasing $\tau_b$ (colour). Dots are full-model simulations and lines are fits of the simple harmonic response; the knee moves to lower frequencies as internal dissipation grows.</figcaption>
+</figure>
+
+## Inverting the model in two passes
+
+When the full waveform is available, inversion searches for the parameter values that make the model prediction $M(\mathbf{p})$ best match the observations $D$, by minimising the mismatch between them. Searching the full parameter space at once is unnecessary when elastic and viscous parameters are independent. First estimate elastic parameters from a static or slow experiment. Then, with those elasticities fixed, estimate viscous parameters from a time-varying experiment such as a sinusoidal flow.
+
+<figure class="rf-walk-figure">
+  <img src="{{ '/assets/media/projects/rheoflag/walkthrough/two-pass-inversion.webp' | relative_url }}" width="1772" height="764" alt="Two-pass inference diagram: static or slow flow first infers elastic parameters Sp4 and beta, then time-varying flow infers viscous timescales tau_b and tau_s with elastic parameters fixed." loading="lazy" decoding="async">
+  <figcaption><strong>Two-pass inference</strong> Pass 1 uses static or slow flow to fix the elastic parameters $S_p^4$ and $\beta$. Pass 2 keeps them fixed and uses time-varying flow to infer the viscous timescales $\tau_b$ and $\tau_s$.</figcaption>
+</figure>
+
+## Choosing informative experiments
+
+The two passes are not equally well conditioned everywhere. For elastic parameters, uncertainty stays small at low flow amplitude and grows once the filament leaves the linear regime: the tip response is increasingly carried by filament extensibility, so states with different elasticities become harder to tell apart. For viscous parameters, uncertainty falls steeply as the forcing frequency increases and becomes acceptable only when the forcing reaches or exceeds the internal rate. Inferring bending and shear timescales together therefore requires a fast frequency window.
+
+<figure class="rf-walk-figure">
+  <img src="{{ '/assets/media/projects/rheoflag/walkthrough/inference-windows.webp' | relative_url }}" width="1759" height="799" alt="Left: normalized uncertainty in inferred elastic parameters versus flow amplitude for bending elasticity, shear elasticity, or both. Right: normalized uncertainty in inferred viscous timescales versus flow frequency for bending, shear, or both timescales." loading="lazy" decoding="async">
+  <figcaption><strong>Inference windows</strong> Left: normalized uncertainty of inferred elastic parameters versus flow amplitude $A$ for bending elasticity $S_p^4$, shear elasticity $\beta$, or both. Right: normalized uncertainty of inferred viscous timescales versus flow frequency $\omega_0$ for bending $\tau_b$, shear $\tau_s$, or both. Low amplitude keeps elastic inference linear; high frequency is needed to resolve viscous timescales.</figcaption>
+</figure>
+
+## A practical recipe
+
+- **Start with a quick tip-only check.** Fit the frequency response to estimate the order of magnitude of internal dissipation and locate the knee frequency.
+- **Sweep flow amplitude from low to high, staying as linear as possible.** Use static or slow data to infer elastic parameters with low uncertainty. Very low amplitudes may be noisier in real measurements.
+- **Fix the elastic parameters and sweep frequency around the knee, from high to low.** This probes the low-uncertainty regime needed for reliable viscous inference, including when several viscous timescales are unknown.
+- **Balance information against experimental constraints.** For example, high-frequency forcing may increase the risk of deflagellation, so the most informative sweep may not be the most practical one.
+
+Ready to try it? Open the [forward showcase](https://luc-zorrilla.github.io/RheoFlag/forward/) to vary the model and flow, or the [inverse showcase](https://luc-zorrilla.github.io/RheoFlag/inverse/) to recover parameters from observations.
