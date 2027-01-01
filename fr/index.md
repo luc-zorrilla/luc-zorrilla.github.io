@@ -25,7 +25,7 @@ walkthrough_js: true
       </div>
 
       <figure class="hero-media">
-        <img src="{{ '/assets/media/hero/luc-hiking-800.webp' | relative_url }}" srcset="{{ '/assets/media/hero/luc-hiking-800.webp' | relative_url }} 800w, {{ '/assets/media/hero/luc-hiking.webp' | relative_url }} 1400w" sizes="(max-width: 900px) 100vw, 50vw" alt="Luc Zorrilla debout sur une colline herbeuse surplombant un lac et des montagnes, les bras levés en pouce" width="1400" height="1050" fetchpriority="high" decoding="async">
+        <img src="{{ '/assets/media/hero/luc-hiking-800.webp' | relative_url }}" srcset="{{ '/assets/media/hero/luc-hiking-800.webp' | relative_url }} 800w, {{ '/assets/media/hero/luc-hiking.webp' | relative_url }} 1400w" sizes="(max-width: 900px) 100vw, 50vw" alt="Luc Zorrilla debout sur une colline herbeuse surplombant un lac et des montagnes, les bras levés et les pouces en l’air" width="1400" height="1050" fetchpriority="high" decoding="async">
       </figure>
     </div>
 

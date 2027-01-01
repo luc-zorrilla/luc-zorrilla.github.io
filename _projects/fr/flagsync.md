@@ -7,9 +7,9 @@ title: FlagSync
 order: 2
 eyebrow: "ANALYSE · TRAITEMENT DU SIGNAL"
 question: "La synchronisation des flagelles est-elle gouvernée par des mécanismes internes ou par l’hydrodynamique ?"
-description: "Analyse de données de vélocimétrie par image de particules et chaîne de traitement du signal pour caractériser la phase et la démarche."
+description: "Analyse des données de vélocimétrie par image de particules et chaîne de traitement du signal pour caractériser la phase et le motif de battement."
 summary: >
-  Des expériences finement réglées avec enregistrement haute vitesse et vélocimétrie par image de particules, complétées par une analyse physique de séries temporelles complexes, montrent que le couplage intracellulaire est nécessaire et suffisant pour le couplage des flagelles dans les cellules eucaryotes isolées. Publié dans PRL avec une sélection de la rédaction.
+  Des expériences finement réglées avec enregistrement haute vitesse et vélocimétrie par image de particules, complétées par une analyse physique de séries temporelles complexes, montrent que le couplage intracellulaire est nécessaire et suffisant pour le couplage des flagelles dans les cellules eucaryotes isolées. Publié dans PRL et mis en avant par la rédaction.
 tags:
   - { label: "Microscopie haute vitesse", tone: teal }
   - { label: "Vélocimétrie par image de particules", tone: teal }
@@ -41,11 +41,11 @@ math: true
 
 ## Vue d’ensemble
 
-Les flagelles sont les minuscules appendices battants qui permettent aux organismes comme *Chlamydomonas* de nager et de déplacer le fluide à la surface des cellules. On pensait auparavant que des flagelles voisins restent synchronisés principalement parce que chacun pousse sur le fluide entourant l’autre, c’est-à-dire que le couplage hydrodynamique inter-flagellaire était le moteur principal de la synchronisation. Mais des expériences sur des cellules isolées ont montré que des connexions mécaniques internes entre les flagelles sont essentielles, laissant ouvert la question de savoir si le couplage par le fluide compte réellement.
+Les flagelles sont les minuscules appendices battants qui permettent aux organismes comme *Chlamydomonas* de nager et de déplacer le fluide à la surface des cellules. On pensait auparavant que des flagelles voisins restaient synchronisés principalement parce que chacun poussait sur le fluide entourant l’autre, c’est-à-dire que le couplage hydrodynamique entre les flagelles était le moteur principal de la synchronisation. Mais des expériences sur des cellules isolées ont montré que des connexions mécaniques internes entre les flagelles sont essentielles, sans que l’on sache si le couplage par le fluide joue réellement un rôle.
 
 {% include media-figure.html src="/assets/media/projects/flagsync/fig-overview-coupling.webp" alt="Cellule de type Chlamydomonas orientée vers la droite avec deux flagelles. À l’extérieur de la cellule, deux flèches verticales montrent l’écoulement réciproque et le couplage hydrodynamique entre les flagelles. À l’intérieur de la cellule, des corps basaux violets prolongent chaque flagelle et sont reliés à leurs extrémités proximales par une courte fibre striée orange étiquetée comme couplage mécanique." class="media-figure--diagram" %}
 
-Pour tester cela directement, nous avons placé un microlevier très fin et sans pointe — épais d’environ 0,65 micron — entre les deux flagelles de cellules individuelles de *Chlamydomonas*, bloquant l’écoulement de chaque flagelle vers l’autre. Les cellules de type sauvage continuaient à battre en phase, montrant que le couplage interne suffit. Chez les mutants *ptx1*, dont le couplage interne est plus faible, les flagelles présentent une autre forme de synchronie — l’antiphase — comparée à la synchronie en phase des cellules de type sauvage. Avec le microlevier en place, et donc sans couplage hydrodynamique, ils ne se synchronisent pas en antiphase. À l’échelle d’une cellule isolée, la coordination des flagelles dépend donc d’un équilibre entre forces internes et externes.
+Pour tester cela directement, nous avons placé un microlevier très fin et sans pointe — épais d’environ 0,65 µm — entre les deux flagelles de cellules individuelles de *Chlamydomonas*, bloquant l’écoulement de chaque flagelle vers l’autre. Les cellules de type sauvage continuaient à battre en phase, montrant que le couplage interne suffit. Chez les mutants *ptx1*, dont le couplage interne est plus faible, les flagelles présentent une autre forme de synchronie — l’antiphase — par rapport à la synchronie en phase des cellules de type sauvage. Avec le microlevier en place, et donc sans couplage hydrodynamique, ils ne se synchronisent pas en antiphase. À l’échelle d’une cellule isolée, la coordination des flagelles dépend donc d’un équilibre entre forces internes et externes.
 
 {% include media-figure.html src="/assets/media/projects/flagsync/fig-overview-cantilever.webp" alt="La même cellule avec un microlevier horizontal inséré entre les flagelles. Les flèches pointillées d’écoulement s’arrêtent au microlevier, montrant que le couplage hydrodynamique est bloqué, tandis que les corps basaux restent reliés par la fibre striée à l’intérieur de la cellule." class="media-figure--diagram" %}
 
@@ -57,15 +57,15 @@ Pour le savoir, nous devons garder les connexions internes intactes tout en bloq
 
 ## Bloquer l’écoulement
 
-{% capture fig1_caption %}Champ d’écoulement autour d’une cellule uniflagellée sans (à gauche) et avec (à droite) le microlevier. Le microlevier confine l’écoulement d’un côté, bloquant la communication entre les deux flagelles.{% endcapture %}
+{% capture fig1_caption %}Champ d’écoulement autour d’une cellule uniflagellée sans (à gauche) et avec (à droite) le microlevier. Le microlevier limite l’écoulement à un côté, bloquant la communication entre les deux flagelles.{% endcapture %}
 
-Nous avons maintenu des cellules isolées sur une micropipette et enregistré leurs flagelles battants à haute vitesse au microscope. Des billes traceuses dans le fluide environnant et la vélocimétrie par image de particules ont fourni le champ d’écoulement instantané. Un microlevier sans pointe en nitrure de silicium, épais de seulement 0,65 µm, a ensuite été placé latéralement entre les deux flagelles pour agir comme une paroi locale. Dans un mutant uniflagellé, où un seul flagelle bat, le microlevier confine clairement l’écoulement d’un côté sans perturber le battement lui-même (fig. 1).
+Nous avons maintenu des cellules isolées sur une micropipette et enregistré leurs flagelles battants à haute vitesse au microscope. Des billes traceuses dans le fluide environnant et la vélocimétrie par image de particules ont fourni le champ d’écoulement instantané. Un microlevier sans pointe en nitrure de silicium, épais de seulement 0,65 µm, a ensuite été placé latéralement entre les deux flagelles pour agir comme une paroi locale. Dans un mutant uniflagellé, où un seul flagelle bat, le microlevier limite clairement l’écoulement à un côté sans perturber le battement lui-même (fig. 1).
 
-{% include media-figure.html src="/assets/media/projects/flagsync/fig1-blocking-dark.webp" alt="Champ d’écoulement autour d’une cellule uniflagellée sans et avec le microlevier, montrant que le microlevier confine l’écoulement d’un côté" title="Figure 1 · Bloquer l’écoulement entre les flagelles" caption=fig1_caption class="media-figure--paper" %}
+{% include media-figure.html src="/assets/media/projects/flagsync/fig1-blocking-dark.webp" alt="Champ d’écoulement autour d’une cellule uniflagellée sans et avec le microlevier, montrant que le microlevier limite l’écoulement à un côté" title="Figure 1 · Bloquer l’écoulement entre les flagelles" caption=fig1_caption class="media-figure--paper" %}
 
 ## Lire le battement
 
-L’écoulement oscillant local donne une horloge précise pour chaque flagelle. Chaque pic ou creux du signal d’écoulement marque un battement complet, de sorte que son timing définit une phase $\phi(t)$ qui avance d’un cycle par battement. À partir des deux phases, nous formons la différence de phase inter-flagellaire
+L’écoulement oscillant local donne une horloge précise pour chaque flagelle. Chaque pic ou creux du signal d’écoulement marque un battement complet, dont l’instant définit une phase $\phi(t)$ qui avance d’un cycle par battement. À partir des deux phases, nous formons la différence de phase entre les flagelles
 
 $$\Delta\phi = \frac{\phi_1 - \phi_2}{2\pi},$$
 
@@ -97,13 +97,13 @@ on obtient la température effective $T_{\mathrm{eff}}$ à partir de la pente de
 
 ## Type sauvage : le couplage interne suffit
 
-{% capture fig2_caption %}Différence de phase inter-flagellaire Δφ(t) chez les cellules de type sauvage avec (orange) et sans (violet) le microlevier. Les deux configurations restent proches de la valeur en phase Δφ = 0.{% endcapture %}
+{% capture fig2_caption %}Différence de phase entre flagelles Δφ(t) chez les cellules de type sauvage avec (orange) et sans (violet) le microlevier. Les deux configurations restent proches de la valeur en phase Δφ = 0.{% endcapture %}
 
 Chez les cellules de type sauvage, les flagelles continuent à battre en phase que le microlevier soit présent ou non. La forme d’onde, le champ d’écoulement et la différence de phase sont essentiellement les mêmes dans les deux configurations, et $\Delta\phi$ reste près du même plateau en phase (fig. 2).
 
 {% include media-figure.html src="/assets/media/projects/flagsync/fig2-wt-phase-dark.webp" alt="Différence de phase du type sauvage au cours du temps avec et sans le microlevier, restant toutes deux près du plateau en phase" title="Figure 2 · La synchronie du type sauvage résiste au microlevier" caption=fig2_caption class="media-figure--paper" %}
 
-Nous pouvons aller plus loin en mesurant le potentiel effectif $U(\Delta\phi)$ qui confine la différence de phase autour de son plateau. Chez le type sauvage, la force de couplage ajustée n’est pratiquement pas modifiée par le microlevier : $\epsilon_{\mathrm{bulk}} = 0.434 \pm 0.04$ contre $\epsilon_{\mathrm{ctl}} = 0.402 \pm 0.06$ (fig. 3). Le couplage interne suffit à lui seul à la synchronie en phase. Le microlevier augmente toutefois les fluctuations de phase et élève légèrement la fréquence de battement en volume, un petit indice que les flagelles perçoivent leur environnement mécanique.
+Nous pouvons aller plus loin en mesurant le potentiel effectif $U(\Delta\phi)$ qui confine la différence de phase autour de son plateau. Chez les cellules de type sauvage, la force de couplage ajustée n’est pratiquement pas modifiée par le microlevier : $\epsilon_{\mathrm{bulk}} = 0.434 \pm 0.04$ contre $\epsilon_{\mathrm{ctl}} = 0.402 \pm 0.06$ (fig. 3). Le couplage interne suffit à lui seul à la synchronie en phase. Le microlevier augmente toutefois les fluctuations de phase et élève légèrement la fréquence de battement par rapport à la situation sans microlevier, un petit indice que les flagelles perçoivent leur environnement mécanique.
 
 {% capture fig3_caption %}Potentiel effectif U(Δφ) pour les cellules de type sauvage, obtenu en intégrant la dérive mesurée. L’ajustement quadratique donne la force de couplage ; avec et sans le microlevier, les courbes coïncident presque.{% endcapture %}
 
@@ -111,15 +111,15 @@ Nous pouvons aller plus loin en mesurant le potentiel effectif $U(\Delta\phi)$ q
 
 ## ptx1 : l’antiphase a besoin de l’hydrodynamique
 
-{% capture fig4_caption %}Traces représentatives de la différence de phase pour les cellules ptx1. En volume (violet), la cellule visite à la fois les plateaux en phase et en antiphase ; avec le microlevier (orange), les longues périodes en antiphase disparaissent.{% endcapture %}
+{% capture fig4_caption %}Traces représentatives de la différence de phase pour les cellules ptx1. Sans le microlevier (violet), la cellule passe à la fois par les plateaux en phase et en antiphase ; avec le microlevier (orange), les longues périodes en antiphase disparaissent.{% endcapture %}
 
-Le mutant *ptx1* présente un couplage interne plus faible. En volume, ses flagelles alternent entre synchronie en phase et en antiphase. Avec le microlevier en place, les longs intervalles en antiphase disparaissent : la cellule reste en phase, hormis de brèves excursions de type antiphase durant moins de 200 ms (fig. 4). Sa synchronie en phase demeure, avec une force de couplage similaire à celle observée en volume. La synchronie en antiphase, en revanche, exige le couplage hydrodynamique que le microlevier supprime — son potentiel effectif est moins profond et de signe opposé dans la description d’Adler.
+Le mutant *ptx1* présente un couplage interne plus faible. Sans le microlevier, ses flagelles alternent entre synchronie en phase et en antiphase. Avec le microlevier en place, les longs intervalles en antiphase disparaissent : la cellule reste en phase, hormis de brèves excursions de type antiphase durant moins de 200 ms (fig. 4). Sa synchronie en phase demeure, avec une force de couplage similaire à celle observée sans le microlevier. La synchronie en antiphase, en revanche, exige le couplage hydrodynamique que le microlevier supprime — son potentiel effectif est moins profond et de signe opposé dans la description d’Adler.
 
-{% include media-figure.html src="/assets/media/projects/flagsync/fig4-ptx1-traces-dark.webp" alt="Traces de différence de phase ptx1 en volume et avec le microlevier, montrant que les longs plateaux en antiphase disparaissent avec le microlevier" title="Figure 4 · L’antiphase disparaît sans couplage hydrodynamique" caption=fig4_caption class="media-figure--paper" %}
+{% include media-figure.html src="/assets/media/projects/flagsync/fig4-ptx1-traces-dark.webp" alt="Traces de différence de phase ptx1 sans le microlevier et avec le microlevier, montrant que les longs plateaux en antiphase disparaissent avec le microlevier" title="Figure 4 · L’antiphase disparaît sans couplage hydrodynamique" caption=fig4_caption class="media-figure--paper" %}
 
 ## À retenir
 
-La synchronie en phase est gouvernée par des mécanismes internes ; bloquer la voie fluide la laisse intacte. L’hydrodynamique compte tout de même : elle stabilise l’état en antiphase du mutant *ptx1* faiblement couplé. La coordination au sein d’une cellule isolée résulte d’un équilibre entre forces internes et externes.
+La synchronie en phase est gouvernée par des mécanismes internes ; bloquer l’écoulement entre les flagelles la laisse intacte. L’hydrodynamique compte tout de même : elle stabilise l’état en antiphase du mutant *ptx1* faiblement couplé. La coordination au sein d’une cellule isolée résulte d’un équilibre entre forces internes et externes.
 
 ## Pour aller plus loin
 

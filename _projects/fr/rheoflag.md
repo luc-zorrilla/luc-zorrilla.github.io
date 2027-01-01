@@ -10,7 +10,7 @@ eyebrow: "SIMULATION ET INFÉRENCE"
 question: "Comment inférer les paramètres optimaux d’un modèle à partir de données expérimentales ?"
 description: "RheoFlag : simulation de filaments viscoélastiques et inférence de paramètres, avec un guide de l’article."
 summary: >
-  Comment un filament viscoélastique se plie-t-il, se relaxe-t-il et répond-il à un écoulement — et comment retrouver ses propriétés matérielles à partir de nos observations ? Nous implémentons ici un modèle de filament viscoélastique soumis à un champ d’écoulement externe, que nous utilisons comme données de référence pour résoudre un problème inverse qui retrouve les paramètres du modèle. Démonstrateur exécutable en ligne, ou application complète sur ordinateur (Python). Bientôt en cours de révision scientifique.
+  Comment un filament viscoélastique se plie-t-il, se relaxe-t-il et répond-il à un écoulement — et comment retrouver ses propriétés matérielles à partir de nos observations ? Nous implémentons ici un modèle de filament viscoélastique soumis à un champ d’écoulement externe, que nous utilisons comme données de référence pour résoudre un problème inverse qui retrouve les paramètres du modèle. Démonstrateur exécutable en ligne, ou application complète sur ordinateur (Python). Bientôt soumis à une évaluation scientifique.
 tags:
   - { label: "Problèmes inverses", tone: orange }
   - { label: "Dynamique ciliaire", tone: accent }
@@ -45,13 +45,13 @@ Le **problème direct** prédit la forme à partir de paramètres et d’un éco
 
 ## Contre-flexion : quand le cisaillement résiste à la flexion
 
-Le filament est modélisé comme une chaîne de segments portant des déformations de flexion et de cisaillement. Les formes statiques sont obtenues en résolvant l’équilibre, tandis que les trajectoires dynamiques proviennent de l’intégration des équations du mouvement au cours du temps. À mesure que le nombre de segments augmente, les formes en faible déflexion convergent vers les solutions analytiques.
+Le filament est modélisé comme une chaîne de segments portant des déformations de flexion et de cisaillement. Les formes statiques sont obtenues en résolvant l’équilibre, tandis que les trajectoires dynamiques proviennent de l’intégration des équations du mouvement au cours du temps. À mesure que le nombre de segments augmente, les formes à faible déflexion convergent vers les solutions analytiques.
 
-Un test plus caractéristique est la **contre-flexion**. Si l’on applique un couple au milieu d’un filament résistant au cisaillement, une inflexion supplémentaire apparaît à distance du point entraîné. L’effet s’accentue lorsque l’élasticité de cisaillement augmente par rapport à l’élasticité de flexion, mesurée par le rapport de rigidité $\beta$.
+Un test plus caractéristique est la **contre-flexion**. Si l’on applique un couple au milieu d’un filament résistant au cisaillement, une inflexion supplémentaire apparaît loin du point d’application. L’effet s’accentue lorsque le rapport de rigidité $\beta$, qui mesure l’élasticité de cisaillement par rapport à l’élasticité de flexion, augmente.
 
 <figure class="rf-walk-figure">
   <img src="{{ '/assets/media/projects/rheoflag/walkthrough/counterbend.webp' | relative_url }}" width="1534" height="911" alt="Formes stationnaires d’un filament sous un couple central pour un rapport de rigidité cisaillement-flexion bêta croissant." loading="lazy" decoding="async">
-  <figcaption><strong>Contre-flexion</strong> Formes stationnaires d’un filament soumis à un couple en son milieu, normalisées par le rapport de rigidité cisaillement-flexion $\beta$. L’augmentation de $\beta$ concentre la réponse près du point entraîné et rend l’inflexion centrale plus visible.</figcaption>
+  <figcaption><strong>Contre-flexion</strong> Formes stationnaires d’un filament soumis à un couple en son milieu, mises à l’échelle par le rapport de rigidité cisaillement-flexion $\beta$. L’augmentation de $\beta$ concentre la réponse près du point d’application et rend l’inflexion centrale plus visible.</figcaption>
 </figure>
 
 ## La relaxation révèle l’échelle de temps dominante
@@ -60,21 +60,21 @@ Libérez un filament initialement plié et son extrémité revient vers la forme
 
 <figure class="rf-walk-figure">
   <img src="{{ '/assets/media/projects/rheoflag/walkthrough/tip-relaxation.webp' | relative_url }}" width="1759" height="799" alt="Gauche : position normalisée de l’extrémité décroissant exponentiellement au cours du temps pour des échelles de temps de flexion interne croissantes. Droite : échelle de temps de relaxation ajustée en fonction de l’échelle de temps réelle de flexion interne." loading="lazy" decoding="async">
-  <figcaption><strong>Relaxation exponentielle et échelle de temps dominante</strong> Gauche : position normalisée de l’extrémité en fonction du temps pour des échelles de temps de flexion interne $\tau_b$ croissantes (couleur). Droite : échelle de temps de relaxation ajustée en fonction de l’échelle de temps réelle de flexion interne. L’ajustement suit $\tau_{\mathrm{EH}}+\tau_b$, de sorte que l’échelle de temps interne est récupérable dès qu’elle domine la traînée hydrodynamique.</figcaption>
+  <figcaption><strong>Relaxation exponentielle et échelle de temps dominante</strong> Gauche : position normalisée de l’extrémité en fonction du temps pour des échelles de temps de flexion interne $\tau_b$ croissantes (couleur). Droite : échelle de temps de relaxation ajustée en fonction de l’échelle de temps réelle de flexion interne. L’ajustement suit $\tau_{\mathrm{EH}}+\tau_b$, de sorte que l’échelle de temps interne peut être retrouvée dès qu’elle domine la traînée hydrodynamique.</figcaption>
 </figure>
 
 ## Une vue ressort-amortisseur de l’extrémité oscillante
 
-Le filament complet possède de nombreux degrés de liberté, mais sa réponse en extrémité peut être résumée par un modèle bien plus petit : un ressort-amortisseur bidimensionnel. Dans un écoulement oscillant, l’amplitude de l’extrémité en fonction de la fréquence est bien décrite par ce modèle harmonique, assez simple pour être ajusté directement. Le coude où la réponse commence à chuter se déplace vers les basses fréquences lorsque $\tau_b$ augmente. Comparer le coude ajusté au coude élasto-hydrodynamique purement élastique ($\tau_b = 0$) donne donc une première estimation de l’importance de la dissipation interne.
+Le filament complet possède de nombreux degrés de liberté, mais sa réponse de l’extrémité peut être résumée par un modèle bien plus petit : un ressort-amortisseur bidimensionnel. Dans un écoulement oscillant, l’amplitude de l’extrémité en fonction de la fréquence est bien décrite par ce modèle harmonique, assez simple pour être ajusté directement. Le coude où la réponse commence à chuter se déplace vers les basses fréquences lorsque $\tau_b$ augmente. Comparer le coude ajusté au coude élasto-hydrodynamique purement élastique ($\tau_b = 0$) donne donc une première estimation de l’importance de la dissipation interne.
 
 <figure class="rf-walk-figure">
   <img src="{{ '/assets/media/projects/rheoflag/walkthrough/harmonic-response.webp' | relative_url }}" width="1502" height="927" alt="Réponse d’amplitude de l’extrémité en fonction de la fréquence d’écoulement pour des échelles de temps de flexion interne croissantes, avec les points du modèle complet et les ajustements ressort-amortisseur." loading="lazy" decoding="async">
-  <figcaption><strong>Ajustement ressort-amortisseur de la réponse en extrémité</strong> Amplitude normalisée de l’extrémité en fonction de la fréquence d’écoulement $\omega_0$ pour $\tau_b$ croissant (couleur). Les points sont des simulations du modèle complet et les lignes des ajustements de la réponse harmonique simple ; le coude se déplace vers les basses fréquences à mesure que la dissipation interne augmente.</figcaption>
+  <figcaption><strong>Ajustement ressort-amortisseur de la réponse de l’extrémité</strong> Amplitude normalisée de l’extrémité en fonction de la fréquence d’écoulement $\omega_0$ pour $\tau_b$ croissant (couleur). Les points sont des simulations du modèle complet et les lignes des ajustements de la réponse harmonique simple ; le coude se déplace vers les basses fréquences à mesure que la dissipation interne augmente.</figcaption>
 </figure>
 
 ## Inverser le modèle en deux passes
 
-Lorsque la forme d’onde complète est disponible, l’inversion cherche les valeurs de paramètres qui rapprochent le mieux la prédiction du modèle $M(\mathbf{p})$ des observations $D$, en minimisant l’écart entre elles. Il est inutile d’explorer tout l’espace des paramètres en même temps lorsque les paramètres élastiques et visqueux sont indépendants. On estime d’abord les paramètres élastiques à partir d’une expérience statique ou lente. Ensuite, ces élasticités fixées, on estime les paramètres visqueux à partir d’une expérience variable dans le temps, comme un écoulement sinusoïdal.
+Lorsque la forme d’onde complète est disponible, l’inversion cherche les valeurs de paramètres qui rapprochent le mieux la prédiction du modèle $M(\mathbf{p})$ des observations $D$, en minimisant l’écart entre la prédiction et les observations. Il est inutile d’explorer tout l’espace des paramètres en même temps lorsque les paramètres élastiques et visqueux sont indépendants. On estime d’abord les paramètres élastiques à partir d’une expérience statique ou lente. Ensuite, ces élasticités fixées, on estime les paramètres visqueux à partir d’une expérience variable dans le temps, comme un écoulement sinusoïdal.
 
 <figure class="rf-walk-figure">
   <img src="{{ '/assets/media/projects/rheoflag/walkthrough/two-pass-inversion.webp' | relative_url }}" width="1772" height="764" alt="Schéma d’inférence en deux passes : l’écoulement statique ou lent infère d’abord les paramètres élastiques S_p^4 et bêta, puis l’écoulement variable dans le temps infère les échelles de temps visqueuses tau_b et tau_s avec les paramètres élastiques fixés." loading="lazy" decoding="async">
@@ -83,7 +83,7 @@ Lorsque la forme d’onde complète est disponible, l’inversion cherche les va
 
 ## Choisir des expériences informatives
 
-Les deux passes ne sont pas également bien conditionnées partout. Pour les paramètres élastiques, l’incertitude reste faible à faible amplitude d’écoulement et augmente dès que le filament sort du régime linéaire : la réponse en extrémité est de plus en plus portée par l’extensibilité du filament, si bien que des états aux élasticités différentes deviennent plus difficiles à distinguer. Pour les paramètres visqueux, l’incertitude chute fortement lorsque la fréquence de forçage augmente et devient acceptable seulement lorsque le forçage atteint ou dépasse le taux interne. Inférer ensemble les échelles de temps de flexion et de cisaillement exige donc une fenêtre de haute fréquence.
+Les deux passes ne sont pas également bien conditionnées partout. Pour les paramètres élastiques, l’incertitude reste faible à faible amplitude d’écoulement et augmente dès que le filament sort du régime linéaire : la réponse de l’extrémité est de plus en plus portée par l’extensibilité du filament, si bien que des états aux élasticités différentes deviennent plus difficiles à distinguer. Pour les paramètres visqueux, l’incertitude chute fortement lorsque la fréquence de forçage augmente et devient acceptable seulement lorsque le forçage atteint ou dépasse le taux interne. Inférer ensemble les échelles de temps de flexion et de cisaillement exige donc une fenêtre de haute fréquence.
 
 <figure class="rf-walk-figure">
   <img src="{{ '/assets/media/projects/rheoflag/walkthrough/inference-windows.webp' | relative_url }}" width="1759" height="799" alt="Gauche : incertitude normalisée des paramètres élastiques inférés en fonction de l’amplitude d’écoulement pour l’élasticité de flexion, l’élasticité de cisaillement ou les deux. Droite : incertitude normalisée des échelles de temps visqueuses inférées en fonction de la fréquence d’écoulement pour la flexion, le cisaillement ou les deux échelles de temps." loading="lazy" decoding="async">
@@ -92,9 +92,9 @@ Les deux passes ne sont pas également bien conditionnées partout. Pour les par
 
 ## Recette pratique
 
-- **Commencez par une vérification rapide de l’extrémité seule.** Ajustez la réponse en fréquence pour estimer l’ordre de grandeur de la dissipation interne et localiser la fréquence du coude.
+- **Commencez par une vérification rapide sur la seule extrémité.** Ajustez la réponse en fréquence pour estimer l’ordre de grandeur de la dissipation interne et localiser la fréquence du coude.
 - **Balayez l’amplitude d’écoulement du faible au fort, en restant le plus linéaire possible.** Utilisez des données statiques ou lentes pour inférer les paramètres élastiques avec une faible incertitude. Des amplitudes très faibles peuvent être plus bruitées dans les mesures réelles.
-- **Fixez les paramètres élastiques et balayez la fréquence autour du coude, de la haute vers la basse fréquence.** Cela explore le régime de faible incertitude nécessaire à une inférence visqueuse fiable, y compris lorsque plusieurs échelles de temps visqueuses sont inconnues.
+- **Fixez les paramètres élastiques et balayez la fréquence autour du coude, des hautes vers les basses fréquences.** Cela explore le régime de faible incertitude nécessaire à une inférence visqueuse fiable, y compris lorsque plusieurs échelles de temps visqueuses sont inconnues.
 - **Équilibrez l’information et les contraintes expérimentales.** Par exemple, un forçage à haute fréquence peut augmenter le risque de déflagellation ; le balayage le plus informatif n’est donc pas forcément le plus pratique.
 
 Prêt à essayer ? Ouvrez le [démonstrateur direct](https://luc-zorrilla.github.io/RheoFlag/forward/) pour faire varier le modèle et l’écoulement, ou le [démonstrateur inverse](https://luc-zorrilla.github.io/RheoFlag/inverse/) pour retrouver les paramètres à partir d’observations.

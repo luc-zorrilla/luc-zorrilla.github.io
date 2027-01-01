@@ -16,13 +16,13 @@ tags:
   - { label: "Systèmes dynamiques", tone: accent }
 repo: "https://github.com/luc-zorrilla/DataDrivenLearning"
 card_image: "/assets/media/projects/datadrivenlearning/graphical-abstract.webp"
-card_image_alt: "Résumé graphique : des lignes de données ondulées empilées traversent une boîte à deux engrenages pour produire une courbe d’oscillation amortie et la formule ẍ = −ω²x − γẋ"
+card_image_alt: "Résumé graphique : des lignes de données ondulées empilées traversent une boîte contenant deux engrenages pour produire une courbe d’oscillation amortie et la formule ẍ = −ω²x − γẋ"
 math: true
 ---
 
 ## Vue d’ensemble
 
-Beaucoup de systèmes physiques paraissent compliqués — une cellule qui migre, une bille dans un fluide, un tissu en croissance — mais leur comportement est souvent gouverné par quelques variables et des règles simples. Ce projet explore comment retrouver ces règles directement à partir des données : à partir de mesures de l’évolution d’un système, nous cherchons un modèle mathématique *simple* qui l’explique et qu’une personne peut lire et comprendre.
+Beaucoup de systèmes physiques paraissent compliqués — une cellule qui migre, une bille dans un fluide, un tissu en croissance — mais leur comportement est souvent gouverné par quelques variables et des règles simples. Ce projet explore comment retrouver ces règles directement à partir des données : à partir de mesures de l’évolution d’un système, nous cherchons un modèle mathématique *simple* qui l’explique et que chacun peut lire et comprendre.
 
 L’objectif n’est pas seulement de prédire la suite, mais de retrouver une équation ou une force effective que l’on peut interpréter physiquement, comparer à la théorie et réutiliser dans de nouvelles situations.
 
@@ -38,7 +38,7 @@ Pour les systèmes bruités ou fluctuants, comme une particule agitée par son e
 
 ## Démarche
 
-1. **Collecter des trajectoires ou des instantanés.** Mesurer le système au cours de son évolution — par l’expérience, la simulation ou le suivi de positions.
+1. **Collecter des trajectoires ou des instantanés.** Mesurer le système au cours de son évolution — expérimentalement, par simulation ou par suivi de positions.
 2. **Proposer un petit dictionnaire de termes candidats.** Des briques simples que le modèle est autorisé à utiliser.
 3. **Sélectionner les quelques termes qui comptent.** La régression parcimonieuse, comme dans SINDy (Brunton et al., 2016), équilibre l’accord avec les données et le nombre de termes, en écartant ce qui n’est pas nécessaire. Pour un mouvement stochastique, l’inférence de champ de forces (Frishman & Ronceray, 2020) extrait la force de nombreuses trajectoires bruitées.
 4. **Vérifier et interpréter.** Le modèle prédit-il des données qu’il n’a pas vues ? Les coefficients sont-ils stables ? Correspondent-ils à des grandeurs physiques connues comme la raideur, la mobilité ou la force d’interaction ?
@@ -55,7 +55,7 @@ Un bon modèle guidé par les données est :
 
 ## État du projet
 
-Projet en cours. L’objectif est de réunir ces ingrédients dans de petits exemples reproductibles où un modèle mathématique compact est découvert à partir de données, puis comparé à une référence connue et à l’expérience. Le code et les exemples seront ajoutés au dépôt.
+Projet en cours. L’objectif est de réunir ces ingrédients dans de petits exemples reproductibles où un modèle mathématique compact est découvert à partir de données, puis comparé à une référence connue et à des expériences. Le code et des exemples concrets seront ajoutés au dépôt.
 
 ## Références
 

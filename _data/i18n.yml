@@ -120,7 +120,7 @@ fr:
     source_code: "Code source ↗"
     read_paper: "Lire l’article ↗"
     all_projects: "← Tous les projets"
-    read_walkthrough_aria: "Lire le parcours [title]"
+    read_walkthrough_aria: "Lire le parcours du projet [title]"
   walkthrough:
     on_this_page: "Sur cette page"
     previous: "← Précédent"
@@ -134,10 +134,10 @@ fr:
     play_with_showcases: "Explorez les démonstrateurs ci-dessous !"
     other_projects: "Autres projets"
     all_projects: "Tous les projets →"
-    video_aria: "Balayage animé d’un filament RheoFlag sous un écoulement croisé oscillant avec trajectoire de l’extrémité"
+    video_aria: "Balayage animé d’un filament RheoFlag sous un écoulement croisé oscillant, avec la trajectoire de l’extrémité"
   projects:
     title: "Projets"
-    lede: "Parcours détaillés des travaux, avec simulations interactives lorsque disponibles."
+    lede: "Parcours détaillés des travaux, avec des simulations interactives lorsqu’elles sont disponibles."
     skill_groups: "Groupes de compétences"
     legend_aria: "Légende des couleurs des groupes de compétences"
   publications:
@@ -168,8 +168,8 @@ fr:
     clear: "Effacer la sélection"
   skills_page:
     title: "Compétences"
-    lede: "Toutes les compétences mobilisées dans les projets, l’expérience et la formation, regroupées par domaine et reliées aux lieux où elles sont démontrées."
-    table_caption: "Compétence et lieux où chaque compétence est utilisée ou démontrée"
+    lede: "Toutes les compétences mobilisées dans les projets, l’expérience et la formation, regroupées par domaine et reliées aux contextes où elles sont mises en œuvre."
+    table_caption: "Compétence et contextes où elle est utilisée ou démontrée"
     columns:
       skill: "Compétence"
       where: "Où elle est utilisée / démontrée"
@@ -178,7 +178,7 @@ fr:
     education: "Formation"
   education:
     title: "Formation"
-    intro: "Cinq années d’études supérieures reconnues par le diplôme d’ingénieur ENSTA et le master KTH, précédées de deux années de classes préparatoires."
+    intro: "Cinq années d’études supérieures validées par le diplôme d’ingénieur ENSTA et le master KTH, précédées de deux années de classes préparatoires."
     examples_heading: "Exemples et projets"
     funding: "Financement"
     skill_groups: "Groupes de compétences"
