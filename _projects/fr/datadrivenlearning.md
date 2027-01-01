@@ -13,7 +13,6 @@ summary: >
 tags:
   - { label: "Modélisation guidée par les données", tone: blue }
   - { label: "Apprentissage de modèles", tone: teal }
-  - { label: "Régression parcimonieuse", tone: orange }
   - { label: "Dynamique stochastique", tone: teal }
   - { label: "Systèmes dynamiques", tone: orange }
 repo: "https://github.com/luc-zorrilla/DataDrivenLearning"

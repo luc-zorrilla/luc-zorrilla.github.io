@@ -12,7 +12,6 @@ summary: >
 tags:
   - { label: "Data-driven modelling", tone: blue }
   - { label: "Model learning", tone: teal }
-  - { label: "Sparse regression", tone: orange }
   - { label: "Stochastic dynamics", tone: teal }
   - { label: "Dynamical Systems", tone: orange }
 repo: "https://github.com/luc-zorrilla/DataDrivenLearning"

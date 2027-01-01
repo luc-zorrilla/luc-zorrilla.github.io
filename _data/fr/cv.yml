@@ -41,12 +41,12 @@ core_skills:
   - "Communication"
 skill_tones:
   "Synchronisation": accent
+  "Physique statistique": accent
+  "Dynamiques collectives": accent
 
   "Inférence bayésienne": orange
-  "Inférence de paramètres": orange
   "Problème inverse": orange
   "Théorie de l’information": orange
-  "Optimisation": orange
   "Méthodes variationnelles": orange
   "Optimisation adjointe": orange
   "Réduction de dimension": orange
@@ -56,10 +56,7 @@ skill_tones:
   "Théorie des probabilités": orange
   "Éléments finis": orange
   "Méthodes de Monte-Carlo par chaînes de Markov": orange
-  "Programmation probabiliste": orange
-  "Modélisation statistique": orange
   "Calcul stochastique": orange
-  "Régression parcimonieuse": orange
 
   "Python": purple
   "Vite": purple
@@ -108,18 +105,17 @@ timeline:
       - "InformationBottleneck"
       - "DataDrivenLearning"
     skills:
+      - "Dynamiques collectives"
       - "Systèmes dynamiques"
       - "Apprentissage profond"
       - "Analyse d’images"
       - "Biologie cellulaire"
       - "Réduction de dimension"
       - "Théorie de l’information"
-      - "Optimisation"
       - "Méthodes variationnelles"
       - "Python"
       - "Modélisation guidée par les données"
       - "Apprentissage de modèles"
-      - "Régression parcimonieuse"
       - "Dynamique stochastique"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
@@ -145,7 +141,6 @@ timeline:
       - "FlagSync"
     skills:
       - "Problème inverse"
-      - "Inférence de paramètres"
       - "Python"
       - "Vite"
       - "Travail d’équipe et collaboration"
@@ -231,7 +226,6 @@ variants:
       reproductible et la documentation au moyen de logiciels testés.
     core_skills:
       - "Inférence bayésienne"
-      - "Inférence de paramètres"
       - "Problème inverse"
       - "Théorie de l’information"
       - "Plan d’expériences"
@@ -321,7 +315,6 @@ variants:
       interprétables à partir de données physiques et biologiques complexes.
     core_skills:
       - "Inférence bayésienne"
-      - "Inférence de paramètres"
       - "Problème inverse"
       - "Systèmes dynamiques"
       - "Théorie de l’information"
@@ -371,12 +364,10 @@ variants:
       - "Synchronisation"
       - "Systèmes dynamiques"
       - "Problème inverse"
-      - "Inférence de paramètres"
       - "Inférence bayésienne"
       - "Théorie de l’information"
       - "Optimisation adjointe"
       - "Plan d’expériences"
-      - "Optimisation"
       - "Méthodes variationnelles"
       - "Modélisation guidée par les données"
       - "Apprentissage profond"
@@ -417,8 +408,8 @@ variants:
       en développement de logiciels scientifiques. Solide formation en physique
       statistique, simulation et inférence de modèles guidée par les données.
     core_skills:
+      - "Physique statistique"
       - "Problème inverse"
-      - "Inférence de paramètres"
       - "Inférence bayésienne"
       - "Plan d’expériences"
       - "Optimisation adjointe"
@@ -462,10 +453,10 @@ variants:
       méthodes variationnelles, simulation et apprentissage profond pour relier
       les interactions microscopiques au comportement émergent.
     core_skills:
+      - "Dynamiques collectives"
       - "Synchronisation"
       - "Systèmes dynamiques"
       - "Inférence bayésienne"
-      - "Inférence de paramètres"
       - "Théorie de l’information"
       - "Méthodes variationnelles"
       - "Modélisation guidée par les données"

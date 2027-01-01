@@ -40,6 +40,8 @@ core_skills:
   - "Communication"
 skill_tones:
   "Synchronisation": accent
+  "Statistical Physics": accent
+  "Collective Dynamics": accent
 
   "Adjoint-based Optimization": orange
   "Bayesian Inference": orange
@@ -47,18 +49,13 @@ skill_tones:
   "Dynamical Systems": orange
   "Information theory": orange
   "Inverse Problem": orange
-  "Optimisation": orange
-  "Parameter Inference": orange
   "Variational methods": orange
   "Complex analysis": orange
   "Distribution Theory": orange
   "Finite Elements": orange
   "MCMC methods": orange
-  "Probabilistic programming": orange
   "Probability Theory": orange
-  "Statistical modelling": orange
   "Stochastic calculus": orange
-  "Sparse regression": orange
 
   "Python": purple
   "Vite": purple
@@ -106,18 +103,17 @@ timeline:
       - "InformationBottleneck"
       - "DataDrivenLearning"
     skills:
+      - "Collective Dynamics"
       - "Dynamical Systems"
       - "Deep Learning"
       - "Image analysis"
       - "Cell biology"
       - "Dimensionality Reduction"
       - "Information theory"
-      - "Optimisation"
       - "Variational methods"
       - "Python"
       - "Data-driven modelling"
       - "Model learning"
-      - "Sparse regression"
       - "Stochastic dynamics"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
@@ -142,7 +138,6 @@ timeline:
       - "FlagSync"
     skills:
       - "Inverse Problem"
-      - "Parameter Inference"
       - "Python"
       - "Vite"
       - "Teamwork & collaboration"
@@ -225,7 +220,6 @@ variants:
       through tested, working software.
     core_skills:
       - "Bayesian Inference"
-      - "Parameter Inference"
       - "Inverse Problem"
       - "Information theory"
       - "Design of Experiments"
@@ -309,7 +303,6 @@ variants:
       to learn interpretable models from complex physical and biological data.
     core_skills:
       - "Bayesian Inference"
-      - "Parameter Inference"
       - "Inverse Problem"
       - "Dynamical Systems"
       - "Information theory"
@@ -356,12 +349,10 @@ variants:
       - "Synchronisation"
       - "Dynamical Systems"
       - "Inverse Problem"
-      - "Parameter Inference"
       - "Bayesian Inference"
       - "Information theory"
       - "Adjoint-based Optimization"
       - "Design of Experiments"
-      - "Optimisation"
       - "Variational methods"
       - "Data-driven modelling"
       - "Deep Learning"
@@ -399,8 +390,8 @@ variants:
       software. Strong background in statistical physics, simulation, and
       data-driven model inference.
     core_skills:
+      - "Statistical Physics"
       - "Inverse Problem"
-      - "Parameter Inference"
       - "Bayesian Inference"
       - "Design of Experiments"
       - "Adjoint-based Optimization"
@@ -443,10 +434,10 @@ variants:
       simulation, and deep learning to connect microscopic interactions to
       emergent behaviour.
     core_skills:
+      - "Collective Dynamics"
       - "Synchronisation"
       - "Dynamical Systems"
       - "Bayesian Inference"
-      - "Parameter Inference"
       - "Information theory"
       - "Variational methods"
       - "Data-driven modelling"

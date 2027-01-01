@@ -31,7 +31,6 @@ entries:
         description: "High-speed experiments, PIV, and time-series analysis of flagellar synchronisation."
     skills:
       - "Inverse Problem"
-      - "Parameter Inference"
       - "Design of Experiments"
       - "Bayesian Inference"
       - "Adjoint-based Optimization"
@@ -80,8 +79,7 @@ entries:
       - "Deep Learning"
       - "Stochastic calculus"
       - "MCMC methods"
-      - "Probabilistic programming"
-      - "Statistical modelling"
+      - "Statistical Physics"
       - "Analytical reasoning"
 
   - id: ensta
@@ -119,7 +117,6 @@ entries:
       - "Complex analysis"
       - "Distribution Theory"
       - "Probability Theory"
-      - "Optimisation"
       - "Stochastic calculus"
       - "Project Management"
       - "Accountability"

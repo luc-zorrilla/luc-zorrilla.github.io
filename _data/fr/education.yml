@@ -33,7 +33,6 @@ entries:
         description: "Expériences haute vitesse, vélocimétrie par image de particules et analyse de séries temporelles de la synchronisation des flagelles."
     skills:
       - "Problème inverse"
-      - "Inférence de paramètres"
       - "Plan d’expériences"
       - "Inférence bayésienne"
       - "Optimisation adjointe"
@@ -85,8 +84,7 @@ entries:
       - "Apprentissage profond"
       - "Calcul stochastique"
       - "Méthodes de Monte-Carlo par chaînes de Markov"
-      - "Programmation probabiliste"
-      - "Modélisation statistique"
+      - "Physique statistique"
       - "Raisonnement analytique"
 
   - id: ensta
@@ -125,7 +123,6 @@ entries:
       - "Analyse complexe"
       - "Théorie des distributions"
       - "Théorie des probabilités"
-      - "Optimisation"
       - "Calcul stochastique"
       - "Gestion de projet"
       - "Responsabilité"
