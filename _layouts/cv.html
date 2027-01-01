@@ -13,10 +13,12 @@ layout: default
 
 {% assign tagline = cv.profile.tagline %}
 {% assign summary = cv.profile.summary %}
+{% assign expertise = cv.expertise %}
 {% assign core_skills = cv.core_skills %}
 {% if variant %}
   {% assign tagline = variant.tagline | default: tagline %}
   {% assign summary = variant.summary | default: summary %}
+  {% assign expertise = variant.expertise | default: expertise %}
   {% assign core_skills = variant.core_skills | default: core_skills %}
 {% endif %}
 {% assign education_path = "/" | append: lang | append: "/education/" %}
@@ -32,6 +34,14 @@ layout: default
           <p class="cv-tagline">{{ tagline }}</p>
         </div>
         <p class="cv-summary">{{ summary }}</p>
+        {% if expertise %}
+          <p class="cv-expertise">
+            <span class="cv-expertise-label">{{ t.cv.core_expertise }}</span>
+            <span class="cv-expertise-items">
+              {% for item in expertise %}{{ item }}{% unless forloop.last %}<span class="cv-expertise-sep" aria-hidden="true"> · </span>{% endunless %}{% endfor %}
+            </span>
+          </p>
+        {% endif %}
         <div class="cv-contact">
           <span class="cv-location"><span class="rf-dot" aria-hidden="true"></span>{{ cv.profile.location }}</span>
           {% for link in site.data.links.contact %}
@@ -43,35 +53,6 @@ layout: default
         <img src="{{ '/assets/media/cv/luc-portrait.webp' | relative_url }}" width="480" height="600" alt="{% if lang == 'fr' %}Portrait de Luc Zorrilla souriant, avec un lac et des montagnes en arrière-plan{% else %}Portrait of Luc Zorrilla smiling, with a lake and mountains in the background{% endif %}" loading="eager" decoding="async">
       </figure>
     </header>
-
-    <section class="cv-skills-band rf-card" aria-labelledby="cv-core-skills">
-      <div class="cv-band-head">
-        <h2 id="cv-core-skills" class="cv-section-label">{{ t.cv.core_skills }}</h2>
-        <a class="rf-link cv-info-link cv-all-skills-link" href="{{ skills_path | relative_url }}">{{ t.cv.all_skills }}</a>
-      </div>
-      <div class="cv-skill-groups">
-        {% for group in cv.skill_groups %}
-          {% assign group_has_skill = false %}
-          {% for skill in core_skills %}
-            {% assign tone = cv.skill_tones[skill] %}
-            {% if tone == group.tone %}{% assign group_has_skill = true %}{% endif %}
-          {% endfor %}
-          {% if group_has_skill %}
-            <div class="cv-skill-group">
-              <span class="cv-skill-group-label">{{ group.label }}</span>
-              <div class="cv-chip-row" data-pill-pack>
-                {% for skill in core_skills %}
-                  {% assign tone = cv.skill_tones[skill] %}
-                  {% if tone == group.tone %}
-                    <button type="button" class="rf-chip cv-skill-chip skill-project-trigger rf-chip--{{ group.tone }}" data-skill-pill data-skill="{{ skill | escape }}" aria-pressed="false">{{ skill }}</button>
-                  {% endif %}
-                {% endfor %}
-              </div>
-            </div>
-          {% endif %}
-        {% endfor %}
-      </div>
-    </section>
 
     <section class="cv-section" aria-labelledby="cv-experience-title">
       <div class="cv-section-head">
@@ -200,6 +181,35 @@ layout: default
           {% endif %}
         {% endfor %}
       </ol>
+    </section>
+
+    <section class="cv-skills-band rf-card" aria-labelledby="cv-core-skills">
+      <div class="cv-band-head">
+        <h2 id="cv-core-skills" class="cv-section-label">{{ t.cv.core_skills }}</h2>
+        <a class="rf-link cv-info-link cv-all-skills-link" href="{{ skills_path | relative_url }}">{{ t.cv.all_skills }}</a>
+      </div>
+      <div class="cv-skill-groups">
+        {% for group in cv.skill_groups %}
+          {% assign group_has_skill = false %}
+          {% for skill in core_skills %}
+            {% assign tone = cv.skill_tones[skill] %}
+            {% if tone == group.tone %}{% assign group_has_skill = true %}{% endif %}
+          {% endfor %}
+          {% if group_has_skill %}
+            <div class="cv-skill-group">
+              <span class="cv-skill-group-label">{{ group.label }}</span>
+              <div class="cv-chip-row" data-pill-pack>
+                {% for skill in core_skills %}
+                  {% assign tone = cv.skill_tones[skill] %}
+                  {% if tone == group.tone %}
+                    <button type="button" class="rf-chip cv-skill-chip skill-project-trigger rf-chip--{{ group.tone }}" data-skill-pill data-skill="{{ skill | escape }}" aria-pressed="false">{{ skill }}</button>
+                  {% endif %}
+                {% endfor %}
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
     </section>
 
     <div class="cv-bottom">

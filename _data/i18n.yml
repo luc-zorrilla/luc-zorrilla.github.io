@@ -51,6 +51,7 @@ en:
     preprint: "Preprint ↗"
     pdf: "PDF ↗"
   cv:
+    core_expertise: "Core expertise"
     core_skills: "Core skills"
     all_skills: "All skills →"
     experience: "Experience"
@@ -147,6 +148,7 @@ fr:
     preprint: "Prépublication ↗"
     pdf: "PDF ↗"
   cv:
+    core_expertise: "Expertise clé"
     core_skills: "Compétences principales"
     all_skills: "Toutes les compétences →"
     experience: "Expérience"

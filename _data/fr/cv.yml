@@ -7,6 +7,12 @@ profile:
     croisée de la physique computationnelle, de l’analyse de données et du
     logiciel scientifique. Je transforme des données complexes et bruitées en
     modèles et outils faciles à explorer, tester et partager.
+expertise:
+  - "Python"
+  - "Inférence bayésienne"
+  - "Problèmes inverses"
+  - "Traitement du signal"
+  - "Modélisation guidée par les données"
 
 skill_groups:
   - tone: accent
@@ -197,6 +203,12 @@ variants:
       interactifs en Python. Expérimenté avec les séries temporelles,
       le traitement du signal et les méthodes numériques, avec une expérience
       pratique de la création d’outils scientifiques interactifs.
+    expertise:
+      - "Python"
+      - "Inférence bayésienne"
+      - "Séries temporelles"
+      - "Traitement du signal"
+      - "Apprentissage profond"
     core_skills:
       - "Python"
       - "Inférence bayésienne"
@@ -243,6 +255,12 @@ variants:
       en analyse de séries temporelles, inférence statistique et flux de
       travail scientifiques reproductibles. À l’aise avec Python, l’analyse
       reproductible et la documentation au moyen de logiciels testés.
+    expertise:
+      - "Python"
+      - "Inférence bayésienne"
+      - "Problèmes inverses"
+      - "Séries temporelles"
+      - "Traitement du signal"
     core_skills:
       - "Inférence bayésienne"
       - "Problèmes inverses"
@@ -287,6 +305,12 @@ variants:
       scientifique, l’analyse statistique et la synthèse claire des
       résultats. Je construis des visualisations et des outils interactifs qui
       rendent les résultats accessibles.
+    expertise:
+      - "Python"
+      - "Séries temporelles"
+      - "Traitement du signal"
+      - "Réduction de dimension"
+      - "Analyse d’images"
     core_skills:
       - "Réduction de dimension"
       - "Apprentissage profond"
@@ -331,6 +355,12 @@ variants:
       bayésienne, de l’inférence de paramètres et de l’apprentissage automatique.
       Je construis des flux reproductibles pour apprendre des modèles
       interprétables à partir de données physiques et biologiques complexes.
+    expertise:
+      - "Python"
+      - "Inférence bayésienne"
+      - "Apprentissage profond"
+      - "Modélisation guidée par les données"
+      - "Réduction de dimension"
     core_skills:
       - "Inférence bayésienne"
       - "Problèmes inverses"
@@ -377,6 +407,12 @@ variants:
       problèmes inverses et l’inférence probabiliste. Je développe du code de
       simulation et des algorithmes statistiques en Python pour comprendre des
       systèmes physiques et biologiques complexes.
+    expertise:
+      - "Python"
+      - "Problèmes inverses"
+      - "Systèmes dynamiques"
+      - "Inférence bayésienne"
+      - "Optimisation adjointe"
     core_skills:
       - "Synchronisation"
       - "Systèmes dynamiques"
@@ -423,6 +459,12 @@ variants:
       systèmes continus et biophysiques, en résolution de problèmes inverses et
       en développement de logiciels scientifiques. Solide formation en physique
       statistique, simulation et inférence de modèles guidée par les données.
+    expertise:
+      - "Python"
+      - "Physique statistique"
+      - "Problèmes inverses"
+      - "Optimisation adjointe"
+      - "Modélisation guidée par les données"
     core_skills:
       - "Physique statistique"
       - "Problèmes inverses"
@@ -467,6 +509,12 @@ variants:
       systèmes vivants, des flagelles actifs aux réseaux de cils. Je combine
       méthodes variationnelles, simulation et apprentissage profond pour relier
       les interactions microscopiques au comportement émergent.
+    expertise:
+      - "Python"
+      - "Dynamiques collectives"
+      - "Dynamique ciliaire"
+      - "Inférence bayésienne"
+      - "Apprentissage profond"
     core_skills:
       - "Dynamiques collectives"
       - "Dynamique ciliaire"

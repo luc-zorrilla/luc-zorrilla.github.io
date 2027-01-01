@@ -6,6 +6,12 @@ profile:
     Data Scientist at EPFL's Living Patterns Laboratory, working across computational
     physics, data analysis, and scientific software. I turn complex, noisy data
     into models and tools that are easy to explore, test, and share.
+expertise:
+  - "Python"
+  - "Bayesian Inference"
+  - "Inverse Problems"
+  - "Signal Processing"
+  - "Data-driven modelling"
 
 skill_groups:
   - tone: accent
@@ -193,6 +199,12 @@ variants:
       data analyses, and interactive scientific software in Python. Experienced
       with time series, signal processing, and numerical methods, with
       hands-on experience building interactive scientific tools.
+    expertise:
+      - "Python"
+      - "Bayesian Inference"
+      - "Time series"
+      - "Signal Processing"
+      - "Deep Learning"
     core_skills:
       - "Python"
       - "Bayesian Inference"
@@ -237,6 +249,12 @@ variants:
       analysis, statistical inference, and reproducible scientific workflows.
       Comfortable with Python, reproducible analysis, and documenting work
       through tested, working software.
+    expertise:
+      - "Python"
+      - "Bayesian Inference"
+      - "Inverse Problems"
+      - "Time series"
+      - "Signal Processing"
     core_skills:
       - "Bayesian Inference"
       - "Inverse Problems"
@@ -278,6 +296,12 @@ variants:
       analysis of complex datasets, scientific Python, statistical analysis,
       and clear synthesis of results. I build visualisations and interactive
       tools that make findings accessible.
+    expertise:
+      - "Python"
+      - "Time series"
+      - "Signal Processing"
+      - "Dimensionality Reduction"
+      - "Image analysis"
     core_skills:
       - "Dimensionality Reduction"
       - "Deep Learning"
@@ -319,6 +343,12 @@ variants:
       Data Scientist at EPFL working at the intersection of Bayesian inference,
       parameter inference, and machine learning. I build reproducible workflows
       to learn interpretable models from complex physical and biological data.
+    expertise:
+      - "Python"
+      - "Bayesian Inference"
+      - "Deep Learning"
+      - "Data-driven modelling"
+      - "Dimensionality Reduction"
     core_skills:
       - "Bayesian Inference"
       - "Inverse Problems"
@@ -362,6 +392,12 @@ variants:
       and probabilistic inference. I develop simulation code and statistical
       algorithms in Python to understand complex physical and biological
       systems.
+    expertise:
+      - "Python"
+      - "Inverse Problems"
+      - "Dynamical Systems"
+      - "Bayesian Inference"
+      - "Adjoint-based Optimization"
     core_skills:
       - "Synchronisation"
       - "Dynamical Systems"
@@ -405,6 +441,12 @@ variants:
       biophysical systems, solving inverse problems, and developing scientific
       software. Strong background in statistical physics, simulation, and
       data-driven model inference.
+    expertise:
+      - "Python"
+      - "Statistical Physics"
+      - "Inverse Problems"
+      - "Adjoint-based Optimization"
+      - "Data-driven modelling"
     core_skills:
       - "Statistical Physics"
       - "Inverse Problems"
@@ -448,6 +490,12 @@ variants:
       active flagella to cilia arrays. I combine variational methods,
       simulation, and deep learning to connect microscopic interactions to
       emergent behaviour.
+    expertise:
+      - "Python"
+      - "Collective Dynamics"
+      - "Cilia dynamics"
+      - "Bayesian Inference"
+      - "Deep Learning"
     core_skills:
       - "Collective Dynamics"
       - "Cilia dynamics"
