@@ -9,7 +9,7 @@
 }
 .walkthrough-hero h1 {
   font-size: clamp(2.1rem, 5vw, 3.4rem);
-  margin-block: 0.6rem 0.85rem;
+  margin-block: 0 0.85rem;
 }
 .walkthrough-hero-grid {
   display: grid;
@@ -18,20 +18,8 @@
   align-items: stretch;
 }
 .walkthrough-hero-grid h1 {
-  margin-top: 0;
+  margin: 0;
   font-size: clamp(2.2rem, 5vw, 3.8rem);
-}
-.walkthrough-hero-head {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.75rem 1.5rem;
-  margin-bottom: 0.85rem;
-}
-.walkthrough-hero-head h1 { margin: 0; }
-.walkthrough-hero-head .walkthrough-actions {
-  flex: 0 0 auto;
-  max-width: 100%;
 }
 .walkthrough-hero-copy { min-width: 0; }
 .walkthrough-hero-media {
@@ -185,7 +173,6 @@
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
-  max-width: 46rem;
   margin-bottom: 1.35rem;
 }
 .walkthrough-question {
@@ -199,7 +186,6 @@
 .walkthrough-lede {
   font-size: clamp(1.02rem, 2vw, 1.22rem);
   color: var(--rf-text-soft);
-  max-width: 46rem;
   margin: 0;
 }
 .walkthrough-summary {
@@ -211,20 +197,19 @@
 .walkthrough-hero .card-meta { margin-bottom: 1.35rem; }
 .walkthrough-actions { gap: 0.65rem; }
 
-/* Image heroes: actions above title, columns matched to the figure height. */
+/* Image heroes: text, pills, and actions share the column width; the
+   column height matches the figure so actions sit along the bottom. */
 .walkthrough-hero-grid .walkthrough-hero-copy {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 1rem;
 }
-.walkthrough-hero-grid .walkthrough-hero-head { display: contents; }
-.walkthrough-hero-grid .walkthrough-actions { order: 1; }
-.walkthrough-hero-grid .walkthrough-hero-head h1 { margin: 0; }
 .walkthrough-hero-grid .walkthrough-question { margin: 0.35rem 0 0; }
 .walkthrough-hero-grid .walkthrough-lede { margin: 0; }
 .walkthrough-hero-grid .walkthrough-hero-text { margin-bottom: 0; }
 .walkthrough-hero-grid .card-meta { margin: 0; }
+.walkthrough-hero-grid .walkthrough-actions { flex: 0 0 auto; max-width: 100%; }
 @media (max-width: 860px) {
   .walkthrough-hero-grid { grid-template-columns: 1fr; gap: 1.5rem; }
   .walkthrough-hero-media { justify-self: start; max-width: 22rem; }

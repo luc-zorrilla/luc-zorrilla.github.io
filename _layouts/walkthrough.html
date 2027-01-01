@@ -8,24 +8,7 @@ layout: default
   <header class="walkthrough-hero">
     <div class="rf-shell{% if page.hero_image or page.loop_diagram %} walkthrough-hero-grid{% endif %}">
       <div class="walkthrough-hero-copy">
-        <div class="walkthrough-hero-head">
-          <h1>{{ page.title }}</h1>
-          <div class="rf-row walkthrough-actions">
-            {% if page.project_url %}
-              <a class="rf-btn rf-btn--primary" href="{{ page.project_url }}" target="_blank" rel="noopener">{{ page.project_label | default: t.project_card.open_project }} ↗</a>
-            {% endif %}
-            {% if page.gui %}
-              <a class="rf-btn{% unless page.project_url %} rf-btn--primary{% endunless %}" href="{{ page.gui }}" target="_blank" rel="noopener">{{ page.gui_label | default: t.project_card.launch_interactive_lab }} ↗</a>
-            {% endif %}
-            {% if page.repo %}
-              <a class="rf-btn" href="{{ page.repo }}" target="_blank" rel="noopener">{{ t.project_card.source_code }}</a>
-            {% endif %}
-            {% if page.paper %}
-              <a class="rf-btn" href="{{ page.paper }}" target="_blank" rel="noopener">{{ t.project_card.read_paper }}</a>
-            {% endif %}
-            <a class="rf-btn" href="{{ projects_path | relative_url }}">{{ t.project_card.all_projects }}</a>
-          </div>
-        </div>
+        <h1>{{ page.title }}</h1>
         <div class="walkthrough-hero-text">
           {% if page.question %}
             <p class="walkthrough-question">{{ page.question }}</p>
@@ -46,6 +29,21 @@ layout: default
             {% endfor %}
           </div>
         {% endif %}
+        <div class="rf-row walkthrough-actions">
+          {% if page.project_url %}
+            <a class="rf-btn rf-btn--primary" href="{{ page.project_url }}" target="_blank" rel="noopener">{{ page.project_label | default: t.project_card.open_project }} ↗</a>
+          {% endif %}
+          {% if page.gui %}
+            <a class="rf-btn{% unless page.project_url %} rf-btn--primary{% endunless %}" href="{{ page.gui }}" target="_blank" rel="noopener">{{ page.gui_label | default: t.project_card.launch_interactive_lab }} ↗</a>
+          {% endif %}
+          {% if page.repo %}
+            <a class="rf-btn" href="{{ page.repo }}" target="_blank" rel="noopener">{{ t.project_card.source_code }}</a>
+          {% endif %}
+          {% if page.paper %}
+            <a class="rf-btn" href="{{ page.paper }}" target="_blank" rel="noopener">{{ t.project_card.read_paper }}</a>
+          {% endif %}
+          <a class="rf-btn" href="{{ projects_path | relative_url }}">{{ t.project_card.all_projects }}</a>
+        </div>
       </div>
       {% if page.hero_image %}
         <figure class="walkthrough-hero-media">

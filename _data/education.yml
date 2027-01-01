@@ -7,6 +7,8 @@ entries:
     institution_full: "Institut Mediterrani d'Estudis Avançats"
     institution_url: "https://imedea.uib-csic.es/en/"
     place: "Esporles"
+    funding: >-
+      Marie Skłodowska-Curie Actions (MSCA) ITN PHYMOT (Horizon 2020)
     summary: >-
       PhD thesis on the viscoelastic properties of <em>C. reinhardtii</em>
       flagella, awarded September 2025 with Sobresaliente Cum Laude.
