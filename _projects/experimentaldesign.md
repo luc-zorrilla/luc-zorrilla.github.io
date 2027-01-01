@@ -11,8 +11,8 @@ summary: >
   Experiments are expensive, so we want to choose the ones that tell us the most. This project combines Bayesian inference, information theory and adjoint sensitivities to select informative experiments and sensor locations, demonstrated on simple Poisson models. Ongoing work.
 tags:
   - { label: "Design of Experiments", tone: teal }
-  - { label: "Bayesian Inference", tone: orange }
-  - { label: "Adjoint-based Optimization", tone: accent }
+  - { label: "Bayesian Inference", tone: blue }
+  - { label: "Adjoint-based Optimization", tone: blue }
   - { label: "Python", tone: purple }
   - { label: "Information theory", tone: orange }
 repo: "https://github.com/luc-zorrilla/ExperimentalDesign"

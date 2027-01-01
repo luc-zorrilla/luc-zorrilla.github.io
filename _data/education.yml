@@ -47,6 +47,8 @@ entries:
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"
+      - "Attention to detail & data quality"
+      - "Autonomy & initiative"
   - id: kth
     show_in_cv: true
     dates: "2019 – 2021"
@@ -91,23 +93,23 @@ entries:
     place: "Palaiseau, France"
     summary: >-
       French engineering degree, double degree with KTH Royal Institute of
-      Technology. Applied mathematics, probability, optimization, and
-      scientific computing, with project management and financial analysis.
+      Technology. Applied mathematics, probability, time series, optimization,
+      and scientific computing, with project management and financial analysis.
     paragraph: >-
       At ENSTA Paris I completed the five-year Diplôme d'ingénieur grande
       école, jointly with the KTH master's double degree. The programme covered
       applied mathematics, complex analysis, distribution theory, probability
-      theory, stochastic calculus, optimization, finite elements, and
-      scientific computing, complemented by project management, accountability,
+      theory, stochastic calculus, time series, optimization, finite elements,
+      and scientific computing, complemented by project management, accounting,
       and financial analysis. I used Python, MATLAB, and C++ in modelling,
       numerical, and group projects.
     examples:
       - title: "Finite-element & scientific computing projects"
         description: "Implemented finite-element models and scientific computing workflows in MATLAB and Python."
       - title: "Optimization & probability coursework"
-        description: "Applied optimization, probability theory, and stochastic calculus to engineering problems."
+        description: "Applied optimization, probability theory, stochastic calculus, and time series to engineering problems."
       - title: "Project management & financial analysis"
-        description: "Group project work covering planning, accountability, and financial evaluation."
+        description: "Group project work covering planning, accounting, and financial evaluation."
     skills:
       - "Python"
       - "MATLAB"
@@ -118,8 +120,9 @@ entries:
       - "Distribution Theory"
       - "Probability Theory"
       - "Stochastic calculus"
+      - "Time series"
       - "Project Management"
-      - "Accountability"
+      - "Accounting"
       - "Financial analysis"
       - "Analytical reasoning"
 

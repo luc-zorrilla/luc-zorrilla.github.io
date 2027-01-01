@@ -9,13 +9,13 @@ profile:
 
 skill_groups:
   - tone: accent
-    label: "Theory & modelling"
+    label: "Physics & Modelling"
   - tone: orange
-    label: "Mathematics & inference"
+    label: "Mathematical foundations"
   - tone: purple
     label: "Programming & software"
   - tone: blue
-    label: "Data, signals & ML"
+    label: "Data & Methods"
   - tone: teal
     label: "Experimental"
   - tone: rose
@@ -41,21 +41,16 @@ core_skills:
   - "Communication"
 skill_tones:
   "Synchronisation": accent
-  "Statistical Physics": accent
   "Collective Dynamics": accent
   "Cilia dynamics": accent
   "Stochastic dynamics": accent
   "Dynamical Systems": accent
-  "Variational methods": accent
-  "Finite Elements": accent
-  "Adjoint-based Optimization": accent
 
-  "Bayesian Inference": orange
-  "Information theory": orange
+  "Statistical Physics": orange
   "Inverse Problem": orange
+  "Information theory": orange
   "Complex analysis": orange
   "Distribution Theory": orange
-  "MCMC methods": orange
   "Probability Theory": orange
   "Stochastic calculus": orange
 
@@ -71,17 +66,24 @@ skill_tones:
   "Time series": blue
   "Data-driven modelling": blue
   "Dimensionality Reduction": blue
+  "Adjoint-based Optimization": blue
+  "Finite Elements": blue
+  "Bayesian Inference": blue
+  "MCMC methods": blue
 
   "Cell biology": teal
   "Design of Experiments": teal
   "High-speed Microscopy": teal
   "Image analysis": teal
   "PIV": teal
+  "Validation on experimental data": teal
 
   "Communication": rose
   "Project delivery & deadlines": rose
   "Teamwork & collaboration": rose
-  "Accountability": rose
+  "Accounting": rose
+  "Attention to detail & data quality": rose
+  "Autonomy & initiative": rose
   "Analytical reasoning": rose
   "Financial analysis": rose
   "Problem-solving": rose
@@ -112,13 +114,14 @@ timeline:
       - "Cell biology"
       - "Dimensionality Reduction"
       - "Information theory"
-      - "Variational methods"
       - "Python"
       - "Data-driven modelling"
       - "Stochastic dynamics"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"
+      - "Attention to detail & data quality"
+      - "Autonomy & initiative"
   - id: imedea
     dates: "2021 – 2025"
     dates_exact: "2021 – Sep 2025"
@@ -155,6 +158,8 @@ timeline:
       - "Time series"
       - "Signal Processing"
       - "Synchronisation"
+      - "Attention to detail & data quality"
+      - "Autonomy & initiative"
 publications:
   - "zorrilla2025hydrodynamics"
 
@@ -262,7 +267,6 @@ variants:
       tools that make findings accessible.
     core_skills:
       - "Dimensionality Reduction"
-      - "Variational methods"
       - "Deep Learning"
       - "Time series"
       - "Signal Processing"
@@ -307,7 +311,6 @@ variants:
       - "Inverse Problem"
       - "Dynamical Systems"
       - "Information theory"
-      - "Variational methods"
       - "Deep Learning"
       - "Data-driven modelling"
       - "Dimensionality Reduction"
@@ -354,7 +357,6 @@ variants:
       - "Information theory"
       - "Adjoint-based Optimization"
       - "Design of Experiments"
-      - "Variational methods"
       - "Data-driven modelling"
       - "Deep Learning"
       - "High-speed Microscopy"
@@ -396,7 +398,6 @@ variants:
       - "Bayesian Inference"
       - "Design of Experiments"
       - "Adjoint-based Optimization"
-      - "Variational methods"
       - "Dynamical Systems"
       - "Data-driven modelling"
       - "High-speed Microscopy"
@@ -441,7 +442,6 @@ variants:
       - "Dynamical Systems"
       - "Bayesian Inference"
       - "Information theory"
-      - "Variational methods"
       - "Data-driven modelling"
       - "Deep Learning"
       - "High-speed Microscopy"

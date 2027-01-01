@@ -49,6 +49,8 @@ entries:
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
+      - "Souci du détail et qualité des données"
+      - "Autonomie et initiative"
   - id: kth
     show_in_cv: true
     dates: "2019 – 2021"
@@ -96,24 +98,26 @@ entries:
     place: "Palaiseau, France"
     summary: >-
       Diplôme d’ingénieur grande école, double diplôme avec KTH Royal Institute
-      of Technology. Mathématiques appliquées, probabilités, optimisation et
-      calcul scientifique, avec gestion de projet et analyse financière.
+      of Technology. Mathématiques appliquées, probabilités, séries temporelles,
+      optimisation et calcul scientifique, avec gestion de projet et analyse
+      financière.
     paragraph: >-
       À ENSTA Paris, j’ai obtenu le diplôme d’ingénieur grande école en cinq
       ans, conjointement avec le double diplôme de master à KTH. Le programme
       couvrait les mathématiques appliquées, l’analyse complexe, la théorie des
-      distributions, la théorie des probabilités, le calcul stochastique,
-      l’optimisation, les éléments finis et le calcul scientifique, complété par
-      la gestion de projet, la responsabilité et l’analyse financière. J’ai
+      distributions, la théorie des probabilités, le calcul stochastique, les
+      séries temporelles, l’optimisation, les éléments finis et le calcul
+      scientifique, complété par la gestion de projet, la comptabilité et
+      l’analyse financière. J’ai
       utilisé Python, MATLAB et C++ dans des projets de modélisation, de calcul
       numérique et en groupe.
     examples:
       - title: "Projets d’éléments finis et de calcul scientifique"
         description: "Implémentation de modèles par éléments finis et de flux de calcul scientifique en MATLAB et Python."
       - title: "Cours d’optimisation et de probabilités"
-        description: "Application de l’optimisation, de la théorie des probabilités et du calcul stochastique à des problèmes d’ingénierie."
+        description: "Application de l’optimisation, de la théorie des probabilités, du calcul stochastique et des séries temporelles à des problèmes d’ingénierie."
       - title: "Gestion de projet et analyse financière"
-        description: "Travaux de groupe portant sur la planification, la responsabilité et l’évaluation financière."
+        description: "Travaux de groupe portant sur la planification, la comptabilité et l’évaluation financière."
     skills:
       - "Python"
       - "MATLAB"
@@ -124,8 +128,9 @@ entries:
       - "Théorie des distributions"
       - "Théorie des probabilités"
       - "Calcul stochastique"
+      - "Séries temporelles"
       - "Gestion de projet"
-      - "Responsabilité"
+      - "Comptabilité"
       - "Analyse financière"
       - "Raisonnement analytique"
 

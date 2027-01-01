@@ -10,13 +10,13 @@ profile:
 
 skill_groups:
   - tone: accent
-    label: "Théorie et modélisation"
+    label: "Physique et modélisation"
   - tone: orange
-    label: "Mathématiques et inférence"
+    label: "Fondements mathématiques"
   - tone: purple
     label: "Programmation et logiciel"
   - tone: blue
-    label: "Données, signaux et ML"
+    label: "Données et méthodes"
   - tone: teal
     label: "Expérimental"
   - tone: rose
@@ -42,22 +42,17 @@ core_skills:
   - "Communication"
 skill_tones:
   "Synchronisation": accent
-  "Physique statistique": accent
   "Dynamiques collectives": accent
   "Dynamique ciliaire": accent
   "Dynamique stochastique": accent
   "Systèmes dynamiques": accent
-  "Méthodes variationnelles": accent
-  "Éléments finis": accent
-  "Optimisation adjointe": accent
 
-  "Inférence bayésienne": orange
+  "Physique statistique": orange
   "Problème inverse": orange
   "Théorie de l’information": orange
   "Analyse complexe": orange
   "Théorie des distributions": orange
   "Théorie des probabilités": orange
-  "Méthodes de Monte-Carlo par chaînes de Markov": orange
   "Calcul stochastique": orange
 
   "Python": purple
@@ -72,17 +67,24 @@ skill_tones:
   "Séries temporelles": blue
   "Modélisation guidée par les données": blue
   "Réduction de dimension": blue
+  "Optimisation adjointe": blue
+  "Éléments finis": blue
+  "Inférence bayésienne": blue
+  "Méthodes de Monte-Carlo par chaînes de Markov": blue
 
   "Biologie cellulaire": teal
   "Plan d’expériences": teal
   "Microscopie haute vitesse": teal
   "Analyse d’images": teal
   "Vélocimétrie par image de particules": teal
+  "Validation sur données expérimentales": teal
 
   "Communication": rose
   "Respect des délais et livrables": rose
   "Travail d’équipe et collaboration": rose
-  "Responsabilité": rose
+  "Comptabilité": rose
+  "Souci du détail et qualité des données": rose
+  "Autonomie et initiative": rose
   "Raisonnement analytique": rose
   "Analyse financière": rose
   "Résolution de problèmes": rose
@@ -114,13 +116,14 @@ timeline:
       - "Biologie cellulaire"
       - "Réduction de dimension"
       - "Théorie de l’information"
-      - "Méthodes variationnelles"
       - "Python"
       - "Modélisation guidée par les données"
       - "Dynamique stochastique"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
+      - "Souci du détail et qualité des données"
+      - "Autonomie et initiative"
   - id: imedea
     dates: "2021 – 2025"
     dates_exact: "2021 – sept. 2025"
@@ -158,6 +161,8 @@ timeline:
       - "Séries temporelles"
       - "Traitement du signal"
       - "Synchronisation"
+      - "Souci du détail et qualité des données"
+      - "Autonomie et initiative"
 publications:
   - "zorrilla2025hydrodynamics"
 
@@ -271,7 +276,6 @@ variants:
       rendent les résultats accessibles.
     core_skills:
       - "Réduction de dimension"
-      - "Méthodes variationnelles"
       - "Apprentissage profond"
       - "Séries temporelles"
       - "Traitement du signal"
@@ -319,7 +323,6 @@ variants:
       - "Problème inverse"
       - "Systèmes dynamiques"
       - "Théorie de l’information"
-      - "Méthodes variationnelles"
       - "Apprentissage profond"
       - "Modélisation guidée par les données"
       - "Réduction de dimension"
@@ -369,7 +372,6 @@ variants:
       - "Théorie de l’information"
       - "Optimisation adjointe"
       - "Plan d’expériences"
-      - "Méthodes variationnelles"
       - "Modélisation guidée par les données"
       - "Apprentissage profond"
       - "Microscopie haute vitesse"
@@ -414,7 +416,6 @@ variants:
       - "Inférence bayésienne"
       - "Plan d’expériences"
       - "Optimisation adjointe"
-      - "Méthodes variationnelles"
       - "Systèmes dynamiques"
       - "Modélisation guidée par les données"
       - "Microscopie haute vitesse"
@@ -460,7 +461,6 @@ variants:
       - "Systèmes dynamiques"
       - "Inférence bayésienne"
       - "Théorie de l’information"
-      - "Méthodes variationnelles"
       - "Modélisation guidée par les données"
       - "Apprentissage profond"
       - "Microscopie haute vitesse"

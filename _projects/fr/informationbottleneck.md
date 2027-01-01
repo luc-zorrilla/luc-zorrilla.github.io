@@ -17,14 +17,16 @@ tags:
   - { label: "Apprentissage profond", tone: blue }
   - { label: "Analyse d’images", tone: teal }
   - { label: "Biologie cellulaire", tone: teal }
+  - { label: "Validation sur données expérimentales", tone: teal }
   - { label: "Réduction de dimension", tone: blue }
   - { label: "Théorie de l’information", tone: orange }
-  - { label: "Méthodes variationnelles", tone: accent }
   - { label: "Python", tone: purple }
   - { label: "Travail d’équipe et collaboration", tone: rose }
   - { label: "Respect des délais et livrables", tone: rose }
   - { label: "Communication", tone: rose }
   - { label: "Résolution de problèmes", tone: rose }
+  - { label: "Souci du détail et qualité des données", tone: rose }
+  - { label: "Autonomie et initiative", tone: rose }
 repo: "https://github.com/luc-zorrilla/InformationBottleneck"
 card_image: "/assets/media/projects/informationbottleneck/graphical-abstract.webp"
 card_image_alt: "Résumé graphique sans texte : un kymographe de données réelles d’onde métachronale passe par un goulot d’étranglement plus petit vers un nuage circulaire bruité de points de taille égale dont la couleur évolue dans le sens horaire avec le temps."

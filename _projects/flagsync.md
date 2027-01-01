@@ -14,6 +14,7 @@ tags:
   - { label: "PIV", tone: teal }
   - { label: "Image analysis", tone: teal }
   - { label: "Cell biology", tone: teal }
+  - { label: "Validation on experimental data", tone: teal }
   - { label: "Time series", tone: blue }
   - { label: "Signal Processing", tone: blue }
   - { label: "Synchronisation", tone: accent }
@@ -22,6 +23,8 @@ tags:
   - { label: "Project delivery & deadlines", tone: rose }
   - { label: "Communication", tone: rose }
   - { label: "Problem-solving", tone: rose }
+  - { label: "Attention to detail & data quality", tone: rose }
+  - { label: "Autonomy & initiative", tone: rose }
 paper: "https://doi.org/10.1103/zjr8-3tyj"
 hero_image: "/assets/media/projects/flagsync/prl-key-image.webp"
 hero_image_alt: "Chlamydomonas cell with its two flagella traced in blue, cyan, and purple beside a thin cantilever blocking flow between them"

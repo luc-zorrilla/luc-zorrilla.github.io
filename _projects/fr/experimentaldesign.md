@@ -12,8 +12,8 @@ summary: >
   Les expériences coûtent cher : autant choisir celles qui nous apprennent le plus. Ce projet combine inférence bayésienne, théorie de l’information et méthode adjointe pour sélectionner les expériences et les positions de capteurs les plus informatives, sur des modèles de Poisson simples. Travaux en cours.
 tags:
   - { label: "Plan d’expériences", tone: teal }
-  - { label: "Inférence bayésienne", tone: orange }
-  - { label: "Optimisation adjointe", tone: accent }
+  - { label: "Inférence bayésienne", tone: blue }
+  - { label: "Optimisation adjointe", tone: blue }
   - { label: "Python", tone: purple }
   - { label: "Théorie de l’information", tone: orange }
 repo: "https://github.com/luc-zorrilla/ExperimentalDesign"

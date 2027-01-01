@@ -20,6 +20,8 @@ tags:
   - { label: "Respect des délais et livrables", tone: rose }
   - { label: "Communication", tone: rose }
   - { label: "Résolution de problèmes", tone: rose }
+  - { label: "Souci du détail et qualité des données", tone: rose }
+  - { label: "Autonomie et initiative", tone: rose }
 project_url: "https://luc-zorrilla.github.io/RheoFlag/forward/"
 loop_diagram: true
 project_label: "Démonstrateur direct"

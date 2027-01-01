@@ -16,14 +16,16 @@ tags:
   - { label: "Deep Learning", tone: blue }
   - { label: "Image analysis", tone: teal }
   - { label: "Cell biology", tone: teal }
+  - { label: "Validation on experimental data", tone: teal }
   - { label: "Dimensionality Reduction", tone: blue }
   - { label: "Information theory", tone: orange }
-  - { label: "Variational methods", tone: accent }
   - { label: "Python", tone: purple }
   - { label: "Teamwork & collaboration", tone: rose }
   - { label: "Project delivery & deadlines", tone: rose }
   - { label: "Communication", tone: rose }
   - { label: "Problem-solving", tone: rose }
+  - { label: "Attention to detail & data quality", tone: rose }
+  - { label: "Autonomy & initiative", tone: rose }
 repo: "https://github.com/luc-zorrilla/InformationBottleneck"
 card_image: "/assets/media/projects/informationbottleneck/graphical-abstract.webp"
 card_image_alt: "Text-free graphical abstract: a real-data metachronal-wave kymograph passes through a smaller bottleneck funnel into a noisy circular scatter of equal-size dots whose colors progress clockwise with time."

@@ -19,6 +19,8 @@ tags:
   - { label: "Project delivery & deadlines", tone: rose }
   - { label: "Communication", tone: rose }
   - { label: "Problem-solving", tone: rose }
+  - { label: "Attention to detail & data quality", tone: rose }
+  - { label: "Autonomy & initiative", tone: rose }
 project_url: "https://luc-zorrilla.github.io/RheoFlag/forward/"
 loop_diagram: true
 project_label: "Forward showcase"

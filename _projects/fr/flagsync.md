@@ -15,6 +15,7 @@ tags:
   - { label: "Vélocimétrie par image de particules", tone: teal }
   - { label: "Analyse d’images", tone: teal }
   - { label: "Biologie cellulaire", tone: teal }
+  - { label: "Validation sur données expérimentales", tone: teal }
   - { label: "Séries temporelles", tone: blue }
   - { label: "Traitement du signal", tone: blue }
   - { label: "Synchronisation", tone: accent }
@@ -23,6 +24,8 @@ tags:
   - { label: "Respect des délais et livrables", tone: rose }
   - { label: "Communication", tone: rose }
   - { label: "Résolution de problèmes", tone: rose }
+  - { label: "Souci du détail et qualité des données", tone: rose }
+  - { label: "Autonomie et initiative", tone: rose }
 paper: "https://doi.org/10.1103/zjr8-3tyj"
 hero_image: "/assets/media/projects/flagsync/prl-key-image.webp"
 hero_image_alt: "Cellule de Chlamydomonas avec ses deux flagelles tracés en bleu, cyan et violet à côté d’un fin microlevier bloquant l’écoulement entre eux"
