@@ -1,15 +1,18 @@
+{% assign lang = page.lang | default: "en" %}
+{% assign t = site.data.i18n[lang] %}
+{% assign redirect_label = t.redirect.link %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Redirecting to {{ page.title }}…</title>
+  <title>{{ redirect_label }} {{ page.title }}…</title>
   <meta name="robots" content="noindex">
   <link rel="canonical" href="{{ page.redirect_to }}">
   <meta http-equiv="refresh" content="0; url={{ page.redirect_to }}">
   <script>window.location.replace({{ page.redirect_to | jsonify }});</script>
 </head>
 <body>
-  <p>Redirecting to <a href="{{ page.redirect_to }}">{{ page.title }}</a>…</p>
+  <p>{{ redirect_label }} <a href="{{ page.redirect_to }}">{{ page.title }}</a>…</p>
 </body>
 </html>

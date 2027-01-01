@@ -367,7 +367,12 @@
   function readMessage(ui, key) {
     var attr = 'data-msg-' + key;
     if (ui && ui.hasAttribute(attr)) return ui.getAttribute(attr);
-    var fallbacks = {
+    var lang = (document.documentElement && document.documentElement.lang) || '';
+    var fallbacks = /^fr/i.test(lang) ? {
+      'selected-one': '1 projet correspondant à « {skill} ».',
+      'selected-other': '{count} projets correspondant à « {skill} ».',
+      'none': 'Aucun projet correspondant à « {skill} ».'
+    } : {
       'selected-one': '1 matching project for “{skill}”.',
       'selected-other': '{count} matching projects for “{skill}”.',
       'none': 'No matching projects for “{skill}”.'
