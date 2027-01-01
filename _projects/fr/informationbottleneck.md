@@ -76,6 +76,8 @@ Dans ce projet, nous traitons l’enregistrement haute vitesse du réseau de cil
 - ignore le bruit image par image et les détails locaux redondants,
 - révèle la dimension effective et les coordonnées collectives de l’onde, comme sa phase et sa propagation.
 
+{% include media-figure.html src="/assets/media/projects/informationbottleneck/mw-data-example.webp" alt="Figure en deux panneaux sur fond bleu nuit. À gauche : diagramme espace–temps de l’onde métachronale expérimentale sur 503 sites spatiaux et 300 images, avec des bandes brillantes inclinées montrant une onde voyageuse. À droite : trois profils décalés verticalement du signal de courbure sur les sites 0–220 aux images 24, 48 et 72, montrant le décalage du profil de l’onde le long du réseau." title="Données réelles d’onde métachronale" caption="Diagramme espace–temps (à gauche ; 300 premières des 1 526 images) et profils spatiaux (à droite ; sites 0–220 aux images 24, 48 et 72) de l’enregistrement expérimental unidimensionnel MW <code>variational_ib/MW_1D/data/MW_1D.npy</code> (503 sites). Les bandes inclinées et le décalage des profils révèlent l’onde métachronale voyageant le long du réseau de cils." class="media-figure--diagram" %}
+
 Pour appliquer le goulot aux enregistrements, j’utilise deux implémentations IB existantes et complémentaires issues des travaux cités :
 
 - **IB exact** (`exactIB/`, `src/exact_IB_utils/`) résout le goulot discret par itérations de Blahut–Arimoto sur des états discrétisés et des opérateurs de transfert. Il fournit des courbes exactes compression–pertinence et des références sur des systèmes simulés comme le double puits, le quadruple puits et l’oscillateur de Stuart–Landau.

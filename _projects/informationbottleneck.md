@@ -75,6 +75,8 @@ In this project, we treat the high-speed recording of the *Didinium* cilia array
 - ignores frame-to-frame noise and redundant local detail,
 - reveals the effective dimensionality and collective coordinates of the wave, such as its phase and propagation.
 
+{% include media-figure.html src="/assets/media/projects/informationbottleneck/mw-data-example.webp" alt="Two-panel figure on a dark navy background. Left: space–time kymograph of the experimental metachronal wave across 503 spatial sites and 300 time frames, with tilted bright bands showing a travelling wave. Right: three vertically offset snapshots of the curvature signal across sites 0–220 at frames 24, 48 and 72, showing the wave profile shifted along the array." title="Real metachronal-wave data" caption="Space–time kymograph (left; first 300 of 1,526 frames) and spatial snapshots (right; sites 0–220 at frames 24, 48 and 72) from the experimental one-dimensional MW recording <code>variational_ib/MW_1D/data/MW_1D.npy</code> (503 sites). The tilted bands and shifted profiles show the metachronal wave travelling along the cilia array." class="media-figure--diagram" %}
+
 To apply the bottleneck to the recordings, I use two existing, complementary IB implementations from the cited work:
 
 - **Exact IB** (`exactIB/`, `src/exact_IB_utils/`) solves the discrete bottleneck with Blahut–Arimoto iterations on binned states and transfer operators. It provides exact compression–relevance curves and benchmarks on simulated systems such as the double well, four well and Stuart–Landau oscillator.
