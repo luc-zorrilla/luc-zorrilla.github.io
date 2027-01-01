@@ -96,6 +96,6 @@ Prêt à essayer ? Ouvrez le [démonstrateur direct](https://luc-zorrilla.github
 ## Pour aller plus loin
 
 <p class="flagsync-links">
-  <strong>Thèse :</strong> L. Zorrilla, « Viscoelastic properties of <em>C. reinhardtii</em> flagella », thèse de doctorat, Universitat de les Illes Balears (2025), <a href="https://hdl.handle.net/11201/172287" target="_blank" rel="noopener">https://hdl.handle.net/11201/172287</a>.<br>
+  <strong>Thèse :</strong> L. Zorrilla, « <a href="https://hdl.handle.net/11201/172287" target="_blank" rel="noopener">Viscoelastic properties of <em>C. reinhardtii</em> flagella</a> », thèse de doctorat, Universitat de les Illes Balears (2025).<br>
   <strong>Code :</strong> <a href="https://github.com/luc-zorrilla/RheoFlag" target="_blank" rel="noopener">github.com/luc-zorrilla/RheoFlag</a>.
 </p>
