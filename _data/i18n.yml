@@ -61,6 +61,14 @@ en:
     all_publications: "All publications →"
     projects_label: "Projects"
     all_projects: "← All projects"
+    skills_toggle: "Skills"
+  skill_projects:
+    hint: "Select a skill to highlight matching projects. Select it again or press Escape to clear."
+    selected_one: "1 matching project for “{skill}”."
+    selected_other: "{count} matching projects for “{skill}”."
+    none: "No matching projects for “{skill}”."
+    clear: "Clear highlight"
+    match: "Match"
   education:
     title: "Education"
     intro: "Five years of higher education recognised through the ENSTA engineering degree and KTH master's, preceded by two years of classes préparatoires."
@@ -139,6 +147,14 @@ fr:
     all_publications: "Toutes les publications →"
     projects_label: "Projets"
     all_projects: "← Tous les projets"
+    skills_toggle: "Compétences"
+  skill_projects:
+    hint: "Sélectionnez une compétence pour mettre en évidence les projets associés. Sélectionnez-la à nouveau ou appuyez sur Échap pour effacer."
+    selected_one: "1 projet correspondant à « {skill} »."
+    selected_other: "{count} projets correspondant à « {skill} »."
+    none: "Aucun projet correspondant à « {skill} »."
+    clear: "Effacer la sélection"
+    match: "Correspondance"
   education:
     title: "Formation"
     intro: "Cinq années d’études supérieures reconnues par le diplôme d’ingénieur ENSTA et le master KTH, précédées de deux années de classes préparatoires."

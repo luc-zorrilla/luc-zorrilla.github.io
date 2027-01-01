@@ -1194,7 +1194,7 @@ a.cv-skill-chip:hover { border-color: var(--rf-accent); color: var(--rf-text); t
   display: grid;
   grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
   gap: 1rem;
-  align-items: start;
+  align-items: stretch;
   margin-top: clamp(2rem, 4vw, 2.75rem);
 }
 .cv-info-card { padding: 1.15rem 1.25rem; }

@@ -29,24 +29,25 @@ walkthrough_js: true
     </div>
 
     <div class="hero-pills" data-pill-pack aria-label="{{ t.home.skills_aria }}">
-      <span class="hero-pill hero-pill--accent">Physique computationnelle</span>
-      <span class="hero-pill hero-pill--purple">Logiciel scientifique</span>
-      <span class="hero-pill hero-pill--purple">Python</span>
-      <span class="hero-pill hero-pill--purple">Julia</span>
-      <span class="hero-pill hero-pill--purple">R</span>
-      <span class="hero-pill hero-pill--purple">MATLAB</span>
-      <span class="hero-pill hero-pill--orange">Problèmes inverses</span>
-      <span class="hero-pill hero-pill--orange">Inférence bayésienne</span>
-      <span class="hero-pill hero-pill--rose">Travail d’équipe et collaboration</span>
-      <span class="hero-pill hero-pill--rose">Respect des délais et livrables</span>
-      <span class="hero-pill hero-pill--rose">Communication</span>
+      <button type="button" class="hero-pill hero-pill--accent skill-project-trigger" data-skill-pill data-skill="Physique computationnelle" aria-pressed="false" aria-describedby="skill-projects-hint">Physique computationnelle</button>
+      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Logiciel scientifique" aria-pressed="false" aria-describedby="skill-projects-hint">Logiciel scientifique</button>
+      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Python" aria-pressed="false" aria-describedby="skill-projects-hint">Python</button>
+      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Julia" aria-pressed="false" aria-describedby="skill-projects-hint">Julia</button>
+      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="R" aria-pressed="false" aria-describedby="skill-projects-hint">R</button>
+      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="MATLAB" aria-pressed="false" aria-describedby="skill-projects-hint">MATLAB</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Problèmes inverses" aria-pressed="false" aria-describedby="skill-projects-hint">Problèmes inverses</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Inférence bayésienne" aria-pressed="false" aria-describedby="skill-projects-hint">Inférence bayésienne</button>
+      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Travail d’équipe et collaboration" aria-pressed="false" aria-describedby="skill-projects-hint">Travail d’équipe et collaboration</button>
+      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Respect des délais et livrables" aria-pressed="false" aria-describedby="skill-projects-hint">Respect des délais et livrables</button>
+      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Communication" aria-pressed="false" aria-describedby="skill-projects-hint">Communication</button>
     </div>
+    <p class="skill-projects-hint" id="skill-projects-hint">{{ t.skill_projects.hint }}</p>
   </div>
 </section>
 
 <section class="rf-section selected-work-section" id="selected-work">
   <div class="rf-shell">
-    <article class="rf-card rf-card--glow sw-panel">
+    <article class="rf-card rf-card--glow sw-panel" data-project-card data-project-title="{{ flagship.title | escape }}" data-project-tags="{{ flagship.tags | map: 'label' | jsonify | escape }}">
       <div class="sw-main">
         <div class="sw-heading">
           <h2>{{ t.home.selected_work }}</h2>
