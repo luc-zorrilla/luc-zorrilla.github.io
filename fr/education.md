@@ -53,6 +53,12 @@ description: Parcours académique de Luc Zorrilla — doctorat en physique, mast
               {% endif %}
               {% if edu.institution_full %}<span class="cv-institution-full">{{ edu.institution_full }}</span>{% endif %}
             </p>
+            {% if edu.funding %}
+              <p class="cv-entry-funding education-funding">
+                <span class="cv-funding-tag">{{ t.education.funding }}</span>
+                <span>{{ edu.funding }}</span>
+              </p>
+            {% endif %}
             <p class="education-paragraph">{{ edu.paragraph }}</p>
 
             {% if edu.examples %}

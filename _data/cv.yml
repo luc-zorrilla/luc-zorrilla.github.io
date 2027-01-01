@@ -141,6 +141,8 @@ timeline:
     institution_full: "Institut Mediterrani d'Estudis Avançats"
     institution_url: "https://imedea.uib-csic.es/en/"
     place: "Esporles"
+    funding: >-
+      Marie Skłodowska-Curie Actions (MSCA) ITN PHYMOT (Horizon 2020)
     summary: >-
       Investigated the viscoelastic properties of <em>C. reinhardtii</em>
       flagella through high-speed experiments, simulation, and inverse problems,

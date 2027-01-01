@@ -46,6 +46,7 @@ layout: default
     <section class="cv-skills-band rf-card" aria-labelledby="cv-core-skills">
       <div class="cv-band-head">
         <h2 id="cv-core-skills" class="cv-section-label">{{ t.cv.core_skills }}</h2>
+        <p class="skill-projects-hint" id="skill-projects-hint">{{ t.skill_projects.hint }}</p>
       </div>
       <div class="cv-skill-groups">
         {% for group in cv.skill_groups %}
@@ -61,7 +62,7 @@ layout: default
                 {% for skill in core_skills %}
                   {% assign tone = cv.skill_tones[skill] %}
                   {% if tone == group.tone %}
-                    <span class="rf-chip cv-skill-chip rf-chip--{{ group.tone }}">{{ skill }}</span>
+                    <button type="button" class="rf-chip cv-skill-chip skill-project-trigger rf-chip--{{ group.tone }}" data-skill-pill data-skill="{{ skill | escape }}" aria-pressed="false" aria-describedby="skill-projects-hint">{{ skill }}</button>
                   {% endif %}
                 {% endfor %}
               </div>
@@ -115,26 +116,28 @@ layout: default
               </div>
               <p class="cv-entry-summary">{{ exp_summary }}</p>
 
+              {% if exp.funding %}
+                <p class="cv-entry-funding">
+                  <span class="cv-funding-tag">{{ t.cv.funding }}</span>
+                  <span>{{ exp.funding }}</span>
+                </p>
+              {% endif %}
+
               {% if exp_projects %}
                 <p class="cv-entry-projects">
                   <span class="cv-projects-label">{{ t.cv.projects_label }}</span>
                   {% for project_name in exp_projects %}
                     {% assign project = site.projects | where: "lang", lang | where: "title", project_name | first %}
                     {% if project %}
-                      <a href="{{ project.url | relative_url }}">{{ project.title }}</a>{% unless forloop.last %} <span class="cv-project-sep" aria-hidden="true">·</span> {% endunless %}
+                      <a href="{{ project.url | relative_url }}" data-project-link data-project-title="{{ project.title | escape }}" data-project-tags="{{ project.tags | map: 'label' | jsonify | escape }}">{{ project.title }}</a>{% unless forloop.last %} <span class="cv-project-sep" aria-hidden="true">·</span> {% endunless %}
                     {% endif %}
                   {% endfor %}
                 </p>
               {% endif %}
 
               {% if exp.skills %}
-                <div class="cv-entry-skills" data-pill-pack>
-                  {% if variant %}
-                    {% include cv-skill-pills.html skills=exp.skills tones=cv.skill_tones variant=variant %}
-                  {% else %}
-                    {% include cv-skill-pills.html skills=exp.skills tones=cv.skill_tones %}
-                  {% endif %}
-                </div>
+                {% assign entry_skills_id = "entry-skills-exp-" | append: exp.id %}
+                {% include cv-entry-skills.html skills=exp.skills tones=cv.skill_tones variant=variant id=entry_skills_id label=t.cv.skills_toggle %}
               {% endif %}
             </article>
           </li>
@@ -182,13 +185,8 @@ layout: default
                 <p class="cv-entry-summary">{{ exp_summary }}</p>
 
                 {% if exp.skills %}
-                  <div class="cv-entry-skills" data-pill-pack>
-                    {% if variant %}
-                      {% include cv-skill-pills.html skills=exp.skills tones=cv.skill_tones variant=variant %}
-                    {% else %}
-                      {% include cv-skill-pills.html skills=exp.skills tones=cv.skill_tones %}
-                    {% endif %}
-                  </div>
+                  {% assign entry_skills_id = "entry-skills-edu-" | append: exp.id %}
+                  {% include cv-entry-skills.html skills=exp.skills tones=cv.skill_tones variant=variant id=entry_skills_id label=t.cv.skills_toggle %}
                 {% endif %}
               </article>
             </li>
