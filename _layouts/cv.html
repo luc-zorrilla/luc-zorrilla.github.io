@@ -87,35 +87,24 @@ layout: default
               <p class="cv-entry-summary">{{ exp_summary }}</p>
 
               {% if exp_projects %}
-                <div class="cv-projects">
+                <p class="cv-entry-projects">
+                  <span class="cv-projects-label">Projects</span>
                   {% for project_name in exp_projects %}
                     {% assign project = site.projects | where: "title", project_name | first %}
                     {% if project %}
-                      {% assign project_url = project.url | relative_url %}
-                      <div class="cv-project">
-                        <a class="cv-project-name" href="{{ project_url }}">{{ project.title }}</a>
-                        <div class="cv-project-chips">
-                          {% for tag in project.tags %}
-                            <a class="rf-chip cv-skill-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}" href="{{ project_url }}">{{ tag.label }}</a>
-                          {% endfor %}
-                          {% assign extras = cv.project_extras[project_name] %}
-                          {% for extra in extras %}
-                            {% assign extra_tone = cv.skill_tones[extra] %}
-                            <a class="rf-chip cv-skill-chip{% if extra_tone %} rf-chip--{{ extra_tone }}{% endif %}" href="{{ project_url }}">{{ extra }}</a>
-                          {% endfor %}
-                        </div>
-                      </div>
+                      <a href="{{ project.url | relative_url }}">{{ project.title }}</a>{% unless forloop.last %} <span class="cv-project-sep" aria-hidden="true">·</span> {% endunless %}
                     {% endif %}
                   {% endfor %}
-                </div>
+                </p>
               {% endif %}
 
               {% if exp.skills %}
                 <div class="cv-entry-skills">
-                  {% for skill in exp.skills %}
-                    {% assign tone = cv.skill_tones[skill] %}
-                    <span class="rf-chip cv-skill-chip{% if tone %} rf-chip--{{ tone }}{% endif %}">{{ skill }}</span>
-                  {% endfor %}
+                  {% if variant %}
+                    {% include cv-skill-pills.html skills=exp.skills variant=variant %}
+                  {% else %}
+                    {% include cv-skill-pills.html skills=exp.skills %}
+                  {% endif %}
                 </div>
               {% endif %}
             </article>
@@ -127,40 +116,44 @@ layout: default
     <section class="cv-section" aria-labelledby="cv-education-title">
       <div class="cv-section-head">
         <h2 id="cv-education-title">Education</h2>
+        <a class="rf-link cv-info-link" href="{{ '/education/' | relative_url }}">More detail →</a>
       </div>
       <ol class="cv-timeline">
-        {% for exp in cv.education %}
-          {% assign exp_summary = exp.summary %}
-          {% if variant %}
-            {% assign focus_summary = variant.focus[exp.id] %}
-            {% if focus_summary %}{% assign exp_summary = focus_summary %}{% endif %}
-          {% endif %}
-          {% assign dates = exp.dates %}
-          {% if variant.exact_dates and exp.dates_exact %}{% assign dates = exp.dates_exact %}{% endif %}
-          <li class="cv-entry">
-            <span class="cv-entry-dot" aria-hidden="true"></span>
-            <article class="cv-entry-card rf-card">
-              <div class="cv-entry-meta">
-                <span class="cv-dates">{{ dates }}</span>
-                <span class="cv-place">{{ exp.place }}</span>
-              </div>
-              <h3 class="cv-role">{{ exp.role }}</h3>
-              <p class="cv-institution">
-                <a href="{{ exp.institution_url }}" target="_blank" rel="noopener">{{ exp.institution }}</a>{% if exp.lab %}<span class="cv-lab"> · {{ exp.lab }}</span>{% endif %}
-                {% if exp.institution_full %}<span class="cv-institution-full">{{ exp.institution_full }}</span>{% endif %}
-              </p>
-              <p class="cv-entry-summary">{{ exp_summary }}</p>
-
-              {% if exp.skills %}
-                <div class="cv-entry-skills">
-                  {% for skill in exp.skills %}
-                    {% assign tone = cv.skill_tones[skill] %}
-                    <span class="rf-chip cv-skill-chip{% if tone %} rf-chip--{{ tone }}{% endif %}">{{ skill }}</span>
-                  {% endfor %}
+        {% for exp in site.data.education.entries %}
+          {% if exp.show_in_cv %}
+            {% assign exp_summary = exp.summary %}
+            {% if variant %}
+              {% assign focus_summary = variant.focus[exp.id] %}
+              {% if focus_summary %}{% assign exp_summary = focus_summary %}{% endif %}
+            {% endif %}
+            {% assign dates = exp.dates %}
+            {% if variant.exact_dates and exp.dates_exact %}{% assign dates = exp.dates_exact %}{% endif %}
+            <li class="cv-entry">
+              <span class="cv-entry-dot" aria-hidden="true"></span>
+              <article class="cv-entry-card rf-card">
+                <div class="cv-entry-meta">
+                  <span class="cv-dates">{{ dates }}</span>
+                  <span class="cv-place">{{ exp.place }}</span>
                 </div>
-              {% endif %}
-            </article>
-          </li>
+                <h3 class="cv-role">{{ exp.role }}</h3>
+                <p class="cv-institution">
+                  <a href="{{ exp.institution_url }}" target="_blank" rel="noopener">{{ exp.institution }}</a>
+                  {% if exp.institution_full %}<span class="cv-institution-full">{{ exp.institution_full }}</span>{% endif %}
+                </p>
+                <p class="cv-entry-summary">{{ exp_summary }}</p>
+
+                {% if exp.skills %}
+                  <div class="cv-entry-skills">
+                    {% if variant %}
+                      {% include cv-skill-pills.html skills=exp.skills variant=variant %}
+                    {% else %}
+                      {% include cv-skill-pills.html skills=exp.skills %}
+                    {% endif %}
+                  </div>
+                {% endif %}
+              </article>
+            </li>
+          {% endif %}
         {% endfor %}
       </ol>
     </section>

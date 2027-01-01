@@ -61,7 +61,7 @@ body { margin: 0; }
 .site-links a[aria-current="page"] { border-bottom: 1px solid var(--rf-accent); }
 @media (max-width: 640px) {
   .site-nav { gap: 0.75rem; flex-wrap: wrap; padding-block: 0.7rem; }
-  .site-links { gap: 1rem; width: 100%; margin-left: 0; }
+  .site-links { gap: 0.35rem 1rem; flex-wrap: wrap; width: 100%; margin-left: 0; }
 }
 
 /* Hero ------------------------------------------------------------------- */
@@ -1013,29 +1013,29 @@ a.cv-skill-chip:hover { border-color: var(--rf-accent); color: var(--rf-text); t
 .cv-institution-full { display: block; color: var(--rf-muted); font-size: 0.78rem; margin-top: 0.12rem; }
 .cv-entry-summary { color: var(--rf-text-soft); font-size: 0.9rem; line-height: 1.58; margin: 0; }
 .cv-entry-summary em { color: var(--rf-text); }
-.cv-projects {
+.cv-entry-projects {
   display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-  margin-top: 0.85rem;
-  padding-top: 0.85rem;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.55rem;
+  margin: 0.75rem 0 0;
+  padding-top: 0.75rem;
   border-top: 1px solid var(--rf-border);
+  font-size: 0.88rem;
+  color: var(--rf-muted);
 }
-.cv-project {
-  display: grid;
-  grid-template-columns: 8.2rem minmax(0, 1fr);
-  gap: 0.3rem 0.75rem;
-  align-items: start;
-}
-.cv-project-name {
-  font-family: var(--rf-font-display);
-  font-size: 0.82rem;
+.cv-projects-label {
+  font-family: var(--rf-font-mono);
+  font-size: 0.66rem;
   font-weight: 600;
-  color: var(--rf-text);
-  padding-top: 0.2rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--rf-muted);
 }
-.cv-project-name:hover { color: var(--rf-accent); text-decoration: none; }
-.cv-project-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.cv-entry-projects a { color: var(--rf-text); font-weight: 600; border-bottom: 1px solid #ffffff2b; }
+.cv-entry-projects a:hover { color: var(--rf-accent); border-bottom-color: var(--rf-accent); text-decoration: none; }
+.cv-project-sep { color: var(--rf-border-strong); }
+.cv-entry-projects + .cv-entry-skills { margin-top: 0.45rem; padding-top: 0; border-top: 0; }
 .cv-entry-skills {
   display: flex;
   flex-wrap: wrap;
@@ -1044,6 +1044,50 @@ a.cv-skill-chip:hover { border-color: var(--rf-accent); color: var(--rf-text); t
   padding-top: 0.75rem;
   border-top: 1px solid var(--rf-border);
 }
+
+/* Education page -------------------------------------------------------- */
+.education-card { padding: 1.35rem 1.45rem; }
+.education-paragraph {
+  color: var(--rf-text-soft);
+  font-size: 0.94rem;
+  line-height: 1.7;
+  margin: 0.75rem 0 0;
+}
+.education-examples {
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--rf-border);
+}
+.education-subhead {
+  font-family: var(--rf-font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rf-muted);
+  margin: 0 0 0.55rem;
+}
+.education-example-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.education-example-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 14rem) minmax(0, 1fr);
+  gap: 0.3rem 0.9rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--rf-text-soft);
+}
+.education-example-list strong,
+.education-example-list a { color: var(--rf-text); font-weight: 600; }
+.education-example-list a { border-bottom: 1px solid #ffffff2b; }
+.education-example-list a:hover { color: var(--rf-accent); border-bottom-color: var(--rf-accent); text-decoration: none; }
+.education-examples + .cv-entry-skills { margin-top: 0.9rem; }
 
 .cv-bottom {
   display: grid;
@@ -1089,8 +1133,8 @@ a.cv-skill-chip:hover { border-color: var(--rf-accent); color: var(--rf-text); t
   .cv-entry-card { padding: 1rem; }
   .cv-skill-group { grid-template-columns: 1fr; gap: 0.25rem; }
   .cv-skill-group-label { padding-top: 0; }
-  .cv-project { grid-template-columns: 1fr; gap: 0.25rem; }
-  .cv-project-name { padding-top: 0; }
+  .education-card { padding: 1rem; }
+  .education-example-list li { grid-template-columns: 1fr; gap: 0.1rem; }
   .cv-contact { gap: 0.35rem 0.8rem; }
 }
 

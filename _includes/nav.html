@@ -5,7 +5,7 @@
       LZ
     </a>
     <ul class="site-links">
-      {% assign nav_items = "Home:/,About:/about/,Projects:/projects/,Publications:/publications/,CV:/cv/" | split: "," %}
+      {% assign nav_items = "Home:/,About:/about/,Education:/education/,Projects:/projects/,Publications:/publications/,CV:/cv/" | split: "," %}
       {% for item in nav_items %}
         {% assign parts = item | split: ":" %}
         {% assign href = parts[1] | relative_url %}

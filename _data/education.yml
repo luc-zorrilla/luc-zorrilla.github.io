@@ -1,0 +1,149 @@
+entries:
+  - id: phd
+    show_in_cv: false
+    dates: "2021 – 2025"
+    role: "PhD in Physics"
+    institution: "IMEDEA (UIB–CSIC)"
+    institution_full: "Institut Mediterrani d'Estudis Avançats"
+    institution_url: "https://imedea.uib-csic.es/en/"
+    place: "Esporles / Palma, Spain"
+    summary: >-
+      PhD thesis on the viscoelastic properties of <em>C. reinhardtii</em>
+      flagella, awarded September 2025 with Sobresaliente Cum Laude.
+    paragraph: >-
+      My doctoral research focused on the viscoelastic properties of
+      <em>Chlamydomonas reinhardtii</em> flagella under the supervision of
+      Marco Polin. I combined high-speed microscopy and particle-image
+      velocimetry with continuum modelling, inverse problems, and Bayesian
+      inference to recover mechanical properties from noisy experimental data.
+      The thesis was awarded September 2025 with Sobresaliente Cum Laude.
+    examples:
+      - title: "RheoFlag"
+        url: "/projects/rheoflag/"
+        description: "Viscoelastic filament modelling, inverse problems, and an interactive simulation showcase."
+      - title: "ExperimentalDesign"
+        url: "/projects/experimentaldesign/"
+        description: "Optimal experiment design with adjoint-accelerated Bayesian inference."
+      - title: "FlagSync"
+        url: "/projects/flagsync/"
+        description: "High-speed experiments, PIV, and time-series analysis of flagellar synchronisation."
+    skills:
+      - "Computational Physics"
+      - "Simulation"
+      - "Inverse Problems"
+      - "Bayesian Inference"
+      - "Design of Experiments"
+      - "Adjoint-based Optimization"
+      - "PIV"
+      - "Signal Processing"
+      - "Time series"
+      - "Scientific Software"
+      - "Python"
+      - "Data quality & validation"
+      - "Teamwork & collaboration"
+      - "Project delivery & deadlines"
+      - "Communication"
+
+  - id: kth
+    show_in_cv: true
+    dates: "2019 – 2021"
+    role: "MSc Engineering Physics — Theoretical Physics track"
+    institution: "KTH Royal Institute of Technology"
+    institution_url: "https://www.kth.se/en"
+    place: "Stockholm, Sweden"
+    summary: >-
+      Double degree with ENSTA Paris. Master's thesis on statistical-genetics
+      models of viral genome distributions, with research using C++, MCMC
+      methods, and probabilistic programming.
+    paragraph: >-
+      At KTH I followed the Theoretical Physics track within a double-degree
+      programme with ENSTA Paris. The programme combined statistical physics,
+      stochastic processes, scientific computing, and machine learning, with a
+      master's thesis on statistical-genetics models of viral genome
+      distributions. A separate research project applied MCMC methods and
+      probabilistic programming in C++, while Python, deep learning, and
+      stochastic calculus supported modelling and data-analysis work.
+    examples:
+      - title: "Master's thesis — statistical genetics"
+        description: "Modelled viral genome distributions using statistical-genetics methods."
+      - title: "Research project — probabilistic inference"
+        description: "Implemented MCMC methods and probabilistic programming in C++."
+      - title: "Stochastic calculus & deep learning coursework"
+        description: "Applied stochastic calculus and deep-learning methods in Python."
+    skills:
+      - "Python"
+      - "C++"
+      - "Deep Learning"
+      - "Stochastic calculus"
+      - "MCMC methods"
+      - "Probabilistic programming"
+      - "Statistical modelling"
+
+  - id: ensta
+    show_in_cv: true
+    dates: "2017 – 2021"
+    role: "Diplôme d'ingénieur grande école"
+    institution: "ENSTA Paris"
+    institution_url: "https://www.ensta-paris.fr/en"
+    place: "Palaiseau, France"
+    summary: >-
+      French engineering degree, double degree with KTH Royal Institute of
+      Technology. Applied mathematics, probability, optimization, and
+      scientific computing, with project management and financial analysis.
+    paragraph: >-
+      At ENSTA Paris I completed the five-year Diplôme d'ingénieur grande
+      école, jointly with the KTH master's double degree. The programme covered
+      applied mathematics, complex analysis, distribution theory, probability
+      theory, stochastic calculus, optimization, finite elements, and
+      scientific computing, complemented by project management, accountability,
+      and financial analysis. I used Python, Matlab, and C++ in modelling,
+      numerical, and group projects.
+    examples:
+      - title: "Finite-element & scientific computing projects"
+        description: "Implemented finite-element models and scientific computing workflows in Matlab and Python."
+      - title: "Optimization & probability coursework"
+        description: "Applied optimization, probability theory, and stochastic calculus to engineering problems."
+      - title: "Project management & financial analysis"
+        description: "Group project work covering planning, accountability, and financial evaluation."
+    skills:
+      - "Python"
+      - "Matlab"
+      - "C++"
+      - "Finite Elements"
+      - "Complex analysis"
+      - "Distribution Theory"
+      - "Probability Theory"
+      - "Optimization"
+      - "Stochastic calculus"
+      - "Project Management"
+      - "Accountability"
+      - "Financial analysis"
+
+  - id: cpge
+    show_in_cv: false
+    dates: "2015 – 2017"
+    role: "Mathematics & Physics track"
+    institution: "Classes préparatoires aux grandes écoles"
+    place: "France"
+    summary: >-
+      Two-year intensive programme in advanced mathematics and physics,
+      equivalent to the first two years of a bachelor's degree.
+    paragraph: >-
+      Before entering ENSTA Paris, I completed two years of Classes
+      préparatoires aux grandes écoles, an intensive programme in advanced
+      mathematics and physics equivalent to the first two years of a
+      bachelor's degree. The training emphasised analytical problem-solving,
+      theoretical modelling, and regular written and oral examinations, and
+      provided the mathematical foundation for the engineering degree that
+      followed. Together with the three years at ENSTA and the KTH master's
+      degree, this corresponds to five years of higher education.
+    examples:
+      - title: "Advanced mathematics"
+        description: "Intensive coursework in analysis, algebra, and probability with weekly written and oral examinations."
+      - title: "Physics modelling"
+        description: "Theoretical and applied physics problems connecting mathematical methods to physical systems."
+    skills:
+      - "Mathematics"
+      - "Physics"
+      - "Analytical reasoning"
+      - "Problem-solving"

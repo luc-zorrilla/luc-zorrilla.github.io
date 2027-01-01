@@ -44,6 +44,7 @@ skill_tones:
 
   "Python · Julia · R · MATLAB": purple
   "Python": purple
+  "Matlab": purple
   "C++": purple
   "pandas": purple
   "Vite": purple
@@ -56,6 +57,7 @@ skill_tones:
   "MCMC methods": orange
   "Probabilistic programming": orange
   "Optimisation": orange
+  "Optimization": orange
   "Variational methods": orange
   "Adjoint-based Optimization": orange
   "Dimensionality Reduction": orange
@@ -67,6 +69,14 @@ skill_tones:
   "Simulation": orange
   "Statistical modelling": orange
   "Stochastic modelling": orange
+  "Stochastic calculus": orange
+  "Finite Elements": orange
+  "Complex analysis": orange
+  "Distribution Theory": orange
+  "Probability Theory": orange
+  "Financial analysis": orange
+  "Mathematics": orange
+  "Analytical reasoning": orange
 
   "Deep Learning": blue
   "Physics-constrained machine learning": blue
@@ -82,6 +92,11 @@ skill_tones:
   "Teamwork & collaboration": rose
   "Project delivery & deadlines": rose
   "Communication": rose
+  "Project Management": rose
+  "Accountability": rose
+  "Problem-solving": rose
+
+  "Physics": accent
 
 timeline:
   - id: epfl
@@ -95,11 +110,22 @@ timeline:
     place: "Lausanne, Switzerland"
     summary: >-
       Studying how collective dynamics emerge in living systems through theory,
-      simulation, and data analysis. Working on information-bottleneck methods
-      for cilia dynamics and physics-constrained learning.
+      simulation, and data analysis, with current work on information-bottleneck
+      models of cilia dynamics and physics-constrained learning.
     projects:
       - "InformationBottleneck"
       - "DataDrivenLearning"
+    skills:
+      - "Dynamical Systems"
+      - "Deep Learning"
+      - "Information theory"
+      - "Variational methods"
+      - "Physics-constrained machine learning"
+      - "Python"
+      - "Data quality & validation"
+      - "Teamwork & collaboration"
+      - "Project delivery & deadlines"
+      - "Communication"
 
   - id: imedea
     dates: "2021 – 2025"
@@ -110,43 +136,26 @@ timeline:
     institution_url: "https://imedea.uib-csic.es/en/"
     place: "Esporles / Palma, Spain"
     summary: >-
-      PhD thesis: <em>Viscoelastic properties of C. reinhardtii flagella</em>.
-      Supervisor: Marco Polin. PhD awarded September 2025, Sobresaliente Cum Laude.
+      Investigated the viscoelastic properties of <em>C. reinhardtii</em>
+      flagella through high-speed experiments, simulation, and inverse problems,
+      earning a PhD with Sobresaliente Cum Laude under Marco Polin.
     projects:
       - "RheoFlag"
       - "ExperimentalDesign"
       - "FlagSync"
-
-education:
-  - id: kth
-    dates: "2019 – 2021"
-    dates_exact: "2019 – 2021"
-    role: "MSc Engineering Physics — Theoretical Physics track"
-    institution: "KTH Royal Institute of Technology"
-    institution_url: "https://www.kth.se/en"
-    place: "Stockholm, Sweden"
-    summary: >-
-      Double degree with ENSTA Paris. Master's thesis on statistical-genetics
-      models of viral genome distributions. Research project using C++, MCMC
-      methods, and probabilistic programming.
     skills:
-      - "C++"
-      - "MCMC methods"
-      - "Probabilistic programming"
-      - "Statistical modelling"
-
-  - id: ensta
-    dates: "2017 – 2021"
-    dates_exact: "2017 – 2021"
-    role: "Diplôme d'ingénieur grande école"
-    institution: "ENSTA Paris"
-    institution_url: "https://www.ensta-paris.fr/en"
-    place: "Palaiseau, France"
-    summary: >-
-      French engineering degree, double degree with KTH Royal Institute of
-      Technology. Applied mathematics, numerical methods, and scientific computing.
-    skills:
-      - "Numerical methods"
+      - "Inverse Problems"
+      - "Bayesian Inference"
+      - "Design of Experiments"
+      - "Simulation"
+      - "PIV"
+      - "Signal Processing"
+      - "Time series"
+      - "Scientific Software"
+      - "Python"
+      - "Teamwork & collaboration"
+      - "Project delivery & deadlines"
+      - "Communication"
 
 project_extras:
   "InformationBottleneck":
@@ -213,7 +222,7 @@ variants:
         of viral genome distributions.
       ensta: >-
         French engineering degree, double degree with KTH. Applied mathematics,
-        numerical methods, and scientific computing.
+        probability, optimization, and scientific computing.
     project_order:
       epfl:
         - "InformationBottleneck"
