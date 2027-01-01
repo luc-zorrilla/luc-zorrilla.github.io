@@ -92,3 +92,10 @@ Les deux passes ne sont pas également bien conditionnées partout. Pour les par
 - **Équilibrez l’information et les contraintes expérimentales.** Par exemple, un forçage à haute fréquence peut augmenter le risque de déflagellation ; le balayage le plus informatif n’est donc pas forcément le plus pratique.
 
 Prêt à essayer ? Ouvrez le [démonstrateur direct](https://luc-zorrilla.github.io/RheoFlag/forward/) pour faire varier le modèle et l’écoulement, ou le [démonstrateur inverse](https://luc-zorrilla.github.io/RheoFlag/inverse/) pour retrouver les paramètres à partir d’observations.
+
+## Pour aller plus loin
+
+<p class="flagsync-links">
+  <strong>Thèse :</strong> L. Zorrilla, « <a href="https://hdl.handle.net/11201/172287" target="_blank" rel="noopener">Viscoelastic properties of <em>C. reinhardtii</em> flagella</a> », thèse de doctorat, Universitat de les Illes Balears (2025).<br>
+  <strong>Code :</strong> <a href="https://github.com/luc-zorrilla/RheoFlag" target="_blank" rel="noopener">github.com/luc-zorrilla/RheoFlag</a>.
+</p>

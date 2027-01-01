@@ -29,24 +29,26 @@ walkthrough_js: true
     </div>
 
     <div class="hero-pills" data-pill-pack aria-label="{{ t.home.skills_aria }}">
-      <span class="hero-pill hero-pill--accent">Physique computationnelle</span>
-      <span class="hero-pill hero-pill--purple">Logiciel scientifique</span>
-      <span class="hero-pill hero-pill--purple">Python</span>
-      <span class="hero-pill hero-pill--purple">Julia</span>
-      <span class="hero-pill hero-pill--purple">R</span>
-      <span class="hero-pill hero-pill--purple">MATLAB</span>
-      <span class="hero-pill hero-pill--orange">Problèmes inverses</span>
-      <span class="hero-pill hero-pill--orange">Inférence bayésienne</span>
-      <span class="hero-pill hero-pill--rose">Travail d’équipe et collaboration</span>
-      <span class="hero-pill hero-pill--rose">Respect des délais et livrables</span>
-      <span class="hero-pill hero-pill--rose">Communication</span>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Systèmes dynamiques" aria-pressed="false" aria-describedby="skill-projects-hint">Systèmes dynamiques</button>
+      <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Plan d’expériences" aria-pressed="false" aria-describedby="skill-projects-hint">Plan d’expériences</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Inférence bayésienne" aria-pressed="false" aria-describedby="skill-projects-hint">Inférence bayésienne</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Théorie de l’information" aria-pressed="false" aria-describedby="skill-projects-hint">Théorie de l’information</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Problème inverse" aria-pressed="false" aria-describedby="skill-projects-hint">Problème inverse</button>
+      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Apprentissage profond" aria-pressed="false" aria-describedby="skill-projects-hint">Apprentissage profond</button>
+      <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Analyse d’images" aria-pressed="false" aria-describedby="skill-projects-hint">Analyse d’images</button>
+      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Apprentissage automatique contraint par la physique" aria-pressed="false" aria-describedby="skill-projects-hint">Apprentissage automatique contraint par la physique</button>
+      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Python" aria-pressed="false" aria-describedby="skill-projects-hint">Python</button>
+      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Travail d’équipe et collaboration" aria-pressed="false" aria-describedby="skill-projects-hint">Travail d’équipe et collaboration</button>
+      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Respect des délais et livrables" aria-pressed="false" aria-describedby="skill-projects-hint">Respect des délais et livrables</button>
+      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Communication" aria-pressed="false" aria-describedby="skill-projects-hint">Communication</button>
     </div>
+    <p class="skill-projects-hint" id="skill-projects-hint">{{ t.skill_projects.hint }}</p>
   </div>
 </section>
 
 <section class="rf-section selected-work-section" id="selected-work">
   <div class="rf-shell">
-    <article class="rf-card rf-card--glow sw-panel">
+    <article class="rf-card rf-card--glow sw-panel" data-project-card data-project-title="{{ flagship.title | escape }}" data-project-tags="{{ flagship.tags | map: 'label' | jsonify | escape }}">
       <div class="sw-main">
         <div class="sw-heading">
           <h2>{{ t.home.selected_work }}</h2>

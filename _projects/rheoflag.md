@@ -91,3 +91,10 @@ The two passes are not equally well conditioned everywhere. For elastic paramete
 - **Balance information against experimental constraints.** For example, high-frequency forcing may increase the risk of deflagellation, so the most informative sweep may not be the most practical one.
 
 Ready to try it? Open the [forward showcase](https://luc-zorrilla.github.io/RheoFlag/forward/) to vary the model and flow, or the [inverse showcase](https://luc-zorrilla.github.io/RheoFlag/inverse/) to recover parameters from observations.
+
+## Read more
+
+<p class="flagsync-links">
+  <strong>Thesis:</strong> L. Zorrilla, “<a href="https://hdl.handle.net/11201/172287" target="_blank" rel="noopener">Viscoelastic properties of <em>C. reinhardtii</em> flagella</a>,” PhD thesis, Universitat de les Illes Balears (2025).<br>
+  <strong>Code:</strong> <a href="https://github.com/luc-zorrilla/RheoFlag" target="_blank" rel="noopener">github.com/luc-zorrilla/RheoFlag</a>.
+</p>
