@@ -19,7 +19,7 @@ tags:
   - { label: "Systèmes dynamiques", tone: orange }
 repo: "https://github.com/luc-zorrilla/DataDrivenLearning"
 card_image: "/assets/media/projects/datadrivenlearning/graphical-abstract.webp"
-card_image_alt: "Résumé graphique : données bruitées, découverte parcimonieuse d’un modèle et loi physique simple qui prédit des données non vues"
+card_image_alt: "Résumé graphique : des lignes de données ondulées empilées traversent une boîte à deux engrenages pour produire une courbe d’oscillation amortie et la formule ẍ = −ω²x − γẋ"
 math: true
 ---
 

@@ -18,7 +18,7 @@ tags:
   - { label: "Dynamical Systems", tone: orange }
 repo: "https://github.com/luc-zorrilla/DataDrivenLearning"
 card_image: "/assets/media/projects/datadrivenlearning/graphical-abstract.webp"
-card_image_alt: "Graphical abstract: noisy data, sparse model discovery, and a simple physical law that predicts unseen data"
+card_image_alt: "Graphical abstract: stacked wavy data lines pass through a box with two meshing gears to produce a damped oscillation curve and the formula ẍ = −ω²x − γẋ"
 math: true
 ---
 
