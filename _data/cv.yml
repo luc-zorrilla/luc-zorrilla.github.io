@@ -25,7 +25,10 @@ core_skills:
   - "Computational Physics"
   - "Scientific Software"
   - "Data Science"
-  - "Python · Julia · R · MATLAB"
+  - "Python"
+  - "Julia"
+  - "R"
+  - "MATLAB"
   - "Inverse Problems"
   - "Bayesian Inference"
   - "C++"
@@ -48,9 +51,10 @@ skill_tones:
   "Active & Soft Matter": accent
   "Collective Dynamics": accent
 
-  "Python · Julia · R · MATLAB": purple
   "Python": purple
-  "Matlab": purple
+  "Julia": purple
+  "R": purple
+  "MATLAB": purple
   "C++": purple
   "pandas": purple
   "Vite": purple
@@ -206,7 +210,10 @@ variants:
       with pandas, time series, signal processing, and numerical methods, with
       hands-on experience in scientific software development.
     core_skills:
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "pandas"
       - "Data Science"
       - "Scientific Software"
@@ -254,7 +261,10 @@ variants:
       Comfortable with R and Python, data quality and validation, and documenting
       analysis through working software.
     core_skills:
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "Statistical production workflow"
       - "Data quality & validation"
       - "Time series"
@@ -299,7 +309,10 @@ variants:
       tools that make findings accessible.
     core_skills:
       - "Data Science"
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "pandas"
       - "Deep Learning"
       - "Dimensionality Reduction"
@@ -352,7 +365,10 @@ variants:
       - "Image analysis"
       - "Cell biology"
       - "Statistical modelling"
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "Physics-constrained machine learning"
       - "Inverse Problems"
       - "Data quality & validation"
@@ -390,7 +406,10 @@ variants:
       systems.
     core_skills:
       - "Computational Physics"
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "C++"
       - "Dynamical Systems"
       - "Bayesian Inference"
@@ -441,7 +460,10 @@ variants:
       - "Numerical methods"
       - "High-speed Microscopy"
       - "Image analysis"
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "C++"
       - "Bayesian Inference"
       - "Data quality & validation"
@@ -490,7 +512,10 @@ variants:
       - "PIV"
       - "Image analysis"
       - "Cell biology"
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "Scientific Software"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"

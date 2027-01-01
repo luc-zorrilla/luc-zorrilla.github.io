@@ -28,24 +28,19 @@ walkthrough_js: true
       </figure>
     </div>
 
-    <div class="hero-pills" aria-label="{{ t.home.skills_aria }}">
-      <div class="hero-pill-group">
-        <span class="hero-pill hero-pill--accent">Computational Physics</span>
-        <span class="hero-pill hero-pill--accent">Scientific Software</span>
-        <span class="hero-pill hero-pill--accent">Data Science</span>
-      </div>
-      <div class="hero-pill-group">
-        <span class="hero-pill hero-pill--purple">Python · Julia · R · MATLAB</span>
-      </div>
-      <div class="hero-pill-group">
-        <span class="hero-pill hero-pill--orange">Inverse Problems</span>
-        <span class="hero-pill hero-pill--orange">Bayesian Inference</span>
-      </div>
-      <div class="hero-pill-group">
-        <span class="hero-pill hero-pill--rose">Teamwork &amp; collaboration</span>
-        <span class="hero-pill hero-pill--rose">Project delivery &amp; deadlines</span>
-        <span class="hero-pill hero-pill--rose">Communication</span>
-      </div>
+    <div class="hero-pills" data-pill-pack aria-label="{{ t.home.skills_aria }}">
+      <span class="hero-pill hero-pill--accent">Computational Physics</span>
+      <span class="hero-pill hero-pill--accent">Scientific Software</span>
+      <span class="hero-pill hero-pill--accent">Data Science</span>
+      <span class="hero-pill hero-pill--purple">Python</span>
+      <span class="hero-pill hero-pill--purple">Julia</span>
+      <span class="hero-pill hero-pill--purple">R</span>
+      <span class="hero-pill hero-pill--purple">MATLAB</span>
+      <span class="hero-pill hero-pill--orange">Inverse Problems</span>
+      <span class="hero-pill hero-pill--orange">Bayesian Inference</span>
+      <span class="hero-pill hero-pill--rose">Teamwork &amp; collaboration</span>
+      <span class="hero-pill hero-pill--rose">Project delivery &amp; deadlines</span>
+      <span class="hero-pill hero-pill--rose">Communication</span>
     </div>
   </div>
 </section>

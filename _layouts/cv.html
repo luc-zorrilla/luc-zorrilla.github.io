@@ -52,7 +52,7 @@ layout: default
           {% if group_has_skill %}
             <div class="cv-skill-group">
               <span class="cv-skill-group-label">{{ group.label }}</span>
-              <div class="cv-chip-row">
+              <div class="cv-chip-row" data-pill-pack>
                 {% for skill in core_skills %}
                   {% assign tone = cv.skill_tones[skill] %}
                   {% if tone == group.tone %}
@@ -123,7 +123,7 @@ layout: default
               {% endif %}
 
               {% if exp.skills %}
-                <div class="cv-entry-skills">
+                <div class="cv-entry-skills" data-pill-pack>
                   {% if variant %}
                     {% include cv-skill-pills.html skills=exp.skills tones=cv.skill_tones variant=variant %}
                   {% else %}
@@ -177,7 +177,7 @@ layout: default
                 <p class="cv-entry-summary">{{ exp_summary }}</p>
 
                 {% if exp.skills %}
-                  <div class="cv-entry-skills">
+                  <div class="cv-entry-skills" data-pill-pack>
                     {% if variant %}
                       {% include cv-skill-pills.html skills=exp.skills tones=cv.skill_tones variant=variant %}
                     {% else %}

@@ -76,7 +76,7 @@ description: Parcours académique de Luc Zorrilla — doctorat en physique, mast
             {% endif %}
 
             {% if edu.skills %}
-              <div class="cv-entry-skills">
+              <div class="cv-entry-skills" data-pill-pack>
                 {% for skill in edu.skills %}
                   {% assign tone = cv_data.skill_tones[skill] %}
                   <span class="rf-chip cv-skill-chip{% if tone %} rf-chip--{{ tone }}{% endif %}">{{ skill }}</span>

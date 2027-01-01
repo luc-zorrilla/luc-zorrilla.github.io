@@ -99,18 +99,18 @@ entries:
       applied mathematics, complex analysis, distribution theory, probability
       theory, stochastic calculus, optimization, finite elements, and
       scientific computing, complemented by project management, accountability,
-      and financial analysis. I used Python, Matlab, and C++ in modelling,
+      and financial analysis. I used Python, MATLAB, and C++ in modelling,
       numerical, and group projects.
     examples:
       - title: "Finite-element & scientific computing projects"
-        description: "Implemented finite-element models and scientific computing workflows in Matlab and Python."
+        description: "Implemented finite-element models and scientific computing workflows in MATLAB and Python."
       - title: "Optimization & probability coursework"
         description: "Applied optimization, probability theory, and stochastic calculus to engineering problems."
       - title: "Project management & financial analysis"
         description: "Group project work covering planning, accountability, and financial evaluation."
     skills:
       - "Python"
-      - "Matlab"
+      - "MATLAB"
       - "C++"
       - "Finite Elements"
       - "Complex analysis"

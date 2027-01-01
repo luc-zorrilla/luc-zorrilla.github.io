@@ -40,7 +40,7 @@ layout: default
           {% endif %}
         </div>
         {% if page.tags %}
-          <div class="card-meta">
+          <div class="card-meta" data-pill-pack>
             {% for tag in page.tags %}
               <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}">{{ tag.label }}</span>
             {% endfor %}

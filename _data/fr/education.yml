@@ -105,18 +105,18 @@ entries:
       distributions, la théorie des probabilités, le calcul stochastique,
       l’optimisation, les éléments finis et le calcul scientifique, complété par
       la gestion de projet, la responsabilité et l’analyse financière. J’ai
-      utilisé Python, Matlab et C++ dans des projets de modélisation, de calcul
+      utilisé Python, MATLAB et C++ dans des projets de modélisation, de calcul
       numérique et en groupe.
     examples:
       - title: "Projets d’éléments finis et de calcul scientifique"
-        description: "Implémentation de modèles par éléments finis et de flux de calcul scientifique en Matlab et Python."
+        description: "Implémentation de modèles par éléments finis et de flux de calcul scientifique en MATLAB et Python."
       - title: "Cours d’optimisation et de probabilités"
         description: "Application de l’optimisation, de la théorie des probabilités et du calcul stochastique à des problèmes d’ingénierie."
       - title: "Gestion de projet et analyse financière"
         description: "Travaux de groupe portant sur la planification, la responsabilité et l’évaluation financière."
     skills:
       - "Python"
-      - "Matlab"
+      - "MATLAB"
       - "C++"
       - "Éléments finis"
       - "Analyse complexe"

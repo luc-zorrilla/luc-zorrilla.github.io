@@ -26,7 +26,10 @@ core_skills:
   - "Physique computationnelle"
   - "Logiciel scientifique"
   - "Science des données"
-  - "Python · Julia · R · MATLAB"
+  - "Python"
+  - "Julia"
+  - "R"
+  - "MATLAB"
   - "Problèmes inverses"
   - "Inférence bayésienne"
   - "C++"
@@ -49,9 +52,10 @@ skill_tones:
   "Matière active et molle": accent
   "Dynamique collective": accent
 
-  "Python · Julia · R · MATLAB": purple
   "Python": purple
-  "Matlab": purple
+  "Julia": purple
+  "R": purple
+  "MATLAB": purple
   "C++": purple
   "pandas": purple
   "Vite": purple
@@ -208,7 +212,10 @@ variants:
       le traitement du signal et les méthodes numériques, avec une expérience
       pratique du développement de logiciels scientifiques.
     core_skills:
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "pandas"
       - "Science des données"
       - "Logiciel scientifique"
@@ -259,7 +266,10 @@ variants:
       qualité et la validation des données, et la documentation des analyses
       au moyen de logiciels fonctionnels.
     core_skills:
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "Flux de production statistique"
       - "Qualité et validation des données"
       - "Séries temporelles"
@@ -307,7 +317,10 @@ variants:
       rendent les résultats accessibles.
     core_skills:
       - "Science des données"
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "pandas"
       - "Apprentissage profond"
       - "Réduction de dimension"
@@ -362,7 +375,10 @@ variants:
       - "Analyse d’images"
       - "Biologie cellulaire"
       - "Modélisation statistique"
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "Apprentissage automatique contraint par la physique"
       - "Problèmes inverses"
       - "Qualité et validation des données"
@@ -403,7 +419,10 @@ variants:
       comprendre des systèmes physiques et biologiques complexes.
     core_skills:
       - "Physique computationnelle"
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "C++"
       - "Systèmes dynamiques"
       - "Inférence bayésienne"
@@ -457,7 +476,10 @@ variants:
       - "Méthodes numériques"
       - "Microscopie haute vitesse"
       - "Analyse d’images"
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "C++"
       - "Inférence bayésienne"
       - "Qualité et validation des données"
@@ -507,7 +529,10 @@ variants:
       - "Vélocimétrie par image de particules"
       - "Analyse d’images"
       - "Biologie cellulaire"
-      - "Python · Julia · R · MATLAB"
+      - "Python"
+      - "Julia"
+      - "R"
+      - "MATLAB"
       - "Logiciel scientifique"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"

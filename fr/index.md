@@ -28,24 +28,19 @@ walkthrough_js: true
       </figure>
     </div>
 
-    <div class="hero-pills" aria-label="{{ t.home.skills_aria }}">
-      <div class="hero-pill-group">
-        <span class="hero-pill hero-pill--accent">Physique computationnelle</span>
-        <span class="hero-pill hero-pill--accent">Logiciel scientifique</span>
-        <span class="hero-pill hero-pill--accent">Science des données</span>
-      </div>
-      <div class="hero-pill-group">
-        <span class="hero-pill hero-pill--purple">Python · Julia · R · MATLAB</span>
-      </div>
-      <div class="hero-pill-group">
-        <span class="hero-pill hero-pill--orange">Problèmes inverses</span>
-        <span class="hero-pill hero-pill--orange">Inférence bayésienne</span>
-      </div>
-      <div class="hero-pill-group">
-        <span class="hero-pill hero-pill--rose">Travail d’équipe et collaboration</span>
-        <span class="hero-pill hero-pill--rose">Respect des délais et livrables</span>
-        <span class="hero-pill hero-pill--rose">Communication</span>
-      </div>
+    <div class="hero-pills" data-pill-pack aria-label="{{ t.home.skills_aria }}">
+      <span class="hero-pill hero-pill--accent">Physique computationnelle</span>
+      <span class="hero-pill hero-pill--accent">Logiciel scientifique</span>
+      <span class="hero-pill hero-pill--accent">Science des données</span>
+      <span class="hero-pill hero-pill--purple">Python</span>
+      <span class="hero-pill hero-pill--purple">Julia</span>
+      <span class="hero-pill hero-pill--purple">R</span>
+      <span class="hero-pill hero-pill--purple">MATLAB</span>
+      <span class="hero-pill hero-pill--orange">Problèmes inverses</span>
+      <span class="hero-pill hero-pill--orange">Inférence bayésienne</span>
+      <span class="hero-pill hero-pill--rose">Travail d’équipe et collaboration</span>
+      <span class="hero-pill hero-pill--rose">Respect des délais et livrables</span>
+      <span class="hero-pill hero-pill--rose">Communication</span>
     </div>
   </div>
 </section>

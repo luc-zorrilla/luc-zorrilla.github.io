@@ -30,7 +30,7 @@
   {% endif %}
   <p class="card-desc">{{ project.summary | strip }}</p>
   {% unless project.loop_diagram or project.card_image %}
-    <div class="card-meta">
+    <div class="card-meta" data-pill-pack>
       {% for tag in project.tags %}
         <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}">{{ tag.label }}</span>
       {% endfor %}
@@ -47,7 +47,7 @@
     </div>
   {% endunless %}
   {% if project.loop_diagram or project.card_image %}
-    <div class="card-meta card-meta--after-media">
+    <div class="card-meta card-meta--after-media" data-pill-pack>
       {% for tag in project.tags %}
         <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}">{{ tag.label }}</span>
       {% endfor %}

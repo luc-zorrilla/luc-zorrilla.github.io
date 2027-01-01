@@ -113,19 +113,13 @@ body { margin: 0; }
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
-  gap: 0.5rem 1rem;
+  gap: 0.4rem 0.45rem;
   width: 100%;
   margin: clamp(1.4rem, 3vw, 2rem) 0 0;
 }
-.hero-pill-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem 0.45rem;
-  min-width: 0;
-  max-width: 100%;
-}
 .hero-pill {
   display: inline-flex;
+  flex: 0 0 auto;
   align-items: center;
   margin: 0;
   padding: 0.38rem 0.82rem;
@@ -739,6 +733,7 @@ body { margin: 0; }
   border-color: #05df722e;
 }
 .rf-chip {
+  flex: 0 0 auto;
   border-color: var(--rf-border);
   background: #ffffff06;
   color: var(--rf-text-soft);
