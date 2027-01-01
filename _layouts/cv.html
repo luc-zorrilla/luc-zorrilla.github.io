@@ -25,17 +25,22 @@ layout: default
 <section class="rf-section cv-page">
   <div class="rf-shell cv-shell">
     <header class="cv-header">
-      <div class="cv-header-main">
-        <h1 class="cv-name">{{ cv.profile.name }}</h1>
-        <p class="cv-tagline">{{ tagline }}</p>
+      <div class="cv-header-body">
+        <div class="cv-header-main">
+          <h1 class="cv-name">{{ cv.profile.name }}</h1>
+          <p class="cv-tagline">{{ tagline }}</p>
+        </div>
+        <p class="cv-summary">{{ summary }}</p>
+        <div class="cv-contact">
+          <span class="cv-location"><span class="rf-dot" aria-hidden="true"></span>{{ cv.profile.location }}</span>
+          {% for link in site.data.links.contact %}
+            <a href="{{ link.url }}" {% if link.external %}target="_blank" rel="noopener"{% endif %}>{{ link.label }}{% if link.external %} ↗{% endif %}</a>
+          {% endfor %}
+        </div>
       </div>
-      <p class="cv-summary">{{ summary }}</p>
-      <div class="cv-contact">
-        <span class="cv-location"><span class="rf-dot" aria-hidden="true"></span>{{ cv.profile.location }}</span>
-        {% for link in site.data.links.contact %}
-          <a href="{{ link.url }}" {% if link.external %}target="_blank" rel="noopener"{% endif %}>{{ link.label }}{% if link.external %} ↗{% endif %}</a>
-        {% endfor %}
-      </div>
+      <figure class="cv-portrait">
+        <img src="{{ '/assets/media/cv/luc-portrait.webp' | relative_url }}" width="480" height="600" alt="{% if lang == 'fr' %}Portrait de Luc Zorrilla souriant, avec un lac et des montagnes en arrière-plan{% else %}Portrait of Luc Zorrilla smiling, with a lake and mountains in the background{% endif %}" loading="eager" decoding="async">
+      </figure>
     </header>
 
     <section class="cv-skills-band rf-card" aria-labelledby="cv-core-skills">
