@@ -93,7 +93,7 @@
 .skill-project-trigger[aria-pressed="true"] {
   border-color: var(--rf-accent);
   box-shadow: 0 0 0 2px #080c19, 0 0 0 4px var(--rf-accent), 0 0 22px #05df7240;
-  color: var(--rf-text);
+  color: #ffffff;
 }
 .skill-project-trigger[aria-pressed="true"]::after {
   content: "✓";
@@ -117,7 +117,7 @@
 [data-project-tag].is-skill-match {
   border-color: var(--rf-accent);
   background: #05df7226;
-  color: var(--rf-text);
+  color: #ffffff;
   font-weight: 600;
   outline: 2px solid var(--rf-accent);
   outline-offset: 1px;
@@ -226,7 +226,7 @@
 .cv-entry-skills [data-skill-pill].is-skill-match {
   border-color: var(--rf-accent);
   background: #05df7226;
-  color: var(--rf-text);
+  color: #ffffff;
   font-weight: 600;
   box-shadow: 0 0 0 1px #7ee2a866, 0 0 18px #05df7238;
 }

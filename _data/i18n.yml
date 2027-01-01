@@ -72,16 +72,13 @@ en:
   skills_page:
     title: "Skills"
     lede: "Every skill used across projects, experience, and education, grouped by area and linked to where it is demonstrated."
-    table_caption: "Skill, core-skill status, and where each skill is used or demonstrated"
+    table_caption: "Skill and where each skill is used or demonstrated"
     columns:
       skill: "Skill"
-      core: "Core"
       where: "Where used / demonstrated"
     projects: "Projects"
     experience: "Experience"
     education: "Education"
-    core_yes: "Core skill"
-    core_no: "Not a core skill"
   education:
     title: "Education"
     intro: "Five years of higher education recognised through the ENSTA engineering degree and KTH master's, preceded by two years of classes préparatoires."
@@ -172,16 +169,13 @@ fr:
   skills_page:
     title: "Compétences"
     lede: "Toutes les compétences mobilisées dans les projets, l’expérience et la formation, regroupées par domaine et reliées aux lieux où elles sont démontrées."
-    table_caption: "Compétence, statut de compétence principale et lieux où chaque compétence est utilisée ou démontrée"
+    table_caption: "Compétence et lieux où chaque compétence est utilisée ou démontrée"
     columns:
       skill: "Compétence"
-      core: "Principale"
       where: "Où elle est utilisée / démontrée"
     projects: "Projets"
     experience: "Expérience"
     education: "Formation"
-    core_yes: "Compétence principale"
-    core_no: "Compétence secondaire"
   education:
     title: "Formation"
     intro: "Cinq années d’études supérieures reconnues par le diplôme d’ingénieur ENSTA et le master KTH, précédées de deux années de classes préparatoires."

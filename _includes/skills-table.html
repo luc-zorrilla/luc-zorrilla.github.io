@@ -67,7 +67,6 @@
                 <thead>
                   <tr>
                     <th scope="col">{{ t.skills_page.columns.skill }}</th>
-                    <th scope="col" class="skills-core-head">{{ t.skills_page.columns.core }}</th>
                     <th scope="col">{{ t.skills_page.columns.where }}</th>
                   </tr>
                 </thead>
@@ -75,19 +74,10 @@
                   {% for skill in all_skills %}
                     {% assign tone = cv.skill_tones[skill] %}
                     {% if tone == group.tone %}
-                      {% assign is_core = false %}
-                      {% if cv.core_skills contains skill %}{% assign is_core = true %}{% endif %}
-                      <tr class="skills-row" data-skill="{{ skill | escape }}" data-core="{{ is_core }}">
+                      <tr class="skills-row" data-skill="{{ skill | escape }}">
                         <th scope="row" class="skills-name-cell">
                           <span class="rf-chip cv-skill-chip rf-chip--{{ group.tone }}">{{ skill }}</span>
                         </th>
-                        <td class="skills-core-cell">
-                          {% if is_core %}
-                            <span class="skills-core-mark skills-core-mark--yes" aria-label="{{ t.skills_page.core_yes | escape }}" title="{{ t.skills_page.core_yes | escape }}">✓</span>
-                          {% else %}
-                            <span class="skills-core-mark skills-core-mark--no" aria-label="{{ t.skills_page.core_no | escape }}" title="{{ t.skills_page.core_no | escape }}">—</span>
-                          {% endif %}
-                        </td>
                         <td class="skills-where-cell">
                           {% capture project_usage %}
                             {% assign first_usage = true %}

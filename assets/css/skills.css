@@ -29,7 +29,7 @@
 }
 .skills-table {
   width: 100%;
-  min-width: 46rem;
+  min-width: 38rem;
   border-collapse: collapse;
   text-align: left;
 }
@@ -62,18 +62,6 @@
   padding: 0.28rem 0.62rem;
   line-height: 1.4;
 }
-.skills-core-head,
-.skills-core-cell { width: 5rem; text-align: center; }
-.skills-core-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 1.3rem;
-  font-weight: 700;
-  line-height: 1.4;
-}
-.skills-core-mark--yes { color: var(--rf-accent); font-size: 0.95rem; }
-.skills-core-mark--no { color: var(--rf-muted); }
 .skills-where-cell { color: var(--rf-text-soft); }
 .skills-where-group {
   display: flex;
@@ -111,7 +99,7 @@
 }
 
 @media (max-width: 640px) {
-  .skills-table { min-width: 40rem; }
+  .skills-table { min-width: 34rem; }
   .skills-table thead th,
   .skills-table tbody th,
   .skills-table tbody td { padding: 0.6rem 0.65rem; }
