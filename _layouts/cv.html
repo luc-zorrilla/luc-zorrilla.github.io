@@ -56,9 +56,9 @@ layout: default
       </div>
     </section>
 
-    <section class="cv-section" aria-labelledby="cv-timeline-title">
+    <section class="cv-section" aria-labelledby="cv-experience-title">
       <div class="cv-section-head">
-        <h2 id="cv-timeline-title">Where I've been</h2>
+        <h2 id="cv-experience-title">Experience</h2>
       </div>
       <ol class="cv-timeline">
         {% for exp in cv.timeline %}
@@ -109,6 +109,47 @@ layout: default
                   {% endfor %}
                 </div>
               {% endif %}
+
+              {% if exp.skills %}
+                <div class="cv-entry-skills">
+                  {% for skill in exp.skills %}
+                    {% assign tone = cv.skill_tones[skill] %}
+                    <span class="rf-chip cv-skill-chip{% if tone %} rf-chip--{{ tone }}{% endif %}">{{ skill }}</span>
+                  {% endfor %}
+                </div>
+              {% endif %}
+            </article>
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+
+    <section class="cv-section" aria-labelledby="cv-education-title">
+      <div class="cv-section-head">
+        <h2 id="cv-education-title">Education</h2>
+      </div>
+      <ol class="cv-timeline">
+        {% for exp in cv.education %}
+          {% assign exp_summary = exp.summary %}
+          {% if variant %}
+            {% assign focus_summary = variant.focus[exp.id] %}
+            {% if focus_summary %}{% assign exp_summary = focus_summary %}{% endif %}
+          {% endif %}
+          {% assign dates = exp.dates %}
+          {% if variant.exact_dates and exp.dates_exact %}{% assign dates = exp.dates_exact %}{% endif %}
+          <li class="cv-entry">
+            <span class="cv-entry-dot" aria-hidden="true"></span>
+            <article class="cv-entry-card rf-card">
+              <div class="cv-entry-meta">
+                <span class="cv-dates">{{ dates }}</span>
+                <span class="cv-place">{{ exp.place }}</span>
+              </div>
+              <h3 class="cv-role">{{ exp.role }}</h3>
+              <p class="cv-institution">
+                <a href="{{ exp.institution_url }}" target="_blank" rel="noopener">{{ exp.institution }}</a>{% if exp.lab %}<span class="cv-lab"> · {{ exp.lab }}</span>{% endif %}
+                {% if exp.institution_full %}<span class="cv-institution-full">{{ exp.institution_full }}</span>{% endif %}
+              </p>
+              <p class="cv-entry-summary">{{ exp_summary }}</p>
 
               {% if exp.skills %}
                 <div class="cv-entry-skills">

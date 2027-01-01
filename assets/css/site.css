@@ -947,6 +947,7 @@ body { margin: 0; }
 a.cv-skill-chip { text-decoration: none; transition: border-color 0.2s var(--rf-ease), color 0.2s var(--rf-ease), background 0.2s var(--rf-ease); }
 a.cv-skill-chip:hover { border-color: var(--rf-accent); color: var(--rf-text); text-decoration: none; }
 
+.cv-section + .cv-section { margin-top: clamp(2rem, 4vw, 2.75rem); }
 .cv-section-head { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
 .cv-section-head h2 {
   font-family: var(--rf-font-display);

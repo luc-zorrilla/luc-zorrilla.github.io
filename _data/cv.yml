@@ -117,6 +117,7 @@ timeline:
       - "ExperimentalDesign"
       - "FlagSync"
 
+education:
   - id: kth
     dates: "2019 – 2021"
     dates_exact: "2019 – 2021"
