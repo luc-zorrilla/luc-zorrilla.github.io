@@ -277,6 +277,9 @@ body { margin: 0; }
   line-height: 1.7;
   margin: 0 0 1.2rem;
 }
+.sw-tags {
+  margin: -0.35rem 0 1rem;
+}
 .sw-hint {
   color: var(--rf-text);
   font-size: 1rem;
@@ -1163,7 +1166,6 @@ a.cv-skill-chip:hover { border-color: var(--rf-accent); color: var(--rf-text); t
 .cv-entry-projects a { color: var(--rf-text); font-weight: 600; border-bottom: 1px solid #ffffff2b; }
 .cv-entry-projects a:hover { color: var(--rf-accent); border-bottom-color: var(--rf-accent); text-decoration: none; }
 .cv-project-sep { color: var(--rf-border-strong); }
-.cv-entry-projects + .cv-entry-skills { margin-top: 0.45rem; padding-top: 0; border-top: 0; }
 .cv-entry-skills {
   display: flex;
   flex-wrap: wrap;

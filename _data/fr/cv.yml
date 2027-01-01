@@ -23,85 +23,75 @@ skill_groups:
     label: "Compétences transversales"
 
 core_skills:
-  - "Physique computationnelle"
-  - "Logiciel scientifique"
-  - "Python"
-  - "Julia"
-  - "R"
-  - "MATLAB"
-  - "Problèmes inverses"
+  - "Synchronisation"
+  - "Systèmes dynamiques"
+  - "Problème inverse"
+  - "Inférence de paramètres"
   - "Inférence bayésienne"
-  - "C++"
-  - "pandas"
+  - "Théorie de l’information"
+  - "Optimisation"
+  - "Méthodes variationnelles"
+  - "Python"
   - "Apprentissage profond"
+  - "Apprentissage automatique contraint par la physique"
+  - "Plan d’expériences"
   - "Microscopie haute vitesse"
   - "Vélocimétrie par image de particules"
   - "Analyse d’images"
   - "Biologie cellulaire"
-  - "Méthodes de Monte-Carlo par chaînes de Markov"
   - "Travail d’équipe et collaboration"
   - "Respect des délais et livrables"
   - "Communication"
-
 skill_tones:
-  "Physique computationnelle": accent
-  "Biophysique théorique": accent
-  "Matière active et molle": accent
-  "Dynamique collective": accent
   "Synchronisation": accent
 
-  "Problèmes inverses": orange
-  "Problème inverse": orange
   "Inférence bayésienne": orange
   "Inférence de paramètres": orange
-  "Méthodes de Monte-Carlo par chaînes de Markov": orange
-  "Programmation probabiliste": orange
+  "Problème inverse": orange
+  "Théorie de l’information": orange
   "Optimisation": orange
   "Méthodes variationnelles": orange
   "Optimisation adjointe": orange
   "Réduction de dimension": orange
-  "ACP": orange
-  "Théorie de l’information": orange
   "Systèmes dynamiques": orange
-  "Modélisation statistique": orange
-  "Modélisation stochastique": orange
-  "Calcul stochastique": orange
-  "Éléments finis": orange
   "Analyse complexe": orange
   "Théorie des distributions": orange
   "Théorie des probabilités": orange
+  "Éléments finis": orange
+  "Méthodes de Monte-Carlo par chaînes de Markov": orange
+  "Programmation probabiliste": orange
+  "Modélisation statistique": orange
+  "Calcul stochastique": orange
+  "Modèles de basse dimension": orange
+  "Régression parcimonieuse": orange
 
-  "Logiciel scientifique": purple
   "Python": purple
-  "Julia": purple
-  "R": purple
-  "MATLAB": purple
-  "C++": purple
-  "pandas": purple
   "Vite": purple
+  "C++": purple
+  "MATLAB": purple
 
   "Apprentissage profond": blue
   "Apprentissage automatique contraint par la physique": blue
-  "Séries temporelles": blue
   "Traitement du signal": blue
-  "Qualité et validation des données": blue
-  "Flux de production statistique": blue
+  "Séries temporelles": blue
+  "Modélisation guidée par les données": blue
 
+  "Biologie cellulaire": teal
   "Plan d’expériences": teal
   "Microscopie haute vitesse": teal
-  "Vélocimétrie par image de particules": teal
   "Analyse d’images": teal
-  "Biologie cellulaire": teal
+  "Vélocimétrie par image de particules": teal
+  "Découverte de modèles": teal
+  "Dynamique stochastique": teal
 
-  "Analyse financière": rose
-  "Raisonnement analytique": rose
-  "Travail d’équipe et collaboration": rose
-  "Respect des délais et livrables": rose
   "Communication": rose
-  "Gestion de projet": rose
+  "Respect des délais et livrables": rose
+  "Travail d’équipe et collaboration": rose
   "Responsabilité": rose
+  "Raisonnement analytique": rose
+  "Analyse financière": rose
   "Résolution de problèmes": rose
-
+  "Gestion de projet": rose
 timeline:
   - id: epfl
     dates: "2026 – présent"
@@ -125,15 +115,15 @@ timeline:
       - "Apprentissage profond"
       - "Analyse d’images"
       - "Biologie cellulaire"
+      - "Réduction de dimension"
       - "Théorie de l’information"
+      - "Optimisation"
       - "Méthodes variationnelles"
-      - "Apprentissage automatique contraint par la physique"
       - "Python"
-      - "Qualité et validation des données"
+      - "Apprentissage automatique contraint par la physique"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
-
   - id: imedea
     dates: "2021 – 2025"
     dates_exact: "2021 – sept. 2025"
@@ -154,37 +144,24 @@ timeline:
       - "ExperimentalDesign"
       - "FlagSync"
     skills:
-      - "Problèmes inverses"
-      - "Inférence bayésienne"
+      - "Problème inverse"
+      - "Inférence de paramètres"
+      - "Python"
+      - "Vite"
+      - "Travail d’équipe et collaboration"
+      - "Respect des délais et livrables"
+      - "Communication"
       - "Plan d’expériences"
+      - "Inférence bayésienne"
+      - "Optimisation adjointe"
+      - "Théorie de l’information"
       - "Microscopie haute vitesse"
       - "Vélocimétrie par image de particules"
       - "Analyse d’images"
       - "Biologie cellulaire"
-      - "Traitement du signal"
       - "Séries temporelles"
-      - "Logiciel scientifique"
-      - "Python"
-      - "Travail d’équipe et collaboration"
-      - "Respect des délais et livrables"
-      - "Communication"
-
-project_extras:
-  "InformationBottleneck":
-    - "ACP"
-    - "Qualité et validation des données"
-  "DataDrivenLearning":
-    - "Qualité et validation des données"
-  "RheoFlag":
-    - "Flux de production statistique"
-    - "Qualité et validation des données"
-  "ExperimentalDesign":
-    - "Qualité et validation des données"
-  "FlagSync":
-    - "pandas"
-    - "Flux de production statistique"
-    - "Qualité et validation des données"
-
+      - "Traitement du signal"
+      - "Synchronisation"
 publications:
   - "zorrilla2025hydrodynamics"
 
@@ -202,23 +179,19 @@ variants:
     summary: >-
       Physicien computationnel et scientifique des données construisant des
       flux numériques, des analyses de données et des logiciels scientifiques
-      interactifs en Python. Expérimenté avec pandas, les séries temporelles,
+      interactifs en Python. Expérimenté avec les séries temporelles,
       le traitement du signal et les méthodes numériques, avec une expérience
-      pratique du développement de logiciels scientifiques.
+      pratique de la création d’outils scientifiques interactifs.
     core_skills:
       - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "pandas"
-      - "Logiciel scientifique"
+      - "Vite"
+      - "Inférence bayésienne"
       - "Séries temporelles"
       - "Traitement du signal"
-      - "Qualité et validation des données"
       - "Apprentissage profond"
+      - "Réduction de dimension"
       - "Analyse d’images"
       - "Vélocimétrie par image de particules"
-      - "C++"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
@@ -253,33 +226,28 @@ variants:
     tagline: "Consultant données et production statistique"
     summary: >-
       Physicien computationnel et scientifique des données avec de l’expérience
-      en modélisation statistique, analyse de séries temporelles et flux de
-      travail scientifiques reproductibles. À l’aise avec R et Python, la
-      qualité et la validation des données, et la documentation des analyses
-      au moyen de logiciels fonctionnels.
+      en analyse de séries temporelles, inférence statistique et flux de
+      travail scientifiques reproductibles. À l’aise avec Python, l’analyse
+      reproductible et la documentation au moyen de logiciels testés.
     core_skills:
-      - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "Flux de production statistique"
-      - "Qualité et validation des données"
+      - "Inférence bayésienne"
+      - "Inférence de paramètres"
+      - "Problème inverse"
+      - "Théorie de l’information"
+      - "Plan d’expériences"
       - "Séries temporelles"
-      - "Modélisation statistique"
       - "Traitement du signal"
       - "Microscopie haute vitesse"
       - "Analyse d’images"
-      - "Inférence bayésienne"
-      - "Problèmes inverses"
-      - "Logiciel scientifique"
+      - "Python"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
     focus:
       epfl: >-
         Analyse de données biologiques de grande dimension avec des méthodes
-        statistiques et informationnelles tout en maintenant la qualité et la
-        validation des données à chaque étape de l’analyse.
+        statistiques et informationnelles tout en gardant les analyses
+        reproductibles et validées à chaque étape.
       imedea: >-
         Construction de flux reproductibles en Python pour le traitement des
         données et la production statistique dans RheoFlag et FlagSync, des
@@ -303,38 +271,33 @@ variants:
     summary: >-
       Physicien computationnel et scientifique des données expérimenté dans
       l’analyse exploratoire d’ensembles de données complexes, le Python
-      scientifique, la modélisation statistique et la synthèse claire des
+      scientifique, l’analyse statistique et la synthèse claire des
       résultats. Je construis des visualisations et des outils interactifs qui
       rendent les résultats accessibles.
     core_skills:
-      - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "pandas"
-      - "Apprentissage profond"
       - "Réduction de dimension"
-      - "Qualité et validation des données"
+      - "Méthodes variationnelles"
+      - "Apprentissage profond"
       - "Séries temporelles"
       - "Traitement du signal"
       - "Microscopie haute vitesse"
       - "Vélocimétrie par image de particules"
       - "Analyse d’images"
       - "Biologie cellulaire"
-      - "Logiciel scientifique"
-      - "Physique computationnelle"
+      - "Python"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
     focus:
       epfl: >-
-        Exploration d’ensembles de données de grande dimension avec l’ACP, les
-        méthodes variationnelles et l’apprentissage profond pour identifier une
-        structure de basse dimension dans des dynamiques collectives complexes.
+        Exploration d’ensembles de données de grande dimension avec la réduction
+        de dimension, les méthodes variationnelles et l’apprentissage profond
+        pour identifier une structure de basse dimension dans des dynamiques
+        collectives complexes.
       imedea: >-
         Combinaison de microscopie haute vitesse, de vélocimétrie par image de
         particules, d’analyse de séries temporelles, de traitement du signal et
-        de modélisation statistique pour tester des hypothèses sur la
+        d’inférence bayésienne pour tester des hypothèses sur la
         synchronisation des flagelles.
       kth: >-
         Double diplôme avec ENSTA Paris. Mémoire de master sur des modèles de
@@ -352,25 +315,23 @@ variants:
   data-scientist:
     tagline: "Scientifique des données · Modélisation statistique et apprentissage automatique"
     summary: >-
-      Scientifique des données à l’EPFL travaillant à l’intersection de la modélisation
-      statistique, de l’inférence bayésienne et de l’apprentissage automatique.
+      Scientifique des données à l’EPFL travaillant à l’intersection de l’inférence
+      bayésienne, de l’inférence de paramètres et de l’apprentissage automatique.
       Je construis des flux reproductibles pour apprendre des modèles
       interprétables à partir de données physiques et biologiques complexes.
     core_skills:
       - "Inférence bayésienne"
-      - "Méthodes de Monte-Carlo par chaînes de Markov"
-      - "Programmation probabiliste"
+      - "Inférence de paramètres"
+      - "Problème inverse"
+      - "Systèmes dynamiques"
+      - "Théorie de l’information"
+      - "Méthodes variationnelles"
       - "Apprentissage profond"
+      - "Apprentissage automatique contraint par la physique"
+      - "Réduction de dimension"
       - "Analyse d’images"
       - "Biologie cellulaire"
-      - "Modélisation statistique"
       - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "Apprentissage automatique contraint par la physique"
-      - "Problèmes inverses"
-      - "Qualité et validation des données"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
@@ -382,9 +343,9 @@ variants:
         grande dimension.
       imedea: >-
         Construction de flux d’inférence bayésienne et d’estimation de
-        paramètres combinant simulation, modélisation statistique et
-        traitement du signal pour inférer les propriétés viscoélastiques à
-        partir de données expérimentales.
+        paramètres combinant simulation, problèmes inverses et traitement du
+        signal pour inférer les propriétés viscoélastiques à partir de données
+        expérimentales.
       kth: >-
         Double diplôme avec ENSTA Paris. Mémoire de master sur des modèles de
         génétique statistique des distributions de génomes viraux ; projet de
@@ -404,25 +365,24 @@ variants:
     summary: >-
       Physicien computationnel travaillant sur les systèmes dynamiques, les
       problèmes inverses et l’inférence probabiliste. Je développe du code de
-      simulation et des algorithmes statistiques en Python et C++ pour
-      comprendre des systèmes physiques et biologiques complexes.
+      simulation et des algorithmes statistiques en Python pour comprendre des
+      systèmes physiques et biologiques complexes.
     core_skills:
-      - "Physique computationnelle"
-      - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "C++"
+      - "Synchronisation"
       - "Systèmes dynamiques"
+      - "Problème inverse"
+      - "Inférence de paramètres"
       - "Inférence bayésienne"
-      - "Méthodes de Monte-Carlo par chaînes de Markov"
-      - "Programmation probabiliste"
-      - "Problèmes inverses"
+      - "Théorie de l’information"
       - "Optimisation adjointe"
-      - "Logiciel scientifique"
+      - "Plan d’expériences"
+      - "Optimisation"
+      - "Méthodes variationnelles"
+      - "Apprentissage automatique contraint par la physique"
       - "Apprentissage profond"
       - "Microscopie haute vitesse"
       - "Vélocimétrie par image de particules"
+      - "Python"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
@@ -457,19 +417,17 @@ variants:
       en développement de logiciels scientifiques. Solide formation en physique
       statistique, simulation et inférence de modèles guidée par les données.
     core_skills:
-      - "Physique computationnelle"
-      - "Logiciel scientifique"
-      - "Problèmes inverses"
-      - "Modélisation statistique"
+      - "Problème inverse"
+      - "Inférence de paramètres"
+      - "Inférence bayésienne"
+      - "Plan d’expériences"
+      - "Optimisation adjointe"
+      - "Méthodes variationnelles"
+      - "Systèmes dynamiques"
+      - "Apprentissage automatique contraint par la physique"
       - "Microscopie haute vitesse"
       - "Analyse d’images"
       - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "C++"
-      - "Inférence bayésienne"
-      - "Qualité et validation des données"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
@@ -501,25 +459,22 @@ variants:
     summary: >-
       Scientifique des données à l’EPFL travaillant sur les dynamiques collectives dans les
       systèmes vivants, des flagelles actifs aux réseaux de cils. Je combine
-      modélisation stochastique, simulation et apprentissage profond pour relier
+      méthodes variationnelles, simulation et apprentissage profond pour relier
       les interactions microscopiques au comportement émergent.
     core_skills:
-      - "Biophysique théorique"
-      - "Matière active et molle"
-      - "Dynamique collective"
+      - "Synchronisation"
       - "Systèmes dynamiques"
-      - "Modélisation stochastique"
       - "Inférence bayésienne"
+      - "Inférence de paramètres"
+      - "Théorie de l’information"
+      - "Méthodes variationnelles"
+      - "Apprentissage automatique contraint par la physique"
       - "Apprentissage profond"
       - "Microscopie haute vitesse"
       - "Vélocimétrie par image de particules"
       - "Analyse d’images"
       - "Biologie cellulaire"
       - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "Logiciel scientifique"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"

@@ -1,11 +1,12 @@
 /* CV entry skill collapse + shared skill-to-project highlighting.
  *
  * Skills are buttons with [data-skill-pill] and data-skill. Project cards
- * ([data-project-card]) and CV project links ([data-project-link]) expose
- * their project tags through data-project-tags (JSON array produced by
- * Liquid). Selecting a skill highlights any matching projects, expands any
- * hidden ancestors needed to reveal them, and scrolls the first match into
- * view when necessary.
+ * ([data-project-card]) expose their tags as visible chips ([data-project-tag])
+ * while CV project links ([data-project-link]) expose their project tags
+ * through data-project-tags (JSON array produced by Liquid). Selecting a skill
+ * highlights the matching chips inside every matching project card (or the
+ * matching CV links), expands any hidden ancestors needed to reveal them, and
+ * smoothly scrolls to the first match.
  */
 (function () {
   'use strict';
@@ -15,6 +16,8 @@
   var tagCache = typeof WeakMap === 'function' ? new WeakMap() : null;
   var refreshScheduled = false;
   var initialized = false;
+  var scrollAnimation = null;
+  var scrollToken = 0;
 
   function normalizeLabel(value) {
     var text = String(value || '');
@@ -117,17 +120,136 @@
     }
   }
 
-  function ensureInView(target) {
-    if (!target || typeof target.scrollIntoView !== 'function') return;
-    var rect = target.getBoundingClientRect();
-    var viewport = window.innerHeight || document.documentElement.clientHeight || 0;
-    if (rect.top < 0 || rect.bottom > viewport) {
-      target.scrollIntoView({
-        behavior: prefersReducedMotion() ? 'auto' : 'smooth',
-        block: 'nearest',
-        inline: 'nearest'
-      });
+  /* Smooth scrolling ------------------------------------------------------- */
+  function currentScrollY() {
+    return window.pageYOffset || document.documentElement.scrollTop || 0;
+  }
+
+  function maxScrollY() {
+    var doc = document.documentElement;
+    var body = document.body;
+    var height = Math.max(
+      doc ? doc.scrollHeight : 0,
+      body ? body.scrollHeight : 0
+    );
+    var viewport = window.innerHeight || (doc ? doc.clientHeight : 0) || 0;
+    return Math.max(0, height - viewport);
+  }
+
+  function restoreScrollBehavior(previous) {
+    if (document.documentElement) {
+      document.documentElement.style.scrollBehavior = previous;
     }
+  }
+
+  function cancelScrollAnimation() {
+    if (!scrollAnimation) return;
+    if (scrollAnimation.frame && typeof window.cancelAnimationFrame === 'function') {
+      window.cancelAnimationFrame(scrollAnimation.frame);
+    }
+    restoreScrollBehavior(scrollAnimation.previousBehavior);
+    scrollAnimation = null;
+  }
+
+  function jumpTo(targetY) {
+    cancelScrollAnimation();
+    var clamped = Math.max(0, Math.min(targetY, maxScrollY()));
+    var root = document.documentElement;
+    var previous = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    window.scrollTo(0, clamped);
+    root.style.scrollBehavior = previous;
+  }
+
+  function easeInOutCubic(t) {
+    return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  }
+
+  function scheduleAfterLayout(callback) {
+    var token = ++scrollToken;
+    var requestFrame = window.requestAnimationFrame;
+    if (typeof requestFrame !== 'function') {
+      callback();
+      return;
+    }
+    requestFrame(function () {
+      if (token !== scrollToken) return;
+      requestFrame(function () {
+        if (token !== scrollToken) return;
+        callback();
+      });
+    });
+  }
+
+  function cancelPendingScroll() {
+    scrollToken++;
+    cancelScrollAnimation();
+  }
+
+  function animateScrollTo(targetY) {
+    var startY = currentScrollY();
+    var clampedTarget = Math.max(0, Math.min(targetY, maxScrollY()));
+    var distance = Math.abs(clampedTarget - startY);
+    if (distance < 1) {
+      cancelScrollAnimation();
+      return;
+    }
+    if (prefersReducedMotion() || typeof window.requestAnimationFrame !== 'function') {
+      jumpTo(clampedTarget);
+      return;
+    }
+
+    cancelScrollAnimation();
+    var root = document.documentElement;
+    var previousBehavior = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    var duration = Math.max(800, Math.min(1500, 650 + distance * 0.35));
+    var startTime = null;
+    var animation = {
+      previousBehavior: previousBehavior,
+      frame: null
+    };
+
+    function step(timestamp) {
+      if (!scrollAnimation || scrollAnimation !== animation) return;
+      if (startTime === null) startTime = timestamp;
+      var elapsed = timestamp - startTime;
+      var progress = duration > 0 ? Math.min(1, elapsed / duration) : 1;
+      var nextY = startY + (clampedTarget - startY) * easeInOutCubic(progress);
+      window.scrollTo(0, nextY);
+      if (progress < 1) {
+        animation.frame = window.requestAnimationFrame(step);
+      } else {
+        scrollAnimation = null;
+        restoreScrollBehavior(previousBehavior);
+      }
+    }
+
+    scrollAnimation = animation;
+    animation.frame = window.requestAnimationFrame(step);
+  }
+
+  function getHeaderScrollOffset() {
+    var header = document.querySelector('.site-header');
+    var headerHeight = header ? header.getBoundingClientRect().height : 0;
+    return headerHeight + 20;
+  }
+
+  function scrollCardToView(card) {
+    if (!card) return;
+    var rect = card.getBoundingClientRect();
+    var targetY = rect.top + currentScrollY() - getHeaderScrollOffset();
+    animateScrollTo(targetY);
+  }
+
+  function ensureLinkVisible(link) {
+    if (!link) return;
+    var rect = link.getBoundingClientRect();
+    var viewport = window.innerHeight || document.documentElement.clientHeight || 0;
+    var headerOffset = getHeaderScrollOffset();
+    if (rect.top >= headerOffset + 8 && rect.bottom <= viewport - 20) return;
+    var targetY = rect.top + currentScrollY() - headerOffset - 24;
+    animateScrollTo(targetY);
   }
 
   function getStatusUI() {
@@ -155,8 +277,8 @@
     var ui = getStatusUI();
     if (!ui) return;
     var text = ui.querySelector('[data-skill-projects-status-text]');
-    if (text) text.textContent = message;
     ui.hidden = false;
+    if (text) text.textContent = message;
   }
 
   function hideStatus() {
@@ -177,6 +299,7 @@
 
   function clearSelection(restoreFocus) {
     var triggerToRestore = activeTrigger;
+    cancelPendingScroll();
     if (activeTrigger) {
       activeTrigger.setAttribute('aria-pressed', 'false');
       activeTrigger.classList.remove('is-skill-selected');
@@ -188,6 +311,51 @@
     if (restoreFocus && triggerToRestore && document.contains(triggerToRestore)) {
       triggerToRestore.focus();
     }
+  }
+
+  function collectCardMatches(skill) {
+    var cards = getTargets({ mode: 'cards', root: document });
+    var matchedCards = [];
+    for (var i = 0; i < cards.length; i++) {
+      var card = cards[i];
+      var chips = card.querySelectorAll('[data-project-tag]');
+      var cardMatched = false;
+      for (var j = 0; j < chips.length; j++) {
+        var chip = chips[j];
+        var chipLabel = chip.getAttribute('data-project-tag') || chip.textContent || '';
+        if (labelsMatch(skill, chipLabel)) {
+          chip.classList.add('is-skill-match');
+          cardMatched = true;
+        }
+      }
+      if (cardMatched) {
+        revealAncestors(card);
+        matchedCards.push(card);
+      }
+    }
+    return matchedCards;
+  }
+
+  function collectLinkMatches(scope, skill) {
+    var links = getTargets(scope);
+    var matchedLinks = [];
+    for (var i = 0; i < links.length; i++) {
+      var link = links[i];
+      var tags = parseTags(link);
+      var found = false;
+      for (var j = 0; j < tags.length; j++) {
+        if (labelsMatch(skill, tags[j])) {
+          found = true;
+          break;
+        }
+      }
+      if (found) {
+        revealAncestors(link);
+        link.classList.add('is-skill-match');
+        matchedLinks.push(link);
+      }
+    }
+    return matchedLinks;
   }
 
   function selectSkill(trigger) {
@@ -204,40 +372,13 @@
 
     var skill = trigger.getAttribute('data-skill') || trigger.textContent.trim();
     var scope = getScope(trigger);
-    var candidates = getTargets(scope);
-    var matches = [];
-    var ui = getStatusUI();
-    var matchLabel = ui && ui.hasAttribute('data-match-label')
-      ? ui.getAttribute('data-match-label')
-      : 'Match';
-
-    for (var i = 0; i < candidates.length; i++) {
-      var tags = parseTags(candidates[i]);
-      var found = false;
-      for (var j = 0; j < tags.length; j++) {
-        if (labelsMatch(skill, tags[j])) {
-          found = true;
-          break;
-        }
-      }
-      if (found) matches.push(candidates[i]);
-    }
-
-    for (var k = 0; k < matches.length; k++) {
-      var target = matches[k];
-      revealAncestors(target);
-      target.classList.add('is-skill-match');
-      if (scope.mode === 'cards') {
-        target.setAttribute('data-skill-match-label', matchLabel);
-      }
-    }
+    var matches = scope.mode === 'cv'
+      ? collectLinkMatches(scope, skill)
+      : collectCardMatches(skill);
 
     activeTargets = matches;
 
-    if (matches.length > 0) {
-      ensureInView(matches[0]);
-    }
-
+    var ui = getStatusUI();
     var message;
     if (matches.length === 0) {
       message = formatMessage(readMessage(ui, 'none'), skill, 0);
@@ -248,6 +389,14 @@
     }
     showStatus(message);
     refreshPillPack();
+
+    if (matches.length > 0) {
+      if (scope.mode === 'cv') {
+        scheduleAfterLayout(function () { ensureLinkVisible(matches[0]); });
+      } else {
+        scheduleAfterLayout(function () { scrollCardToView(matches[0]); });
+      }
+    }
   }
 
   function toggleSkills(button) {
@@ -306,6 +455,8 @@
     initialized = true;
     document.addEventListener('click', handleClick);
     document.addEventListener('keydown', handleKeydown);
+    window.addEventListener('wheel', cancelPendingScroll, { passive: true });
+    window.addEventListener('touchstart', cancelPendingScroll, { passive: true });
   }
 
   if (document.readyState === 'loading') {

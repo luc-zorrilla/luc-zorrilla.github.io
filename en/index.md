@@ -29,20 +29,19 @@ walkthrough_js: true
     </div>
 
     <div class="hero-pills" data-pill-pack aria-label="{{ t.home.skills_aria }}">
-      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Dynamical Systems" aria-pressed="false" aria-describedby="skill-projects-hint">Dynamical Systems</button>
-      <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Design of Experiments" aria-pressed="false" aria-describedby="skill-projects-hint">Design of Experiments</button>
-      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Bayesian Inference" aria-pressed="false" aria-describedby="skill-projects-hint">Bayesian Inference</button>
-      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Information theory" aria-pressed="false" aria-describedby="skill-projects-hint">Information theory</button>
-      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Inverse Problem" aria-pressed="false" aria-describedby="skill-projects-hint">Inverse Problem</button>
-      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Deep Learning" aria-pressed="false" aria-describedby="skill-projects-hint">Deep Learning</button>
-      <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Image analysis" aria-pressed="false" aria-describedby="skill-projects-hint">Image analysis</button>
-      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Physics-constrained machine learning" aria-pressed="false" aria-describedby="skill-projects-hint">Physics-constrained machine learning</button>
-      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Python" aria-pressed="false" aria-describedby="skill-projects-hint">Python</button>
-      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Teamwork &amp; collaboration" aria-pressed="false" aria-describedby="skill-projects-hint">Teamwork &amp; collaboration</button>
-      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Project delivery &amp; deadlines" aria-pressed="false" aria-describedby="skill-projects-hint">Project delivery &amp; deadlines</button>
-      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Communication" aria-pressed="false" aria-describedby="skill-projects-hint">Communication</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Dynamical Systems" aria-pressed="false">Dynamical Systems</button>
+      <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Design of Experiments" aria-pressed="false">Design of Experiments</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Bayesian Inference" aria-pressed="false">Bayesian Inference</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Information theory" aria-pressed="false">Information theory</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Inverse Problem" aria-pressed="false">Inverse Problem</button>
+      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Deep Learning" aria-pressed="false">Deep Learning</button>
+      <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Image analysis" aria-pressed="false">Image analysis</button>
+      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Physics-constrained machine learning" aria-pressed="false">Physics-constrained machine learning</button>
+      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Python" aria-pressed="false">Python</button>
+      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Teamwork &amp; collaboration" aria-pressed="false">Teamwork &amp; collaboration</button>
+      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Project delivery &amp; deadlines" aria-pressed="false">Project delivery &amp; deadlines</button>
+      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Communication" aria-pressed="false">Communication</button>
     </div>
-    <p class="skill-projects-hint" id="skill-projects-hint">{{ t.skill_projects.hint }}</p>
   </div>
 </section>
 
@@ -58,6 +57,11 @@ walkthrough_js: true
           <p class="sw-question">{{ flagship.question }}</p>
         </div>
         <p class="sw-summary">{{ flagship.summary | strip }}</p>
+        <div class="card-meta sw-tags" data-pill-pack>
+          {% for tag in flagship.tags %}
+            <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}" data-project-tag="{{ tag.label | escape }}">{{ tag.label }}</span>
+          {% endfor %}
+        </div>
         <p class="sw-hint"><strong>{{ t.home.play_with_showcases }}</strong></p>
         {% include rheoflag-loop.html forward_url=flagship_link inverse_url=flagship.gui lang=lang %}
       </div>

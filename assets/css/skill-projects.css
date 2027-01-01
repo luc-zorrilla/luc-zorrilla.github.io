@@ -4,8 +4,27 @@
   padding-top: 0.75rem;
   border-top: 1px solid var(--rf-border);
 }
-.cv-entry-projects + .cv-entry-skills-block {
-  margin-top: 0.45rem;
+.cv-entry-projects-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem 0.85rem;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--rf-border);
+}
+.cv-entry-projects-row .cv-entry-projects {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+.cv-entry-projects-row .cv-skills-toggle {
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+.cv-entry-projects-row + .cv-entry-skills {
+  margin-top: 0.55rem;
   padding-top: 0;
   border-top: 0;
 }
@@ -90,51 +109,21 @@
   outline: 2px solid var(--rf-accent);
   outline-offset: 3px;
 }
-.skill-projects-hint {
-  margin: 0.55rem 0 0;
-  color: var(--rf-muted);
-  font-size: 0.74rem;
-  line-height: 1.45;
-}
-.cv-band-head {
-  flex-wrap: wrap;
-  align-items: baseline;
-}
-.cv-band-head .skill-projects-hint {
-  margin: 0;
-}
 
-/* Highlighted project cards / CV project links --------------------------- */
-[data-project-card].is-skill-match,
+/* Highlighted project tags / CV project links ---------------------------- */
+[data-project-tag] {
+  transition: border-color 0.2s var(--rf-ease), background 0.2s var(--rf-ease), color 0.2s var(--rf-ease), box-shadow 0.2s var(--rf-ease);
+}
+[data-project-tag].is-skill-match {
+  border-color: var(--rf-accent);
+  background: #05df7226;
+  color: var(--rf-text);
+  font-weight: 600;
+  box-shadow: 0 0 0 1px #7ee2a866, 0 0 18px #05df7238;
+}
 [data-project-link].is-skill-match {
   scroll-margin-top: 5.5rem;
   scroll-margin-bottom: 2rem;
-}
-[data-project-card].is-skill-match {
-  border-color: var(--rf-accent);
-  box-shadow: 0 0 0 2px #7ee2a866, var(--rf-shadow), 0 0 34px #05df7233;
-}
-[data-project-card].is-skill-match::after {
-  content: "✓ " attr(data-skill-match-label);
-  position: absolute;
-  top: -0.7rem;
-  right: 0.85rem;
-  z-index: 3;
-  padding: 0.12rem 0.5rem;
-  border: 1px solid #7ee2a8aa;
-  border-radius: 999px;
-  background: #07101df2;
-  color: #bdf2d2;
-  font-family: var(--rf-font-mono);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  line-height: 1.5;
-  text-transform: uppercase;
-  pointer-events: none;
-  box-shadow: 0 4px 16px #00000066;
-}
-[data-project-link].is-skill-match {
   color: var(--rf-text);
   background: #05df7224;
   border-radius: 3px;
@@ -201,13 +190,21 @@
     align-items: flex-start;
     border-radius: 14px;
   }
+  .cv-entry-projects-row {
+    gap: 0.35rem 0.55rem;
+  }
+  .cv-entry-projects-row .cv-skills-toggle {
+    padding: 0.24rem 0.56rem;
+    font-size: 0.66rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .skill-project-trigger,
   .cv-skills-toggle,
   .cv-skills-toggle-icon,
-  .skill-projects-clear {
+  .skill-projects-clear,
+  [data-project-tag] {
     transition: none;
   }
 }
