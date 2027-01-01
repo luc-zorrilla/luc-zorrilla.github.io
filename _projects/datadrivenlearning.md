@@ -11,8 +11,7 @@ summary: >
   How do we turn measurements of a physical system into a small set of equations that captures its behaviour? This project explores systematic ways to learn compact, interpretable models — governing equations and effective force fields — directly from data, rather than fitting a black box.
 tags:
   - { label: "Data-driven modelling", tone: blue }
-  - { label: "Model discovery", tone: teal }
-  - { label: "Low-dimensional models", tone: orange }
+  - { label: "Model learning", tone: teal }
   - { label: "Sparse regression", tone: orange }
   - { label: "Stochastic dynamics", tone: teal }
   - { label: "Dynamical Systems", tone: orange }

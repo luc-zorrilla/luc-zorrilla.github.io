@@ -14,6 +14,7 @@ tags:
   - { label: "Inverse Problem", tone: orange }
   - { label: "Parameter Inference", tone: orange }
   - { label: "Python", tone: purple }
+  - { label: "Julia", tone: purple }
   - { label: "Vite", tone: purple }
   - { label: "Teamwork & collaboration", tone: rose }
   - { label: "Project delivery & deadlines", tone: rose }

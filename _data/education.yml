@@ -114,6 +114,7 @@ entries:
       - "Python"
       - "MATLAB"
       - "C++"
+      - "R"
       - "Finite Elements"
       - "Complex analysis"
       - "Distribution Theory"

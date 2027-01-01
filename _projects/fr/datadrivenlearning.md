@@ -12,8 +12,7 @@ summary: >
   Comment transformer des mesures d’un système physique en quelques équations qui capturent son comportement ? Ce projet explore des méthodes systématiques pour apprendre des modèles compacts et interprétables — équations d’évolution et champs de forces effectifs — directement à partir des données, plutôt que d’ajuster une boîte noire.
 tags:
   - { label: "Modélisation guidée par les données", tone: blue }
-  - { label: "Découverte de modèles", tone: teal }
-  - { label: "Modèles de basse dimension", tone: orange }
+  - { label: "Apprentissage de modèles", tone: teal }
   - { label: "Régression parcimonieuse", tone: orange }
   - { label: "Dynamique stochastique", tone: teal }
   - { label: "Systèmes dynamiques", tone: orange }

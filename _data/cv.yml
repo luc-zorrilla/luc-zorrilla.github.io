@@ -22,22 +22,19 @@ skill_groups:
     label: "Soft skills"
 
 core_skills:
-  - "Synchronisation"
   - "Dynamical Systems"
   - "Inverse Problem"
-  - "Parameter Inference"
   - "Bayesian Inference"
-  - "Information theory"
-  - "Optimisation"
-  - "Variational methods"
+  - "Dimensionality Reduction"
+  - "MCMC methods"
   - "Python"
+  - "Signal Processing"
   - "Deep Learning"
   - "Data-driven modelling"
-  - "Design of Experiments"
   - "High-speed Microscopy"
-  - "PIV"
   - "Image analysis"
   - "Cell biology"
+  - "Problem-solving"
   - "Teamwork & collaboration"
   - "Project delivery & deadlines"
   - "Communication"
@@ -61,13 +58,14 @@ skill_tones:
   "Probability Theory": orange
   "Statistical modelling": orange
   "Stochastic calculus": orange
-  "Low-dimensional models": orange
   "Sparse regression": orange
 
   "Python": purple
   "Vite": purple
   "C++": purple
   "MATLAB": purple
+  "R": purple
+  "Julia": purple
 
   "Deep Learning": blue
   "Signal Processing": blue
@@ -79,7 +77,7 @@ skill_tones:
   "High-speed Microscopy": teal
   "Image analysis": teal
   "PIV": teal
-  "Model discovery": teal
+  "Model learning": teal
   "Stochastic dynamics": teal
 
   "Communication": rose
@@ -118,8 +116,7 @@ timeline:
       - "Variational methods"
       - "Python"
       - "Data-driven modelling"
-      - "Model discovery"
-      - "Low-dimensional models"
+      - "Model learning"
       - "Sparse regression"
       - "Stochastic dynamics"
       - "Teamwork & collaboration"

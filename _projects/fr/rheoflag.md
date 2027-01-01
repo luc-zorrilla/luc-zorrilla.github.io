@@ -15,6 +15,7 @@ tags:
   - { label: "Problème inverse", tone: orange }
   - { label: "Inférence de paramètres", tone: orange }
   - { label: "Python", tone: purple }
+  - { label: "Julia", tone: purple }
   - { label: "Vite", tone: purple }
   - { label: "Travail d’équipe et collaboration", tone: rose }
   - { label: "Respect des délais et livrables", tone: rose }
