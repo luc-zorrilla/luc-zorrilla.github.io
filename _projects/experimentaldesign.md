@@ -8,7 +8,7 @@ eyebrow: "RESEARCH · BAYESIAN EXPERIMENT DESIGN"
 question: "Which experiment should we run to learn the most about a physical model?"
 description: "Choosing informative experiments with Bayesian inference and adjoint-accelerated sensitivities."
 summary: >
-  Experiments are expensive, so we want to choose the ones that tell us the most. This project combines Bayesian inference, information theory and adjoint sensitivities to select informative experiments and sensor locations, demonstrated on simple Poisson models and an axoneme model. Ongoing work.
+  Experiments are expensive, so we want to choose the ones that tell us the most. This project combines Bayesian inference, information theory and adjoint sensitivities to select informative experiments and sensor locations, demonstrated on simple Poisson models. Ongoing work.
 tags:
   - { label: "Design of Experiments", tone: teal }
   - { label: "Bayesian Inference", tone: orange }
@@ -24,8 +24,6 @@ math: true
 ## The idea
 
 An experiment is worth running only if its outcome can teach us something about the model we care about. Experimental design turns that intuition into a calculation: given a physical model, a prior on its unknown parameters and a candidate measurement, predict how much our uncertainty would shrink if we performed it.
-
-{% include media-figure.html src="/assets/media/projects/experimentaldesign/graphical-abstract.webp" alt="Four-step graphical abstract: a broad prior over uncertain parameters; candidate sensor positions on a spatial field; an expected information gain chart maximised with adjoint gradients; and a narrower posterior after the measurement. The footer reads: posterior uncertainty, sensor/experiment design, expected information gain, adjoint-accelerated optimization, tighter posterior with fewer experiments." title="From uncertain parameters to a tighter posterior" caption="Measurements are chosen to maximise expected information gain, evaluated cheaply with adjoint gradients." %}
 
 We describe the model by its predictions $s(x,\theta)$ at an experimental setting $x$ — a sensor position, a forcing frequency, an operating point — for parameters $\theta$. Bayesian inference then updates a prior $p(\theta)$ with the data $D$:
 
@@ -65,8 +63,6 @@ The cost is independent of the number of parameters. The same adjoint gradient d
 
 - **1D Poisson** — solve $-u''(x)=\alpha\sin(\pi x)$ with $u(0)=u(1)=0$, and infer the source amplitude $\alpha$ from noisy observations. This linear benchmark has an exact Gaussian posterior and marginal likelihood, used to validate optimisation, Laplace approximation and MCMC.
 - **Spherical Poisson shell** — solve $\frac{1}{r^2}\frac{d}{dr}\left(r^2\frac{d\phi}{dr}\right)=-\rho(r)$ on a spherical shell with zero flux at the inner radius and $\phi=0$ at the outer radius. Two variants are studied: an unknown total charge with uniform density, and an unknown Gaussian density $\rho(r)=A_0\exp\!\left(-(r-r_0)^2/(2\sigma^2)\right)$ with amplitude, centre and width inferred jointly.
-- **Axoneme model** — an earlier prototype extending the same primal/adjoint-gradient approach to a coarse-grained model of flagellar bending, with quasi-Newton (BFGS) parameter estimation.
-
 The code is Python, with second-order finite-difference forward and adjoint solvers, a test suite covering analytical benchmarks, exact posteriors and model comparison, and a PySide6/pyqtgraph desktop interface (`live_gui/`) for interactive exploration. A browser lab and full result figures will be added to this page later.
 
 ## Reference
