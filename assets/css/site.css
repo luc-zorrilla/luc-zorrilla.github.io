@@ -999,23 +999,17 @@ body { margin: 0; }
   margin: 0;
 }
 .cv-chip-row { display: flex; flex-wrap: wrap; gap: 0.35rem; min-width: 0; }
-.cv-skill-groups {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: 0.65rem;
-  align-items: stretch;
-}
+.cv-skill-groups { display: flex; flex-direction: column; gap: 0.65rem; }
 .cv-skill-group {
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
+  display: grid;
+  grid-template-columns: 12.5rem minmax(0, 1fr);
+  gap: 0.3rem 0.95rem;
+  align-items: start;
   min-width: 0;
-  padding: 0.6rem 0.7rem 0.65rem;
-  border: 1px solid var(--rf-border);
-  border-radius: var(--rf-radius-sm);
-  background: #ffffff05;
 }
+.cv-skill-group + .cv-skill-group { padding-top: 0.65rem; border-top: 1px solid var(--rf-border); }
 .cv-skill-group-label {
+  padding-top: 0.3rem;
   font-family: var(--rf-font-mono);
   font-size: 0.65rem;
   font-weight: 600;
@@ -1269,6 +1263,8 @@ a.cv-skill-chip:hover { border-color: var(--rf-accent); color: var(--rf-text); t
   .cv-portrait { width: 5.25rem; padding: 2px; border-radius: 10px; }
   .cv-portrait img { border-radius: 8px; }
   .cv-timeline { --cv-timeline-pad: 1.55rem; --cv-timeline-x: 0.34rem; }
+  .cv-skill-group { grid-template-columns: 1fr; gap: 0.25rem; }
+  .cv-skill-group-label { padding-top: 0; }
   .cv-entry-card { padding: 1rem; }
   .cv-page .cv-entry-card { padding: 0.9rem 0.95rem; }
   .education-card { padding: 1rem; }
