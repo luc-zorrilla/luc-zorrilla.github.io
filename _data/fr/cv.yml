@@ -26,6 +26,8 @@ core_skills:
   - "Dynamiques collectives"
   - "Dynamique stochastique"
   - "Problème inverse"
+  - "Physique statistique"
+  - "Théorie de l’information"
   - "Python"
   - "C++"
   - "Inférence bayésienne"
