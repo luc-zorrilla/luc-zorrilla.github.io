@@ -30,7 +30,6 @@ description: Publications and preprints.
                 {% assign pub_has_media = true %}
               {% endif %}
               <article class="pub-item{% if pub_has_media %} pub-item--media{% endif %}">
-                <span class="pub-index">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span>
                 <div class="pub-content">
                   <h3>{{ pub.title }}</h3>
                   <p class="pub-authors">{{ pub.author }}</p>
