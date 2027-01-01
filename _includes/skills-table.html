@@ -1,0 +1,164 @@
+{% assign lang = page.lang | default: "en" %}
+{% assign t = site.data.i18n[lang] %}
+{% assign cv = site.data.cv %}
+{% assign education_data = site.data.education %}
+{% if lang == "fr" %}
+  {% assign cv = site.data.fr.cv %}
+  {% assign education_data = site.data.fr.education %}
+{% endif %}
+{% assign projects = site.projects | where: "lang", lang | sort: "order" %}
+
+{% comment %}
+  Build the complete skill list from the current data: core skills plus every
+  skill referenced by project tags, timeline experience, and education entries.
+  Core skills seed the list (non-empty) and each new label is appended once.
+{% endcomment %}
+{% assign all_skills = cv.core_skills | uniq %}
+{% for project in projects %}
+  {% for tag in project.tags %}
+    {% unless all_skills contains tag.label %}
+      {% assign one_skill = tag.label | split: "__skill_sep__" %}
+      {% assign all_skills = all_skills | concat: one_skill %}
+    {% endunless %}
+  {% endfor %}
+{% endfor %}
+{% for exp in cv.timeline %}
+  {% for skill in exp.skills %}
+    {% unless all_skills contains skill %}
+      {% assign one_skill = skill | split: "__skill_sep__" %}
+      {% assign all_skills = all_skills | concat: one_skill %}
+    {% endunless %}
+  {% endfor %}
+{% endfor %}
+{% for edu in education_data.entries %}
+  {% for skill in edu.skills %}
+    {% unless all_skills contains skill %}
+      {% assign one_skill = skill | split: "__skill_sep__" %}
+      {% assign all_skills = all_skills | concat: one_skill %}
+    {% endunless %}
+  {% endfor %}
+{% endfor %}
+
+<section class="rf-section skills-page" data-skill-count="{{ all_skills.size }}">
+  <div class="rf-shell">
+    <div class="section-head">
+      <h2>{{ t.skills_page.title }}</h2>
+      <p>{{ t.skills_page.lede }}</p>
+    </div>
+
+    <div class="skills-groups">
+      {% for group in cv.skill_groups %}
+        {% assign group_has_skill = false %}
+        {% for skill in all_skills %}
+          {% assign tone = cv.skill_tones[skill] %}
+          {% if tone == group.tone %}
+            {% assign group_has_skill = true %}
+          {% endif %}
+        {% endfor %}
+        {% if group_has_skill %}
+          <section class="skills-group" aria-labelledby="skills-group-{{ group.tone }}">
+            <h3 class="skills-group-title" id="skills-group-{{ group.tone }}">
+              <span class="skill-legend-swatch skill-legend-swatch--{{ group.tone }}" aria-hidden="true"></span>
+              {{ group.label }}
+            </h3>
+            <div class="skills-table-wrap" tabindex="0" role="region" aria-label="{{ group.label | escape }}">
+              <table class="skills-table">
+                <caption class="skills-visually-hidden">{{ group.label }} — {{ t.skills_page.table_caption }}</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">{{ t.skills_page.columns.skill }}</th>
+                    <th scope="col" class="skills-core-head">{{ t.skills_page.columns.core }}</th>
+                    <th scope="col">{{ t.skills_page.columns.where }}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {% for skill in all_skills %}
+                    {% assign tone = cv.skill_tones[skill] %}
+                    {% if tone == group.tone %}
+                      {% assign is_core = false %}
+                      {% if cv.core_skills contains skill %}{% assign is_core = true %}{% endif %}
+                      <tr class="skills-row" data-skill="{{ skill | escape }}" data-core="{{ is_core }}">
+                        <th scope="row" class="skills-name-cell">
+                          <span class="rf-chip cv-skill-chip rf-chip--{{ group.tone }}">{{ skill }}</span>
+                        </th>
+                        <td class="skills-core-cell">
+                          {% if is_core %}
+                            <span class="skills-core-mark skills-core-mark--yes" aria-label="{{ t.skills_page.core_yes | escape }}" title="{{ t.skills_page.core_yes | escape }}">✓</span>
+                          {% else %}
+                            <span class="skills-core-mark skills-core-mark--no" aria-label="{{ t.skills_page.core_no | escape }}" title="{{ t.skills_page.core_no | escape }}">—</span>
+                          {% endif %}
+                        </td>
+                        <td class="skills-where-cell">
+                          {% capture project_usage %}
+                            {% assign first_usage = true %}
+                            {% for project in projects %}
+                              {% assign project_matches = false %}
+                              {% for tag in project.tags %}
+                                {% if tag.label == skill %}
+                                  {% assign project_matches = true %}
+                                  {% break %}
+                                {% endif %}
+                              {% endfor %}
+                              {% if project_matches %}
+                                {% unless first_usage %}<span class="skills-where-sep" aria-hidden="true">·</span>{% endunless %}
+                                <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+                                {% assign first_usage = false %}
+                              {% endif %}
+                            {% endfor %}
+                          {% endcapture %}
+                          {% assign project_usage = project_usage | strip %}
+                          {% unless project_usage == "" %}
+                            <div class="skills-where-group">
+                              <span class="skills-where-kind">{{ t.skills_page.projects }}</span>
+                              <span class="skills-where-values">{{ project_usage }}</span>
+                            </div>
+                          {% endunless %}
+
+                          {% capture experience_usage %}
+                            {% assign first_usage = true %}
+                            {% for exp in cv.timeline %}
+                              {% if exp.skills contains skill %}
+                                {% unless first_usage %}<span class="skills-where-sep" aria-hidden="true">·</span>{% endunless %}
+                                {{ exp.role }}{% if exp.institution %} <span class="skills-where-meta">({{ exp.institution }})</span>{% endif %}
+                                {% assign first_usage = false %}
+                              {% endif %}
+                            {% endfor %}
+                          {% endcapture %}
+                          {% assign experience_usage = experience_usage | strip %}
+                          {% unless experience_usage == "" %}
+                            <div class="skills-where-group">
+                              <span class="skills-where-kind">{{ t.skills_page.experience }}</span>
+                              <span class="skills-where-values">{{ experience_usage }}</span>
+                            </div>
+                          {% endunless %}
+
+                          {% capture education_usage %}
+                            {% assign first_usage = true %}
+                            {% for edu in education_data.entries %}
+                              {% if edu.skills contains skill %}
+                                {% unless first_usage %}<span class="skills-where-sep" aria-hidden="true">·</span>{% endunless %}
+                                {{ edu.role }}{% if edu.institution %} <span class="skills-where-meta">({{ edu.institution }})</span>{% endif %}
+                                {% assign first_usage = false %}
+                              {% endif %}
+                            {% endfor %}
+                          {% endcapture %}
+                          {% assign education_usage = education_usage | strip %}
+                          {% unless education_usage == "" %}
+                            <div class="skills-where-group">
+                              <span class="skills-where-kind">{{ t.skills_page.education }}</span>
+                              <span class="skills-where-values">{{ education_usage }}</span>
+                            </div>
+                          {% endunless %}
+                        </td>
+                      </tr>
+                    {% endif %}
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

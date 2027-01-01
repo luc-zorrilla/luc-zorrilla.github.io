@@ -1,0 +1,120 @@
+/* Full skills table page ------------------------------------------------ */
+.skills-groups {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.5rem, 3vw, 2.25rem);
+}
+.skills-group { min-width: 0; }
+.skills-group-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.65rem;
+  font-family: var(--rf-font-display);
+  font-size: clamp(1.05rem, 2vw, 1.22rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--rf-text);
+}
+.skills-table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--rf-border);
+  border-radius: var(--rf-radius-sm);
+  background: #ffffff05;
+}
+.skills-table-wrap:focus-visible {
+  outline: 2px solid var(--rf-accent);
+  outline-offset: 3px;
+}
+.skills-table {
+  width: 100%;
+  min-width: 46rem;
+  border-collapse: collapse;
+  text-align: left;
+}
+.skills-table thead th {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--rf-border-strong);
+  background: #ffffff08;
+  font-family: var(--rf-font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.35;
+  text-transform: uppercase;
+  color: var(--rf-muted);
+}
+.skills-table tbody th,
+.skills-table tbody td {
+  padding: 0.7rem 0.85rem;
+  border-top: 1px solid #ffffff0d;
+  vertical-align: top;
+}
+.skills-table tbody tr:first-child th,
+.skills-table tbody tr:first-child td { border-top: 0; }
+.skills-table tbody tr:hover th,
+.skills-table tbody tr:hover td { background: #ffffff05; }
+.skills-name-cell { width: 28%; min-width: 13rem; font-weight: 400; }
+.skills-name-cell .rf-chip {
+  white-space: normal;
+  font-size: 0.74rem;
+  padding: 0.28rem 0.62rem;
+  line-height: 1.4;
+}
+.skills-core-head,
+.skills-core-cell { width: 5rem; text-align: center; }
+.skills-core-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.3rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.skills-core-mark--yes { color: var(--rf-accent); font-size: 0.95rem; }
+.skills-core-mark--no { color: var(--rf-muted); }
+.skills-where-cell { color: var(--rf-text-soft); }
+.skills-where-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.5rem;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+.skills-where-group + .skills-where-group { margin-top: 0.35rem; }
+.skills-where-kind {
+  flex: none;
+  font-family: var(--rf-font-mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rf-muted);
+}
+.skills-where-values { min-width: 0; overflow-wrap: break-word; }
+.skills-where-values a { color: var(--rf-text); font-weight: 600; border-bottom: 1px solid #ffffff2b; }
+.skills-where-values a:hover { color: var(--rf-accent); border-bottom-color: var(--rf-accent); text-decoration: none; }
+.skills-where-meta { color: var(--rf-muted); }
+.skills-where-sep { color: var(--rf-border-strong); margin-inline: 0.3rem; }
+.skills-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 640px) {
+  .skills-table { min-width: 40rem; }
+  .skills-table thead th,
+  .skills-table tbody th,
+  .skills-table tbody td { padding: 0.6rem 0.65rem; }
+  .skills-name-cell { min-width: 10.5rem; }
+  .skills-where-cell { min-width: 15rem; }
+}

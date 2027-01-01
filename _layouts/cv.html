@@ -21,6 +21,7 @@ layout: default
 {% endif %}
 {% assign education_path = "/" | append: lang | append: "/education/" %}
 {% assign publications_path = "/" | append: lang | append: "/publications/" %}
+{% assign skills_path = "/" | append: lang | append: "/skills/" %}
 
 <section class="rf-section cv-page">
   <div class="rf-shell cv-shell">
@@ -46,6 +47,7 @@ layout: default
     <section class="cv-skills-band rf-card" aria-labelledby="cv-core-skills">
       <div class="cv-band-head">
         <h2 id="cv-core-skills" class="cv-section-label">{{ t.cv.core_skills }}</h2>
+        <a class="rf-link cv-info-link cv-all-skills-link" href="{{ skills_path | relative_url }}">{{ t.cv.all_skills }}</a>
       </div>
       <div class="cv-skill-groups">
         {% for group in cv.skill_groups %}

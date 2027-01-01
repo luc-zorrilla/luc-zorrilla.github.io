@@ -6,13 +6,16 @@
  * through data-project-tags (JSON array produced by Liquid). Selecting a skill
  * highlights the matching chips inside every matching project card (or the
  * matching CV links), expands any hidden ancestors needed to reveal them, and
- * smoothly scrolls to the first match.
+ * smoothly scrolls to the first match. On the CV page, selecting a core skill
+ * in the skills band also reveals and highlights the matching skill chips in
+ * each relevant entry's Skills panel.
  */
 (function () {
   'use strict';
 
   var activeTrigger = null;
   var activeTargets = [];
+  var autoOpenedPanels = [];
   var tagCache = typeof WeakMap === 'function' ? new WeakMap() : null;
   var refreshScheduled = false;
   var initialized = false;
@@ -252,6 +255,107 @@
     animateScrollTo(targetY);
   }
 
+  function isCoreSkillTrigger(trigger) {
+    if (!trigger || typeof trigger.closest !== 'function') return false;
+    return !!trigger.closest('.cv-skills-band') && !trigger.closest('.cv-entry-card');
+  }
+
+  function findPanelToggle(panel) {
+    if (!panel || !panel.id) return null;
+    var card = panel.closest ? panel.closest('.cv-entry-card') : null;
+    var root = card || document;
+    var toggles = root.querySelectorAll('[data-skills-toggle][aria-controls]');
+    for (var i = 0; i < toggles.length; i++) {
+      if (toggles[i].getAttribute('aria-controls') === panel.id) return toggles[i];
+    }
+    return null;
+  }
+
+  function revealSkillPanel(panel) {
+    if (!panel) return false;
+    var toggle = findPanelToggle(panel);
+    var wasHidden = panel.hasAttribute('hidden');
+    var wasExpanded = toggle ? toggle.getAttribute('aria-expanded') === 'true' : !wasHidden;
+    if (!wasHidden && wasExpanded) return false;
+    var recorded = false;
+    for (var i = 0; i < autoOpenedPanels.length; i++) {
+      if (autoOpenedPanels[i].panel === panel) {
+        recorded = true;
+        break;
+      }
+    }
+    if (!recorded) {
+      autoOpenedPanels.push({
+        panel: panel,
+        toggle: toggle,
+        wasHidden: wasHidden,
+        wasExpanded: wasExpanded
+      });
+    }
+    if (wasHidden) panel.removeAttribute('hidden');
+    if (toggle) toggle.setAttribute('aria-expanded', 'true');
+    return true;
+  }
+
+  function restoreAutoOpenedPanels(exceptPanel) {
+    if (!autoOpenedPanels.length) return false;
+    var changed = false;
+    for (var i = autoOpenedPanels.length - 1; i >= 0; i--) {
+      var entry = autoOpenedPanels[i];
+      if (exceptPanel && entry.panel === exceptPanel) continue;
+      if (entry.wasHidden) {
+        entry.panel.setAttribute('hidden', '');
+      } else {
+        entry.panel.removeAttribute('hidden');
+      }
+      if (entry.toggle) {
+        entry.toggle.setAttribute('aria-expanded', entry.wasExpanded ? 'true' : 'false');
+      }
+      changed = true;
+    }
+    autoOpenedPanels = [];
+    return changed;
+  }
+
+  function isAutoOpenedToggle(toggle) {
+    for (var i = 0; i < autoOpenedPanels.length; i++) {
+      if (autoOpenedPanels[i].toggle === toggle) return true;
+    }
+    return false;
+  }
+
+  function collectSkillChipMatches(root, skill) {
+    var chips = root.querySelectorAll('.cv-entry-skills [data-skill-pill]');
+    var matchedChips = [];
+    var revealed = false;
+    for (var i = 0; i < chips.length; i++) {
+      var chip = chips[i];
+      var chipLabel = chip.getAttribute('data-skill') || chip.textContent || '';
+      if (!labelsMatch(skill, chipLabel)) continue;
+      chip.classList.add('is-skill-match');
+      matchedChips.push(chip);
+      if (revealSkillPanel(chip.closest ? chip.closest('.cv-entry-skills') : null)) {
+        revealed = true;
+      }
+    }
+    if (revealed) refreshPillPack();
+    return matchedChips;
+  }
+
+  function firstInDocumentOrder(elements) {
+    if (!elements.length) return null;
+    var first = elements[0];
+    for (var i = 1; i < elements.length; i++) {
+      var candidate = elements[i];
+      if (first === candidate) continue;
+      if (typeof first.compareDocumentPosition === 'function' &&
+          (first.compareDocumentPosition(candidate) & 2)) {
+        first = candidate;
+      }
+    }
+    return first;
+  }
+
   function getStatusUI() {
     return document.querySelector('[data-skill-projects-ui]');
   }
@@ -297,7 +401,7 @@
     }
   }
 
-  function clearSelection(restoreFocus) {
+  function clearSelection(restoreFocus, preservePanel) {
     var triggerToRestore = activeTrigger;
     cancelPendingScroll();
     if (activeTrigger) {
@@ -305,6 +409,7 @@
       activeTrigger.classList.remove('is-skill-selected');
     }
     clearStaleTargets();
+    if (restoreAutoOpenedPanels(preservePanel)) refreshPillPack();
     activeTrigger = null;
     activeTargets = [];
     hideStatus();
@@ -364,7 +469,11 @@
       return;
     }
 
-    clearSelection(false);
+    var preservePanel = null;
+    if (typeof trigger.closest === 'function') {
+      preservePanel = trigger.closest('.cv-entry-skills');
+    }
+    clearSelection(false, preservePanel);
 
     activeTrigger = trigger;
     trigger.setAttribute('aria-pressed', 'true');
@@ -375,8 +484,11 @@
     var matches = scope.mode === 'cv'
       ? collectLinkMatches(scope, skill)
       : collectCardMatches(skill);
+    var chipMatches = scope.mode === 'cv' && isCoreSkillTrigger(trigger)
+      ? collectSkillChipMatches(scope.root, skill)
+      : [];
 
-    activeTargets = matches;
+    activeTargets = matches.concat(chipMatches);
 
     var ui = getStatusUI();
     var message;
@@ -390,9 +502,10 @@
     showStatus(message);
     refreshPillPack();
 
-    if (matches.length > 0) {
+    if (activeTargets.length > 0) {
       if (scope.mode === 'cv') {
-        scheduleAfterLayout(function () { ensureLinkVisible(matches[0]); });
+        var scrollTarget = firstInDocumentOrder(activeTargets) || matches[0] || chipMatches[0];
+        scheduleAfterLayout(function () { ensureLinkVisible(scrollTarget); });
       } else {
         scheduleAfterLayout(function () { scrollCardToView(matches[0]); });
       }
@@ -421,7 +534,12 @@
 
     var toggle = target.closest('[data-skills-toggle]');
     if (toggle) {
-      if (activeTrigger) clearSelection(false);
+      if (activeTrigger) {
+        var wasAutoOpened = isAutoOpenedToggle(toggle);
+        var wasExpanded = toggle.getAttribute('aria-expanded') === 'true';
+        clearSelection(false);
+        if (wasAutoOpened && wasExpanded) return;
+      }
       toggleSkills(toggle);
       return;
     }
