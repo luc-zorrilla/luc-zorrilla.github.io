@@ -82,6 +82,7 @@ entries:
       - "MCMC methods"
       - "Probabilistic programming"
       - "Statistical modelling"
+      - "Analytical reasoning"
 
   - id: ensta
     show_in_cv: true
@@ -122,6 +123,7 @@ entries:
       - "Project Management"
       - "Accountability"
       - "Financial analysis"
+      - "Analytical reasoning"
 
   - id: cpge
     show_in_cv: false

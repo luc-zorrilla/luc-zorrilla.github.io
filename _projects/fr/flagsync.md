@@ -22,6 +22,7 @@ tags:
   - { label: "Travail d’équipe et collaboration", tone: rose }
   - { label: "Respect des délais et livrables", tone: rose }
   - { label: "Communication", tone: rose }
+  - { label: "Résolution de problèmes", tone: rose }
 paper: "https://doi.org/10.1103/zjr8-3tyj"
 hero_image: "/assets/media/projects/flagsync/prl-key-image.webp"
 hero_image_alt: "Cellule de Chlamydomonas avec ses deux flagelles tracés en bleu, cyan et violet à côté d’un fin microlevier bloquant l’écoulement entre eux"

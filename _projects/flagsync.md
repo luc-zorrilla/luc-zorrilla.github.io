@@ -21,6 +21,7 @@ tags:
   - { label: "Teamwork & collaboration", tone: rose }
   - { label: "Project delivery & deadlines", tone: rose }
   - { label: "Communication", tone: rose }
+  - { label: "Problem-solving", tone: rose }
 paper: "https://doi.org/10.1103/zjr8-3tyj"
 hero_image: "/assets/media/projects/flagsync/prl-key-image.webp"
 hero_image_alt: "Chlamydomonas cell with its two flagella traced in blue, cyan, and purple beside a thin cantilever blocking flow between them"

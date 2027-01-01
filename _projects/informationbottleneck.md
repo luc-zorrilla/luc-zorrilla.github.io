@@ -22,6 +22,7 @@ tags:
   - { label: "Teamwork & collaboration", tone: rose }
   - { label: "Project delivery & deadlines", tone: rose }
   - { label: "Communication", tone: rose }
+  - { label: "Problem-solving", tone: rose }
 repo: "https://github.com/luc-zorrilla/InformationBottleneck"
 card_image: "/assets/media/projects/informationbottleneck/graphical-abstract.webp"
 card_image_alt: "Text-free graphical abstract: a real-data metachronal-wave kymograph passes through a smaller bottleneck funnel into a noisy circular scatter of equal-size dots whose colors progress clockwise with time."

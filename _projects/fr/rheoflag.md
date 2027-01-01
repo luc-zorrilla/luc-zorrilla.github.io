@@ -19,6 +19,7 @@ tags:
   - { label: "Travail d’équipe et collaboration", tone: rose }
   - { label: "Respect des délais et livrables", tone: rose }
   - { label: "Communication", tone: rose }
+  - { label: "Résolution de problèmes", tone: rose }
 project_url: "https://luc-zorrilla.github.io/RheoFlag/forward/"
 loop_diagram: true
 project_label: "Démonstrateur direct"

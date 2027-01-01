@@ -87,6 +87,7 @@ entries:
       - "Méthodes de Monte-Carlo par chaînes de Markov"
       - "Programmation probabiliste"
       - "Modélisation statistique"
+      - "Raisonnement analytique"
 
   - id: ensta
     show_in_cv: true
@@ -128,6 +129,7 @@ entries:
       - "Gestion de projet"
       - "Responsabilité"
       - "Analyse financière"
+      - "Raisonnement analytique"
 
   - id: cpge
     show_in_cv: false
