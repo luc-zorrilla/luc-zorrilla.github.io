@@ -25,7 +25,7 @@ tags:
   - { label: "Communication", tone: rose }
 repo: "https://github.com/luc-zorrilla/InformationBottleneck"
 card_image: "/assets/media/projects/informationbottleneck/graphical-abstract.webp"
-card_image_alt: "Résumé graphique : un enregistrement haute vitesse d’une onde métachronale de Didinium est compressé en deux variables latentes dont l’orbite capture la dynamique de l’onde et prédit l’état futur pertinent, illustrant l’objectif du goulot d’étranglement informationnel min I(X;T) − β I(T;Y)."
+card_image_alt: "Résumé graphique sans texte : un kymographe de données réelles d’onde métachronale passe par un goulot d’étranglement plus petit vers un nuage circulaire bruité de points de taille égale dont la couleur évolue dans le sens horaire avec le temps."
 math: true
 ---
 

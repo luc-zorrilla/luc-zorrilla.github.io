@@ -24,7 +24,7 @@ tags:
   - { label: "Communication", tone: rose }
 repo: "https://github.com/luc-zorrilla/InformationBottleneck"
 card_image: "/assets/media/projects/informationbottleneck/graphical-abstract.webp"
-card_image_alt: "Graphical abstract: a high-speed Didinium metachronal wave recording is compressed into two latent variables whose orbit captures the wave dynamics and predicts the relevant future state, illustrating the information bottleneck objective min I(X;T) − β I(T;Y)."
+card_image_alt: "Text-free graphical abstract: a real-data metachronal-wave kymograph passes through a smaller bottleneck funnel into a noisy circular scatter of equal-size dots whose colors progress clockwise with time."
 math: true
 ---
 
