@@ -119,7 +119,17 @@
   background: #05df7226;
   color: var(--rf-text);
   font-weight: 600;
+  outline: 2px solid var(--rf-accent);
+  outline-offset: 1px;
   box-shadow: 0 0 0 1px #7ee2a866, 0 0 18px #05df7238;
+}
+[data-project-tag].is-skill-match::after {
+  content: "✓";
+  flex: none;
+  color: var(--rf-accent);
+  font-size: 0.86em;
+  font-weight: 700;
+  line-height: 1;
 }
 [data-project-link].is-skill-match {
   scroll-margin-top: 5.5rem;
