@@ -14,6 +14,6 @@
   {% endif %}
   {% if show_skill %}
     {% assign tone = tones[skill] %}
-    <button type="button" class="rf-chip cv-skill-chip skill-project-trigger{% if tone %} rf-chip--{{ tone }}{% endif %}" data-skill-pill data-skill="{{ skill | escape }}" aria-pressed="false" aria-describedby="skill-projects-hint">{{ skill }}</button>
+    <button type="button" class="rf-chip cv-skill-chip skill-project-trigger{% if tone %} rf-chip--{{ tone }}{% endif %}" data-skill-pill data-skill="{{ skill | escape }}" aria-pressed="false">{{ skill }}</button>
   {% endif %}
 {% endfor %}

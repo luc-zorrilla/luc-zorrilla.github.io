@@ -22,86 +22,75 @@ skill_groups:
     label: "Soft skills"
 
 core_skills:
-  - "Computational Physics"
-  - "Scientific Software"
-  - "Python"
-  - "Julia"
-  - "R"
-  - "MATLAB"
-  - "Inverse Problems"
+  - "Synchronisation"
+  - "Dynamical Systems"
+  - "Inverse Problem"
+  - "Parameter Inference"
   - "Bayesian Inference"
-  - "C++"
-  - "pandas"
+  - "Information theory"
+  - "Optimisation"
+  - "Variational methods"
+  - "Python"
   - "Deep Learning"
+  - "Physics-constrained machine learning"
+  - "Design of Experiments"
   - "High-speed Microscopy"
   - "PIV"
   - "Image analysis"
   - "Cell biology"
-  - "MCMC methods"
   - "Teamwork & collaboration"
   - "Project delivery & deadlines"
   - "Communication"
-
 skill_tones:
-  "Computational Physics": accent
-  "Theoretical Biophysics": accent
-  "Active & Soft Matter": accent
-  "Collective Dynamics": accent
   "Synchronisation": accent
 
-  "Inverse Problems": orange
-  "Inverse Problem": orange
-  "Bayesian Inference": orange
-  "Parameter Inference": orange
-  "MCMC methods": orange
-  "Probabilistic programming": orange
-  "Optimisation": orange
-  "Optimization": orange
-  "Variational methods": orange
   "Adjoint-based Optimization": orange
+  "Bayesian Inference": orange
   "Dimensionality Reduction": orange
-  "PCA": orange
-  "Information theory": orange
   "Dynamical Systems": orange
-  "Statistical modelling": orange
-  "Stochastic modelling": orange
-  "Stochastic calculus": orange
-  "Finite Elements": orange
+  "Information theory": orange
+  "Inverse Problem": orange
+  "Optimisation": orange
+  "Parameter Inference": orange
+  "Variational methods": orange
   "Complex analysis": orange
   "Distribution Theory": orange
+  "Finite Elements": orange
+  "MCMC methods": orange
+  "Probabilistic programming": orange
   "Probability Theory": orange
+  "Statistical modelling": orange
+  "Stochastic calculus": orange
+  "Low-dimensional models": orange
+  "Sparse regression": orange
 
-  "Scientific Software": purple
   "Python": purple
-  "Julia": purple
-  "R": purple
-  "MATLAB": purple
-  "C++": purple
-  "pandas": purple
   "Vite": purple
+  "C++": purple
+  "MATLAB": purple
 
   "Deep Learning": blue
   "Physics-constrained machine learning": blue
-  "Time series": blue
   "Signal Processing": blue
-  "Data quality & validation": blue
-  "Statistical production workflow": blue
+  "Time series": blue
+  "Data-driven modelling": blue
 
+  "Cell biology": teal
   "Design of Experiments": teal
   "High-speed Microscopy": teal
-  "PIV": teal
   "Image analysis": teal
-  "Cell biology": teal
+  "PIV": teal
+  "Model discovery": teal
+  "Stochastic dynamics": teal
 
-  "Financial analysis": rose
-  "Analytical reasoning": rose
-  "Teamwork & collaboration": rose
-  "Project delivery & deadlines": rose
   "Communication": rose
-  "Project Management": rose
+  "Project delivery & deadlines": rose
+  "Teamwork & collaboration": rose
   "Accountability": rose
+  "Analytical reasoning": rose
+  "Financial analysis": rose
   "Problem-solving": rose
-
+  "Project Management": rose
 timeline:
   - id: epfl
     dates: "2026 – present"
@@ -124,15 +113,15 @@ timeline:
       - "Deep Learning"
       - "Image analysis"
       - "Cell biology"
+      - "Dimensionality Reduction"
       - "Information theory"
+      - "Optimisation"
       - "Variational methods"
-      - "Physics-constrained machine learning"
       - "Python"
-      - "Data quality & validation"
+      - "Physics-constrained machine learning"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"
-
   - id: imedea
     dates: "2021 – 2025"
     dates_exact: "2021 – Sep 2025"
@@ -152,37 +141,24 @@ timeline:
       - "ExperimentalDesign"
       - "FlagSync"
     skills:
-      - "Inverse Problems"
-      - "Bayesian Inference"
+      - "Inverse Problem"
+      - "Parameter Inference"
+      - "Python"
+      - "Vite"
+      - "Teamwork & collaboration"
+      - "Project delivery & deadlines"
+      - "Communication"
       - "Design of Experiments"
+      - "Bayesian Inference"
+      - "Adjoint-based Optimization"
+      - "Information theory"
       - "High-speed Microscopy"
       - "PIV"
       - "Image analysis"
       - "Cell biology"
-      - "Signal Processing"
       - "Time series"
-      - "Scientific Software"
-      - "Python"
-      - "Teamwork & collaboration"
-      - "Project delivery & deadlines"
-      - "Communication"
-
-project_extras:
-  "InformationBottleneck":
-    - "PCA"
-    - "Data quality & validation"
-  "DataDrivenLearning":
-    - "Data quality & validation"
-  "RheoFlag":
-    - "Statistical production workflow"
-    - "Data quality & validation"
-  "ExperimentalDesign":
-    - "Data quality & validation"
-  "FlagSync":
-    - "pandas"
-    - "Statistical production workflow"
-    - "Data quality & validation"
-
+      - "Signal Processing"
+      - "Synchronisation"
 publications:
   - "zorrilla2025hydrodynamics"
 
@@ -200,22 +176,18 @@ variants:
     summary: >-
       Computational physicist and data scientist building numerical pipelines,
       data analyses, and interactive scientific software in Python. Experienced
-      with pandas, time series, signal processing, and numerical methods, with
-      hands-on experience in scientific software development.
+      with time series, signal processing, and numerical methods, with
+      hands-on experience building interactive scientific tools.
     core_skills:
       - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "pandas"
-      - "Scientific Software"
+      - "Vite"
+      - "Bayesian Inference"
       - "Time series"
       - "Signal Processing"
-      - "Data quality & validation"
       - "Deep Learning"
+      - "Dimensionality Reduction"
       - "Image analysis"
       - "PIV"
-      - "C++"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"
@@ -247,33 +219,29 @@ variants:
   statistical-production:
     tagline: "Data & statistical production consultant"
     summary: >-
-      Computational physicist and data scientist with experience in statistical
-      modelling, time-series analysis, and reproducible scientific workflows.
-      Comfortable with R and Python, data quality and validation, and documenting
-      analysis through working software.
+      Computational physicist and data scientist with experience in time-series
+      analysis, statistical inference, and reproducible scientific workflows.
+      Comfortable with Python, reproducible analysis, and documenting work
+      through tested, working software.
     core_skills:
-      - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "Statistical production workflow"
-      - "Data quality & validation"
+      - "Bayesian Inference"
+      - "Parameter Inference"
+      - "Inverse Problem"
+      - "Information theory"
+      - "Design of Experiments"
       - "Time series"
-      - "Statistical modelling"
       - "Signal Processing"
       - "High-speed Microscopy"
       - "Image analysis"
-      - "Bayesian Inference"
-      - "Inverse Problems"
-      - "Scientific Software"
+      - "Python"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"
     focus:
       epfl: >-
         Analysing high-dimensional biological data with statistical and
-        information-theoretic methods while maintaining data quality and
-        validation across analysis steps.
+        information-theoretic methods while keeping analyses reproducible and
+        validated across steps.
       imedea: >-
         Built reproducible Python workflows for data processing and statistical
         production across RheoFlag and FlagSync, from raw recordings to validated
@@ -294,37 +262,31 @@ variants:
     tagline: "Data analyst · Scientific Python"
     summary: >-
       Computational physicist and data scientist experienced in exploratory
-      analysis of complex datasets, scientific Python, statistical modelling,
+      analysis of complex datasets, scientific Python, statistical analysis,
       and clear synthesis of results. I build visualisations and interactive
       tools that make findings accessible.
     core_skills:
-      - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "pandas"
-      - "Deep Learning"
       - "Dimensionality Reduction"
-      - "Data quality & validation"
+      - "Variational methods"
+      - "Deep Learning"
       - "Time series"
       - "Signal Processing"
       - "High-speed Microscopy"
       - "PIV"
       - "Image analysis"
       - "Cell biology"
-      - "Scientific Software"
-      - "Computational Physics"
+      - "Python"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"
     focus:
       epfl: >-
-        Exploring high-dimensional datasets with PCA, variational methods, and
-        deep learning to identify low-dimensional structure in complex
-        collective dynamics.
+        Exploring high-dimensional datasets with dimensionality reduction,
+        variational methods, and deep learning to identify low-dimensional
+        structure in complex collective dynamics.
       imedea: >-
         Combined high-speed microscopy, PIV, time-series analysis, signal
-        processing, and statistical modelling to test hypotheses about flagella
+        processing, and Bayesian inference to test hypotheses about flagella
         synchronisation.
       kth: >-
         Double degree with ENSTA Paris. Master's thesis on statistical-genetics
@@ -342,24 +304,22 @@ variants:
   data-scientist:
     tagline: "Data scientist · Statistical modelling & machine learning"
     summary: >-
-      Data Scientist at EPFL working at the intersection of statistical modelling,
-      Bayesian inference, and machine learning. I build reproducible workflows
+      Data Scientist at EPFL working at the intersection of Bayesian inference,
+      parameter inference, and machine learning. I build reproducible workflows
       to learn interpretable models from complex physical and biological data.
     core_skills:
       - "Bayesian Inference"
-      - "MCMC methods"
-      - "Probabilistic programming"
+      - "Parameter Inference"
+      - "Inverse Problem"
+      - "Dynamical Systems"
+      - "Information theory"
+      - "Variational methods"
       - "Deep Learning"
+      - "Physics-constrained machine learning"
+      - "Dimensionality Reduction"
       - "Image analysis"
       - "Cell biology"
-      - "Statistical modelling"
       - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "Physics-constrained machine learning"
-      - "Inverse Problems"
-      - "Data quality & validation"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"
@@ -370,7 +330,7 @@ variants:
         high-dimensional biological data.
       imedea: >-
         Built Bayesian inference and parameter-estimation workflows combining
-        simulation, statistical modelling, and signal processing to infer
+        simulation, inverse problems, and signal processing to infer
         viscoelastic properties from experimental data.
       kth: >-
         Double degree with ENSTA Paris. Master's thesis on statistical-genetics
@@ -390,25 +350,24 @@ variants:
     summary: >-
       Computational physicist working on dynamical systems, inverse problems,
       and probabilistic inference. I develop simulation code and statistical
-      algorithms in Python and C++ to understand complex physical and biological
+      algorithms in Python to understand complex physical and biological
       systems.
     core_skills:
-      - "Computational Physics"
-      - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "C++"
+      - "Synchronisation"
       - "Dynamical Systems"
+      - "Inverse Problem"
+      - "Parameter Inference"
       - "Bayesian Inference"
-      - "MCMC methods"
-      - "Probabilistic programming"
-      - "Inverse Problems"
+      - "Information theory"
       - "Adjoint-based Optimization"
-      - "Scientific Software"
+      - "Design of Experiments"
+      - "Optimisation"
+      - "Variational methods"
+      - "Physics-constrained machine learning"
       - "Deep Learning"
       - "High-speed Microscopy"
       - "PIV"
+      - "Python"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"
@@ -440,19 +399,17 @@ variants:
       software. Strong background in statistical physics, simulation, and
       data-driven model inference.
     core_skills:
-      - "Computational Physics"
-      - "Scientific Software"
-      - "Inverse Problems"
-      - "Statistical modelling"
+      - "Inverse Problem"
+      - "Parameter Inference"
+      - "Bayesian Inference"
+      - "Design of Experiments"
+      - "Adjoint-based Optimization"
+      - "Variational methods"
+      - "Dynamical Systems"
+      - "Physics-constrained machine learning"
       - "High-speed Microscopy"
       - "Image analysis"
       - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "C++"
-      - "Bayesian Inference"
-      - "Data quality & validation"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"
@@ -482,26 +439,23 @@ variants:
     tagline: "Theoretical & computational biophysics"
     summary: >-
       Data Scientist at EPFL working on collective dynamics in living systems, from
-      active flagella to cilia arrays. I combine stochastic modelling,
+      active flagella to cilia arrays. I combine variational methods,
       simulation, and deep learning to connect microscopic interactions to
       emergent behaviour.
     core_skills:
-      - "Theoretical Biophysics"
-      - "Active & Soft Matter"
-      - "Collective Dynamics"
+      - "Synchronisation"
       - "Dynamical Systems"
-      - "Stochastic modelling"
       - "Bayesian Inference"
+      - "Parameter Inference"
+      - "Information theory"
+      - "Variational methods"
+      - "Physics-constrained machine learning"
       - "Deep Learning"
       - "High-speed Microscopy"
       - "PIV"
       - "Image analysis"
       - "Cell biology"
       - "Python"
-      - "Julia"
-      - "R"
-      - "MATLAB"
-      - "Scientific Software"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"

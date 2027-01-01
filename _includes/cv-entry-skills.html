@@ -7,14 +7,26 @@
 {% endcapture %}
 {% assign skill_count = entry_skill_pills | split: 'data-skill-pill' | size | minus: 1 %}
 {% if skill_count > 0 %}
-<div class="cv-entry-skills-block">
+  {% capture entry_skill_toggle %}
   <button type="button" class="cv-skills-toggle" data-skills-toggle aria-expanded="false" aria-controls="{{ include.id }}">
     <span class="cv-skills-toggle-label">{{ include.label }}</span>
     <span class="cv-skills-toggle-count">({{ skill_count }})</span>
     <span class="cv-skills-toggle-icon" aria-hidden="true"></span>
   </button>
+  {% endcapture %}
+  {% capture entry_skill_panel %}
   <div id="{{ include.id }}" class="cv-entry-skills" data-pill-pack hidden>
     {{ entry_skill_pills }}
   </div>
-</div>
+  {% endcapture %}
+  {% if include.mode == "toggle" %}
+    {{ entry_skill_toggle }}
+  {% elsif include.mode == "panel" %}
+    {{ entry_skill_panel }}
+  {% else %}
+  <div class="cv-entry-skills-block">
+    {{ entry_skill_toggle }}
+    {{ entry_skill_panel }}
+  </div>
+  {% endif %}
 {% endif %}
