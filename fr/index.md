@@ -19,25 +19,6 @@ walkthrough_js: true
     <div class="hero-top">
       <div class="hero-copy">
         <h1>{{ site.title }}</h1>
-        <div class="hero-pills" aria-label="{{ t.home.skills_aria }}">
-          <div class="hero-pill-row">
-            <span class="hero-pill hero-pill--accent">Physique computationnelle</span>
-            <span class="hero-pill hero-pill--accent">Logiciel scientifique</span>
-            <span class="hero-pill hero-pill--accent">Science des données</span>
-          </div>
-          <div class="hero-pill-row">
-            <span class="hero-pill hero-pill--purple">Python · Julia · R · MATLAB</span>
-          </div>
-          <div class="hero-pill-row">
-            <span class="hero-pill hero-pill--orange">Problèmes inverses</span>
-            <span class="hero-pill hero-pill--orange">Inférence bayésienne</span>
-          </div>
-          <div class="hero-pill-row">
-            <span class="hero-pill hero-pill--rose">Travail d’équipe et collaboration</span>
-            <span class="hero-pill hero-pill--rose">Respect des délais et livrables</span>
-            <span class="hero-pill hero-pill--rose">Communication</span>
-          </div>
-        </div>
         <p class="pitch">Je suis chercheur postdoctoral au <a class="hero-inline-link" href="https://www.epfl.ch/labs/lpl/" target="_blank" rel="noopener">Living Patterns Lab de l’EPFL</a>, à l’intersection de la physique computationnelle, du logiciel scientifique et de la science des données. J’analyse des données bruitées et de grande dimension pour modéliser les systèmes vivants — et je construis des outils interactifs qui transforment les méthodes numériques en expériences que chacun peut explorer.</p>
         <p class="status-line"><span class="rf-dot" aria-hidden="true"></span> Ouvert aux postes en modélisation mathématique, calcul scientifique, ingénierie logicielle, recherche et science des données.</p>
       </div>
@@ -45,6 +26,26 @@ walkthrough_js: true
       <figure class="hero-media">
         <img src="{{ '/assets/media/hero/luc-hiking-800.webp' | relative_url }}" srcset="{{ '/assets/media/hero/luc-hiking-800.webp' | relative_url }} 800w, {{ '/assets/media/hero/luc-hiking.webp' | relative_url }} 1400w" sizes="(max-width: 900px) 100vw, 50vw" alt="Luc Zorrilla debout sur une colline herbeuse surplombant un lac et des montagnes, les bras levés en pouce" width="1400" height="1050" fetchpriority="high" decoding="async">
       </figure>
+    </div>
+
+    <div class="hero-pills" aria-label="{{ t.home.skills_aria }}">
+      <div class="hero-pill-row">
+        <span class="hero-pill hero-pill--accent">Physique computationnelle</span>
+        <span class="hero-pill hero-pill--accent">Logiciel scientifique</span>
+        <span class="hero-pill hero-pill--accent">Science des données</span>
+      </div>
+      <div class="hero-pill-row">
+        <span class="hero-pill hero-pill--purple">Python · Julia · R · MATLAB</span>
+      </div>
+      <div class="hero-pill-row">
+        <span class="hero-pill hero-pill--orange">Problèmes inverses</span>
+        <span class="hero-pill hero-pill--orange">Inférence bayésienne</span>
+      </div>
+      <div class="hero-pill-row">
+        <span class="hero-pill hero-pill--rose">Travail d’équipe et collaboration</span>
+        <span class="hero-pill hero-pill--rose">Respect des délais et livrables</span>
+        <span class="hero-pill hero-pill--rose">Communication</span>
+      </div>
     </div>
   </div>
 </section>

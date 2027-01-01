@@ -114,7 +114,8 @@ body { margin: 0; }
   flex-direction: column;
   align-items: flex-start;
   gap: 0.5rem;
-  margin: 0 0 1.35rem;
+  width: 100%;
+  margin: clamp(1.4rem, 3vw, 2rem) 0 0;
 }
 .hero-pill-row {
   display: flex;
@@ -163,6 +164,12 @@ body { margin: 0; }
   border-color: #fb718566;
   background: linear-gradient(115deg, #fb718529, #fb71850f);
   box-shadow: 0 0 24px #fb718514;
+}
+.hero-pill--teal {
+  color: #99f6e4;
+  border-color: #2dd4bf66;
+  background: linear-gradient(115deg, #2dd4bf29, #2dd4bf0f);
+  box-shadow: 0 0 24px #2dd4bf14;
 }
 .hero .pitch {
   font-size: clamp(1.02rem, 2vw, 1.2rem);
@@ -738,6 +745,7 @@ body { margin: 0; }
 .rf-chip--orange { border-color: #e6b27a33; background: #e6b27a0d; color: #eac49f; }
 .rf-chip--blue { border-color: #38bdf833; background: #38bdf80d; color: #bae6fd; }
 .rf-chip--rose { border-color: #fb718533; background: #fb71850d; color: #fecdd3; }
+.rf-chip--teal { border-color: #2dd4bf33; background: #2dd4bf0d; color: #99f6e4; }
 
 /* Skill group legend ----------------------------------------------------- */
 .skill-legend {
@@ -771,6 +779,7 @@ body { margin: 0; }
 .skill-legend-swatch--orange { background: #e6b27a; border-color: #e6b27a; box-shadow: 0 0 8px #e6b27a66; }
 .skill-legend-swatch--blue { background: #38bdf8; border-color: #38bdf8; box-shadow: 0 0 8px #38bdf866; }
 .skill-legend-swatch--rose { background: #fb7185; border-color: #fb7185; box-shadow: 0 0 8px #fb718566; }
+.skill-legend-swatch--teal { background: #2dd4bf; border-color: #2dd4bf; box-shadow: 0 0 8px #2dd4bf66; }
 
 .stat { display: flex; flex-direction: column; }
 .stat strong { font-family: var(--rf-font-display); font-size: 1.35rem; color: var(--rf-lime); }

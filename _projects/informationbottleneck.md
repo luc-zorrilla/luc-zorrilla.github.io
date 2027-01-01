@@ -13,6 +13,8 @@ summary: >
 tags:
   - { label: "Dynamical Systems", tone: orange }
   - { label: "Deep Learning", tone: blue }
+  - { label: "Image analysis", tone: teal }
+  - { label: "Cell biology", tone: teal }
   - { label: "Dimensionality Reduction", tone: orange }
   - { label: "Information theory", tone: orange }
   - { label: "Optimisation", tone: orange }

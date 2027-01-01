@@ -11,9 +11,10 @@ description: "Analyse de données de vélocimétrie par image de particules et c
 summary: >
   Des expériences finement réglées avec enregistrement haute vitesse et vélocimétrie par image de particules, complétées par une analyse physique de séries temporelles complexes, montrent que le couplage intracellulaire est nécessaire et suffisant pour le couplage des flagelles dans les cellules eucaryotes isolées. Publié dans PRL avec une sélection de la rédaction.
 tags:
-  - { label: "Enregistrement haute vitesse", tone: blue }
-  - { label: "Microscopie", tone: blue }
-  - { label: "Vélocimétrie par image de particules", tone: blue }
+  - { label: "Microscopie haute vitesse", tone: teal }
+  - { label: "Vélocimétrie par image de particules", tone: teal }
+  - { label: "Analyse d’images", tone: teal }
+  - { label: "Biologie cellulaire", tone: teal }
   - { label: "Séries temporelles", tone: blue }
   - { label: "Traitement du signal", tone: blue }
   - { label: "Synchronisation", tone: blue }

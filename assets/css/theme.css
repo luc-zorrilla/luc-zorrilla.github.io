@@ -226,6 +226,7 @@
 .rf-chip--orange { border-color: #ff9d3c66; background: #ff9d3c15; color: #ffc785; }
 .rf-chip--blue { border-color: #38bdf866; background: #38bdf815; color: #bae6fd; }
 .rf-chip--rose { border-color: #fb718566; background: #fb718515; color: #fecdd3; }
+.rf-chip--teal { border-color: #2dd4bf66; background: #2dd4bf15; color: #99f6e4; }
 
 .rf-eyebrow {
   font-family: var(--rf-font-mono);

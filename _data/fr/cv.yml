@@ -10,13 +10,15 @@ profile:
 
 skill_groups:
   - tone: accent
-    label: "Domaines et recherche"
+    label: "Recherche"
   - tone: purple
     label: "Programmation et logiciel"
   - tone: orange
     label: "Mathématiques et statistiques"
   - tone: blue
-    label: "Données, apprentissage automatique et expérimental"
+    label: "Données et ML"
+  - tone: teal
+    label: "Expérimental"
   - tone: rose
     label: "Compétences transversales"
 
@@ -30,6 +32,10 @@ core_skills:
   - "C++"
   - "pandas"
   - "Apprentissage profond"
+  - "Microscopie haute vitesse"
+  - "Vélocimétrie par image de particules"
+  - "Analyse d’images"
+  - "Biologie cellulaire"
   - "Méthodes de Monte-Carlo par chaînes de Markov"
   - "Travail d’équipe et collaboration"
   - "Respect des délais et livrables"
@@ -81,14 +87,16 @@ skill_tones:
 
   "Apprentissage profond": blue
   "Apprentissage automatique contraint par la physique": blue
-  "Enregistrement haute vitesse": blue
-  "Microscopie": blue
-  "Vélocimétrie par image de particules": blue
   "Séries temporelles": blue
   "Traitement du signal": blue
   "Synchronisation": blue
   "Qualité et validation des données": blue
   "Flux de production statistique": blue
+
+  "Microscopie haute vitesse": teal
+  "Vélocimétrie par image de particules": teal
+  "Analyse d’images": teal
+  "Biologie cellulaire": teal
 
   "Travail d’équipe et collaboration": rose
   "Respect des délais et livrables": rose
@@ -118,6 +126,8 @@ timeline:
     skills:
       - "Systèmes dynamiques"
       - "Apprentissage profond"
+      - "Analyse d’images"
+      - "Biologie cellulaire"
       - "Théorie de l’information"
       - "Méthodes variationnelles"
       - "Apprentissage automatique contraint par la physique"
@@ -149,7 +159,10 @@ timeline:
       - "Inférence bayésienne"
       - "Plan d’expériences"
       - "Simulation"
+      - "Microscopie haute vitesse"
       - "Vélocimétrie par image de particules"
+      - "Analyse d’images"
+      - "Biologie cellulaire"
       - "Traitement du signal"
       - "Séries temporelles"
       - "Logiciel scientifique"
@@ -205,6 +218,8 @@ variants:
       - "Méthodes numériques"
       - "Qualité et validation des données"
       - "Apprentissage profond"
+      - "Analyse d’images"
+      - "Vélocimétrie par image de particules"
       - "C++"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
@@ -251,6 +266,8 @@ variants:
       - "Séries temporelles"
       - "Modélisation statistique"
       - "Traitement du signal"
+      - "Microscopie haute vitesse"
+      - "Analyse d’images"
       - "Inférence bayésienne"
       - "Science des données"
       - "Problèmes inverses"
@@ -298,6 +315,10 @@ variants:
       - "Qualité et validation des données"
       - "Séries temporelles"
       - "Traitement du signal"
+      - "Microscopie haute vitesse"
+      - "Vélocimétrie par image de particules"
+      - "Analyse d’images"
+      - "Biologie cellulaire"
       - "Logiciel scientifique"
       - "Physique computationnelle"
       - "Travail d’équipe et collaboration"
@@ -339,6 +360,8 @@ variants:
       - "Méthodes de Monte-Carlo par chaînes de Markov"
       - "Programmation probabiliste"
       - "Apprentissage profond"
+      - "Analyse d’images"
+      - "Biologie cellulaire"
       - "Modélisation statistique"
       - "Python · Julia · R · MATLAB"
       - "Apprentissage automatique contraint par la physique"
@@ -391,6 +414,8 @@ variants:
       - "Optimisation adjointe"
       - "Logiciel scientifique"
       - "Apprentissage profond"
+      - "Microscopie haute vitesse"
+      - "Vélocimétrie par image de particules"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
@@ -431,6 +456,8 @@ variants:
       - "Problèmes inverses"
       - "Modélisation statistique"
       - "Méthodes numériques"
+      - "Microscopie haute vitesse"
+      - "Analyse d’images"
       - "Python · Julia · R · MATLAB"
       - "C++"
       - "Inférence bayésienne"
@@ -477,6 +504,10 @@ variants:
       - "Modélisation stochastique"
       - "Inférence bayésienne"
       - "Apprentissage profond"
+      - "Microscopie haute vitesse"
+      - "Vélocimétrie par image de particules"
+      - "Analyse d’images"
+      - "Biologie cellulaire"
       - "Python · Julia · R · MATLAB"
       - "Logiciel scientifique"
       - "Travail d’équipe et collaboration"

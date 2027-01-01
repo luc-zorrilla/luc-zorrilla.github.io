@@ -20,7 +20,18 @@ description: Academic background of Luc Zorrilla — PhD in Physics, MSc at KTH,
     <div class="skill-legend" aria-label="{{ t.education.legend_aria }}">
       <span class="skill-legend-title">{{ t.education.skill_groups }}</span>
       {% for group in cv_data.skill_groups %}
-        <span class="skill-legend-item"><span class="skill-legend-swatch skill-legend-swatch--{{ group.tone }}" aria-hidden="true"></span>{{ group.label }}</span>
+        {% assign group_present = false %}
+        {% for edu in education_data.entries %}
+          {% for skill in edu.skills %}
+            {% assign tone = cv_data.skill_tones[skill] %}
+            {% if tone == group.tone %}
+              {% assign group_present = true %}
+            {% endif %}
+          {% endfor %}
+        {% endfor %}
+        {% if group_present %}
+          <span class="skill-legend-item"><span class="skill-legend-swatch skill-legend-swatch--{{ group.tone }}" aria-hidden="true"></span>{{ group.label }}</span>
+        {% endif %}
       {% endfor %}
     </div>
 

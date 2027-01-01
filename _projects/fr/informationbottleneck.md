@@ -14,6 +14,8 @@ summary: >
 tags:
   - { label: "Systèmes dynamiques", tone: orange }
   - { label: "Apprentissage profond", tone: blue }
+  - { label: "Analyse d’images", tone: teal }
+  - { label: "Biologie cellulaire", tone: teal }
   - { label: "Réduction de dimension", tone: orange }
   - { label: "Théorie de l’information", tone: orange }
   - { label: "Optimisation", tone: orange }

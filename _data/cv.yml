@@ -9,13 +9,15 @@ profile:
 
 skill_groups:
   - tone: accent
-    label: "Domains & research"
+    label: "Research"
   - tone: purple
     label: "Programming & software"
   - tone: orange
     label: "Mathematical & statistical"
   - tone: blue
-    label: "Data, ML & experimental"
+    label: "Data & ML"
+  - tone: teal
+    label: "Experimental"
   - tone: rose
     label: "Soft skills"
 
@@ -29,6 +31,10 @@ core_skills:
   - "C++"
   - "pandas"
   - "Deep Learning"
+  - "High-speed Microscopy"
+  - "PIV"
+  - "Image analysis"
+  - "Cell biology"
   - "MCMC methods"
   - "Teamwork & collaboration"
   - "Project delivery & deadlines"
@@ -80,14 +86,16 @@ skill_tones:
 
   "Deep Learning": blue
   "Physics-constrained machine learning": blue
-  "High-speed recording": blue
-  "Microscopy": blue
-  "PIV": blue
   "Time series": blue
   "Signal Processing": blue
   "Synchronisation": blue
   "Data quality & validation": blue
   "Statistical production workflow": blue
+
+  "High-speed Microscopy": teal
+  "PIV": teal
+  "Image analysis": teal
+  "Cell biology": teal
 
   "Teamwork & collaboration": rose
   "Project delivery & deadlines": rose
@@ -118,6 +126,8 @@ timeline:
     skills:
       - "Dynamical Systems"
       - "Deep Learning"
+      - "Image analysis"
+      - "Cell biology"
       - "Information theory"
       - "Variational methods"
       - "Physics-constrained machine learning"
@@ -148,7 +158,10 @@ timeline:
       - "Bayesian Inference"
       - "Design of Experiments"
       - "Simulation"
+      - "High-speed Microscopy"
       - "PIV"
+      - "Image analysis"
+      - "Cell biology"
       - "Signal Processing"
       - "Time series"
       - "Scientific Software"
@@ -203,6 +216,8 @@ variants:
       - "Numerical methods"
       - "Data quality & validation"
       - "Deep Learning"
+      - "Image analysis"
+      - "PIV"
       - "C++"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
@@ -246,6 +261,8 @@ variants:
       - "Time series"
       - "Statistical modelling"
       - "Signal Processing"
+      - "High-speed Microscopy"
+      - "Image analysis"
       - "Bayesian Inference"
       - "Data Science"
       - "Inverse Problems"
@@ -290,6 +307,10 @@ variants:
       - "Data quality & validation"
       - "Time series"
       - "Signal Processing"
+      - "High-speed Microscopy"
+      - "PIV"
+      - "Image analysis"
+      - "Cell biology"
       - "Scientific Software"
       - "Computational Physics"
       - "Teamwork & collaboration"
@@ -329,6 +350,8 @@ variants:
       - "MCMC methods"
       - "Probabilistic programming"
       - "Deep Learning"
+      - "Image analysis"
+      - "Cell biology"
       - "Statistical modelling"
       - "Python · Julia · R · MATLAB"
       - "Physics-constrained machine learning"
@@ -378,6 +401,8 @@ variants:
       - "Adjoint-based Optimization"
       - "Scientific Software"
       - "Deep Learning"
+      - "High-speed Microscopy"
+      - "PIV"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"
@@ -415,6 +440,8 @@ variants:
       - "Inverse Problems"
       - "Statistical modelling"
       - "Numerical methods"
+      - "High-speed Microscopy"
+      - "Image analysis"
       - "Python · Julia · R · MATLAB"
       - "C++"
       - "Bayesian Inference"
@@ -460,6 +487,10 @@ variants:
       - "Stochastic modelling"
       - "Bayesian Inference"
       - "Deep Learning"
+      - "High-speed Microscopy"
+      - "PIV"
+      - "Image analysis"
+      - "Cell biology"
       - "Python · Julia · R · MATLAB"
       - "Scientific Software"
       - "Teamwork & collaboration"
