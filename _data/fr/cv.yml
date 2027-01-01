@@ -24,7 +24,7 @@ skill_groups:
   - tone: blue
     label: "Données et méthodes"
   - tone: teal
-    label: "Expérimental"
+    label: "Expérimentation"
   - tone: rose
     label: "Compétences transversales"
 
@@ -115,8 +115,8 @@ timeline:
     summary: >-
       Étude de l’émergence des dynamiques collectives dans les systèmes vivants
       par la théorie, la simulation et l’analyse de données, avec des travaux
-      actuels sur les modèles de goulot d’étranglement informationnel des
-      dynamiques de cils et la modélisation guidée par les données.
+      en cours sur les modèles de goulot d’étranglement informationnel de la
+      dynamique ciliaire et la modélisation guidée par les données.
     projects:
       - "InformationBottleneck"
       - "DataDrivenLearning"
@@ -151,9 +151,9 @@ timeline:
       Actions Marie Skłodowska-Curie (MSCA) – ITN PHYMOT (Horizon 2020)
     summary: >-
       Étude des propriétés viscoélastiques des flagelles de <em>C. reinhardtii</em>
-      par expériences haute vitesse, simulation et problèmes inverses,
-      aboutissant à un doctorat avec mention Sobresaliente Cum Laude sous la
-      direction de Marco Polin.
+      par des expériences haute vitesse, la simulation et les problèmes inverses,
+      aboutissant à l’obtention d’un doctorat avec la mention Sobresaliente Cum Laude
+      sous la direction de Marco Polin.
     projects:
       - "RheoFlag"
       - "ExperimentalDesign"
@@ -199,10 +199,10 @@ variants:
     tagline: "Développeur Python · Données et analytique"
     summary: >-
       Physicien computationnel et scientifique des données construisant des
-      flux numériques, des analyses de données et des logiciels scientifiques
-      interactifs en Python. Expérimenté avec les séries temporelles,
-      le traitement du signal et les méthodes numériques, avec une expérience
-      pratique de la création d’outils scientifiques interactifs.
+      chaînes de traitement numériques, des analyses de données et des logiciels
+      scientifiques interactifs en Python. Expérimenté en séries temporelles,
+      traitement du signal et méthodes numériques, avec une expérience pratique
+      de la création d’outils scientifiques interactifs.
     expertise:
       - "Python"
       - "Inférence bayésienne"
@@ -223,14 +223,14 @@ variants:
       - "Communication"
     focus:
       epfl: >-
-        Construction de flux d’analyse et d’outils interactifs pour des données
-        biologiques de grande dimension, incluant réduction de dimension,
-        inférence bayésienne et méthodes d’apprentissage profond.
+        Construction de chaînes d’analyse et d’outils interactifs pour des données
+        biologiques de grande dimension, incluant la réduction de dimension,
+        l’inférence bayésienne et des méthodes d’apprentissage profond.
       imedea: >-
-        Développement de flux de simulation et de traitement de données en
-        Python pour les expériences sur les flagelles, incluant traitement par
-        vélocimétrie par image de particules, analyse de séries temporelles,
-        inférence statistique et une vitrine web pour interagir avec les
+        Développement de chaînes de simulation et de traitement de données en
+        Python pour les expériences sur les flagelles, incluant le traitement par
+        vélocimétrie par image de particules, l’analyse de séries temporelles,
+        l’inférence statistique et un démonstrateur web pour interagir avec les
         modèles.
       kth: >-
         Double diplôme avec ENSTA Paris. Projet de recherche utilisant C++ et
@@ -249,12 +249,13 @@ variants:
         - "ExperimentalDesign"
 
   statistical-production:
-    tagline: "Consultant données et production statistique"
+    tagline: "Consultant en données et production statistique"
     summary: >-
-      Physicien computationnel et scientifique des données avec de l’expérience
-      en analyse de séries temporelles, inférence statistique et flux de
-      travail scientifiques reproductibles. À l’aise avec Python, l’analyse
-      reproductible et la documentation au moyen de logiciels testés.
+      Physicien computationnel et scientifique des données expérimenté en
+      analyse de séries temporelles, en inférence statistique et en chaînes de
+      traitement scientifiques reproductibles. À l’aise avec Python, l’analyse
+      reproductible et la documentation de son travail au moyen de logiciels
+      testés et fonctionnels.
     expertise:
       - "Python"
       - "Inférence bayésienne"
@@ -277,13 +278,13 @@ variants:
     focus:
       epfl: >-
         Analyse de données biologiques de grande dimension avec des méthodes
-        statistiques et informationnelles tout en gardant les analyses
-        reproductibles et validées à chaque étape.
+        statistiques et issues de la théorie de l’information, tout en gardant
+        les analyses reproductibles et validées à chaque étape.
       imedea: >-
-        Construction de flux reproductibles en Python pour le traitement des
-        données et la production statistique dans RheoFlag et FlagSync, des
-        enregistrements bruts aux séries temporelles validées et aux
-        estimations de paramètres.
+        Construction de chaînes de traitement reproductibles en Python pour le
+        traitement des données et la production statistique dans RheoFlag et
+        FlagSync, des enregistrements bruts aux séries temporelles validées et
+        aux estimations de paramètres.
       kth: >-
         Double diplôme avec ENSTA Paris. Statistiques, modélisation
         stochastique et recherche utilisant C++, les méthodes de Monte-Carlo
@@ -352,8 +353,8 @@ variants:
     tagline: "Scientifique des données · Modélisation statistique et apprentissage automatique"
     summary: >-
       Scientifique des données à l’EPFL travaillant à l’intersection de l’inférence
-      bayésienne, de l’inférence de paramètres et de l’apprentissage automatique.
-      Je construis des flux reproductibles pour apprendre des modèles
+      bayésienne, de l’estimation de paramètres et de l’apprentissage automatique.
+      Je construis des chaînes de traitement reproductibles pour apprendre des modèles
       interprétables à partir de données physiques et biologiques complexes.
     expertise:
       - "Python"
@@ -382,7 +383,7 @@ variants:
         interprétables de basse dimension à partir de données biologiques de
         grande dimension.
       imedea: >-
-        Construction de flux d’inférence bayésienne et d’estimation de
+        Construction de chaînes d’inférence bayésienne et d’estimation de
         paramètres combinant simulation, problèmes inverses et traitement du
         signal pour inférer les propriétés viscoélastiques à partir de données
         expérimentales.
@@ -431,13 +432,13 @@ variants:
       - "Communication"
     focus:
       epfl: >-
-        Travail sur des modèles de systèmes dynamiques du comportement
+        Travail sur des modèles de systèmes dynamiques appliqués au comportement
         collectif, combinant inférence variationnelle, théorie de l’information
         et apprentissage profond.
       imedea: >-
         Développement de modèles de simulation et de solveurs de problèmes
         inverses pour des filaments viscoélastiques, incluant la conception
-        expérimentale adjointe et l’inférence bayésienne de paramètres en
+        d’expériences adjointe et l’inférence bayésienne des paramètres en
         Python.
       kth: >-
         Double diplôme avec ENSTA Paris. Projet de recherche utilisant C++, les
@@ -535,9 +536,9 @@ variants:
     focus:
       epfl: >-
         Étude de l’émergence des dynamiques collectives dans les systèmes
-        vivants : analyse par goulot d’étranglement informationnel de réseaux de
-        cils et modélisation guidée par les données pour des dynamiques
-        physiques complexes.
+        vivants : analyse de réseaux de cils par goulot d’étranglement
+        informationnel et modélisation guidée par les données pour des
+        dynamiques physiques complexes.
       imedea: >-
         Étude de la rhéologie active et de la synchronisation hydrodynamique
         des flagelles de <em>C. reinhardtii</em> par expériences haute vitesse,

@@ -7,9 +7,9 @@ title: InformationBottleneck
 order: 4
 eyebrow: "THÉORIE DE L’INFORMATION · BIOPHYSIQUE"
 question: "Quelques variables suffisent-elles à capturer la dynamique essentielle d’une onde métachronale ?"
-description: "Application de méthodes existantes de goulot d’étranglement informationnel exact et variationnel à des enregistrements haute vitesse d’ondes métachronales de Didinium."
+description: "Application de méthodes existantes de goulot d’étranglement informationnel exactes et variationnelles à des enregistrements haute vitesse d’ondes métachronales de Didinium."
 summary: >
-  Les rangées de cils se coordonnent en ondes métachronales voyageant sur la cellule, alors que les enregistrements haute vitesse contiennent bien plus de détail que l’onde elle-même. En appliquant des méthodes existantes de goulot d’étranglement informationnel exact et variationnel, ce projet cherche une représentation de basse dimension de la dynamique des cils de Didinium qui préserve l’information nécessaire pour prédire le mouvement futur tout en écartant le bruit et la redondance. Travaux en cours.
+  Les rangées de cils se coordonnent en ondes métachronales voyageant sur la cellule, alors que les enregistrements haute vitesse contiennent bien plus de détail que l’onde elle-même. En appliquant des méthodes existantes de goulot d’étranglement informationnel exactes et variationnelles, ce projet cherche une représentation de basse dimension de la dynamique des cils de Didinium qui préserve l’information nécessaire pour prédire le mouvement futur tout en écartant le bruit et la redondance. Travaux en cours.
 tags:
   - { label: "Dynamiques collectives", tone: accent }
   - { label: "Dynamique ciliaire", tone: accent }
@@ -29,7 +29,7 @@ tags:
   - { label: "Autonomie et initiative", tone: rose }
 repo: "https://github.com/luc-zorrilla/InformationBottleneck"
 card_image: "/assets/media/projects/informationbottleneck/graphical-abstract.webp"
-card_image_alt: "Résumé graphique sans texte : un kymographe de données réelles d’onde métachronale passe par un goulot d’étranglement plus petit vers un nuage circulaire bruité de points de taille égale dont la couleur évolue dans le sens horaire avec le temps."
+card_image_alt: "Résumé graphique sans texte : un diagramme espace–temps de données réelles d’onde métachronale passe par un goulot d’étranglement plus étroit vers un nuage circulaire bruité de points de taille égale dont la couleur évolue dans le sens horaire avec le temps."
 math: true
 ---
 
@@ -37,11 +37,11 @@ math: true
 
 Les cils sont les appendices microscopiques battants qui déplacent le fluide à la surface des cellules. Sur la surface du cilié *Didinium*, des milliers de cils battent selon un motif voyageant coordonné appelé **onde métachronale**. Les enregistrements haute vitesse capturent cette onde dans l’espace et le temps, mais aussi bien plus : fluctuations locales, variations de forme des cils, changements d’éclairage et bruit. Les enregistrements sont donc de grande dimension, alors que l’onde coordonnée pourrait être gouvernée par seulement quelques variables collectives.
 
-Ce projet pose une question simple : **quelle part de l’enregistrement pouvons-nous écarter tout en conservant l’information nécessaire pour prédire l’évolution de l’onde ?** Pour y répondre, j’applique le **goulot d’étranglement informationnel** (information bottleneck, IB), une méthode rigoureuse pour compresser des données tout en préservant ce qui est *pertinent* pour une tâche de prédiction donnée. Le cadre IB et ses implémentations exacte et variationnelle proviennent des travaux cités (Schmitt et al., 2023) ; ce projet se concentre sur l’application de ces méthodes existantes aux enregistrements d’ondes métachronales de *Didinium*, plutôt que sur le développement des méthodes IB elles-mêmes.
+Ce projet pose une question simple : **quelle part de l’enregistrement pouvons-nous écarter tout en conservant l’information nécessaire pour prédire l’évolution de l’onde ?** Pour y répondre, j’applique le **goulot d’étranglement informationnel** (information bottleneck, IB), une méthode rigoureuse pour compresser des données tout en préservant ce qui est *pertinent* pour une tâche de prédiction donnée. Le cadre IB et ses implémentations exactes et variationnelles proviennent des travaux cités (Schmitt et al., 2023) ; ce projet se concentre sur l’application de ces méthodes existantes aux enregistrements d’ondes métachronales de *Didinium*, plutôt que sur le développement des méthodes IB elles-mêmes.
 
 ## L’idée du goulot d’étranglement informationnel
 
-Supposons que $X$ soit les données observées — par exemple un profil spatial des cils à l’instant $t$ — et $Y$ ce que l’on cherche à prédire, comme le profil à un instant ultérieur $t+\Delta t$. Nous cherchons une représentation compressée $T$ déterminée par $X$ mais dotée de bien moins de degrés de liberté. Le goulot impose deux exigences concurrentes :
+Supposons que $X$ désigne les données observées — par exemple un profil spatial des cils à l’instant $t$ — et $Y$ ce que l’on cherche à prédire, comme le profil à un instant ultérieur $t+\Delta t$. Nous cherchons une représentation compressée $T$ déterminée par $X$ mais dotée de bien moins de degrés de liberté. Le goulot impose deux exigences concurrentes :
 
 - **Compression :** $T$ doit retenir le moins d’information possible sur $X$, en écartant le bruit et les détails redondants. On la mesure par l’information mutuelle $I(X;T)$.
 - **Pertinence :** $T$ doit tout de même conserver l’information sur $X$ qui aide à prédire $Y$. On la mesure par $I(T;Y)$.
@@ -84,15 +84,15 @@ Dans ce projet, nous traitons l’enregistrement haute vitesse du réseau de cil
 
 Pour appliquer le goulot aux enregistrements, j’utilise deux implémentations IB existantes et complémentaires issues des travaux cités :
 
-- **IB exact** (`exactIB/`, `src/exact_IB_utils/`) résout le goulot discret par itérations de Blahut–Arimoto sur des états discrétisés et des opérateurs de transfert. Il fournit des courbes exactes compression–pertinence et des références sur des systèmes simulés comme le double puits, le quadruple puits et l’oscillateur de Stuart–Landau.
-- **IB variationnel** (`variational_ib/`, `src/variational_IB_utils/`) entraîne des encodeurs profonds avec les bornes KL et InfoNCE ci-dessus. Il passe à l’échelle des images et des vidéos et inclut un enregistrement expérimental d’onde périodique unidimensionnelle dans `variational_ib/MW_1D`.
+- **IB exact** (`exactIB/`, `src/exact_IB_utils/`) résout le goulot discret par itérations de Blahut–Arimoto sur des états discrétisés et des opérateurs de transfert. Il fournit des courbes exactes compression–pertinence et des cas de référence sur des systèmes simulés comme le double puits, le quadruple puits et l’oscillateur de Stuart–Landau.
+- **IB variationnel** (`variational_ib/`, `src/variational_IB_utils/`) entraîne des encodeurs profonds avec les bornes KL et InfoNCE ci-dessus. Il s’applique aux images et aux vidéos et inclut un enregistrement expérimental d’onde périodique unidimensionnelle dans `variational_ib/MW_1D`.
 
 Ces implémentations sont héritées du cadre IB des auteurs cités ; la contribution de ce projet réside dans leur application à des enregistrements haute vitesse de *Didinium* et dans l’interprétation des variables de basse dimension obtenues pour la dynamique des ondes métachronales.
 
-En balayant la dimension latente et le compromis compression–pertinence, nous pouvons demander combien de variables suffisent à décrire l’onde métachronale, comparer la dynamique apprise à l’enregistrement complet de grande dimension, et construire une voie guidée par les données de l’imagerie haute vitesse brute à une description dynamique minimale du réseau de cils. Travaux en cours.
+En balayant la dimension latente et le compromis compression–pertinence, nous pouvons demander combien de variables suffisent à décrire l’onde métachronale, comparer la dynamique apprise à l’enregistrement complet de grande dimension, et construire un cheminement guidé par les données, de l’imagerie haute vitesse brute à une description dynamique minimale du réseau de cils. Travaux en cours.
 
 ## Références
 
-- V. F. Geyer, J. Howard et P. Sartori, « Ciliary beating patterns map onto a low-dimensional behavioural space », *Nature Physics* **18**(3), 332–337 (2022). <a href="https://doi.org/10.1038/s41567-021-01446-2" target="_blank" rel="noopener">https://doi.org/10.1038/s41567-021-01446-2</a>. Correction : *Nature Physics* **18**(3), 363 (2022), <a href="https://doi.org/10.1038/s41567-022-01552-9" target="_blank" rel="noopener">https://doi.org/10.1038/s41567-022-01552-9</a>.
+- V. F. Geyer, J. Howard et P. Sartori, « Ciliary beating patterns map onto a low-dimensional behavioural space », *Nature Physics* **18**(3), 332–337 (2022). <a href="https://doi.org/10.1038/s41567-021-01446-2" target="_blank" rel="noopener">https://doi.org/10.1038/s41567-021-01446-2</a>. Correction de l’éditeur : *Nature Physics* **18**(3), 363 (2022), <a href="https://doi.org/10.1038/s41567-022-01552-9" target="_blank" rel="noopener">https://doi.org/10.1038/s41567-022-01552-9</a>.
 - M. S. Schmitt, M. Koch-Janusz, M. Fruchart, D. S. Seara, M. Rust et V. Vitelli, « Information theory for dimensionality reduction in dynamical systems », arXiv:2312.06608 [cond-mat.stat-mech] (2023 ; révisé en 2026). <a href="https://doi.org/10.48550/arXiv.2312.06608" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.2312.06608</a>.
 - **Code :** <a href="https://github.com/luc-zorrilla/InformationBottleneck" target="_blank" rel="noopener">github.com/luc-zorrilla/InformationBottleneck</a>.

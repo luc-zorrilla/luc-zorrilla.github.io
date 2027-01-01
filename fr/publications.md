@@ -54,7 +54,7 @@ description: Publications et prépublications.
                   </div>
                 {% elsif pub.key == "zorrilla2025hydrodynamics" %}
                   <div class="pub-media pub-media--image">
-                    <img src="{{ '/assets/media/projects/flagsync/card-cantilever.webp' | relative_url }}" alt="Cellule de Chlamydomonas avec ses deux flagelles et un fin cantilever bloquant le flux entre eux" width="1450" height="460" loading="lazy" decoding="async">
+                    <img src="{{ '/assets/media/projects/flagsync/card-cantilever.webp' | relative_url }}" alt="Cellule de Chlamydomonas avec ses deux flagelles et un fin microlevier bloquant l’écoulement entre eux" width="1450" height="460" loading="lazy" decoding="async">
                   </div>
                 {% endif %}
               </article>
