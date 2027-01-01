@@ -30,12 +30,14 @@ layout: default
           </div>
         {% endif %}
         <div class="rf-row walkthrough-actions">
-          {% if page.project_url %}
-            <a class="rf-btn rf-btn--primary" href="{{ page.project_url }}" target="_blank" rel="noopener">{{ page.project_label | default: t.project_card.open_project }} ↗</a>
-          {% endif %}
-          {% if page.gui %}
-            <a class="rf-btn{% unless page.project_url %} rf-btn--primary{% endunless %}" href="{{ page.gui }}" target="_blank" rel="noopener">{{ page.gui_label | default: t.project_card.launch_interactive_lab }} ↗</a>
-          {% endif %}
+          {% unless page.hide_hero_showcase_links %}
+            {% if page.project_url %}
+              <a class="rf-btn rf-btn--primary" href="{{ page.project_url }}" target="_blank" rel="noopener">{{ page.project_label | default: t.project_card.open_project }} ↗</a>
+            {% endif %}
+            {% if page.gui %}
+              <a class="rf-btn{% unless page.project_url %} rf-btn--primary{% endunless %}" href="{{ page.gui }}" target="_blank" rel="noopener">{{ page.gui_label | default: t.project_card.launch_interactive_lab }} ↗</a>
+            {% endif %}
+          {% endunless %}
           {% if page.repo %}
             <a class="rf-btn" href="{{ page.repo }}" target="_blank" rel="noopener">{{ t.project_card.source_code }}</a>
           {% endif %}

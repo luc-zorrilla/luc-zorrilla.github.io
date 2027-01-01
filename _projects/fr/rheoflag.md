@@ -27,6 +27,7 @@ tags:
   - { label: "Autonomie et initiative", tone: rose }
 project_url: "https://luc-zorrilla.github.io/RheoFlag/forward/"
 loop_diagram: true
+hide_hero_showcase_links: true
 project_label: "Démonstrateur direct"
 gui: "https://luc-zorrilla.github.io/RheoFlag/inverse/"
 gui_label: "Démonstrateur inverse"
@@ -39,15 +40,15 @@ extra_css: "/assets/css/rheoflag-walkthrough.css"
 
 ## Un filament dans un écoulement
 
-Un filament viscoélastique élancé est encastré à une extrémité et poussé latéralement par un écoulement imposé. L’écoulement le plie, les contraintes élastiques résistent à la flexion et les contraintes visqueuses internes déterminent la vitesse à laquelle sa forme peut changer. Le même équilibre apparaît sous trois formes : une forme pliée stationnaire, une relaxation après une perturbation et une extrémité oscillante dans un écoulement variable dans le temps.
+Un filament viscoélastique élancé est encastré à une extrémité et poussé latéralement par un écoulement imposé. L’écoulement le plie, les contraintes élastiques résistent à la flexion et une combinaison de contraintes visqueuses internes et externes détermine la vitesse à laquelle sa forme peut changer. Nous observons cet équilibre dans trois configurations différentes : une forme pliée stationnaire, une relaxation après une perturbation et une extrémité oscillante dans un écoulement variable dans le temps.
 
-Le **problème direct** prédit la forme à partir de paramètres et d’un écoulement connus. Le **problème inverse** part d’observations et cherche quels paramètres ont pu les produire. Vous pouvez explorer les deux directions dans le [démonstrateur direct](https://luc-zorrilla.github.io/RheoFlag/forward/) et le [démonstrateur inverse](https://luc-zorrilla.github.io/RheoFlag/inverse/). Cette page suit le fil qui les relie, du modèle direct à une recette pratique d’inversion.
+Le **problème direct** prédit la forme à partir de paramètres viscoélastiques et d’un écoulement externe connus. Le **problème inverse** part d’observations et cherche quels paramètres ont pu les produire. Vous pouvez explorer les deux directions dans le [démonstrateur direct](https://luc-zorrilla.github.io/RheoFlag/forward/) et le [démonstrateur inverse](https://luc-zorrilla.github.io/RheoFlag/inverse/). Cette page suit le fil qui les relie, du modèle direct à une recette pratique d’inversion.
 
 ## Contre-flexion : quand le cisaillement résiste à la flexion
 
-Le filament est modélisé comme une chaîne de segments portant des déformations de flexion et de cisaillement. Les formes statiques sont obtenues en résolvant l’équilibre, tandis que les trajectoires dynamiques proviennent de l’intégration des équations du mouvement au cours du temps. À mesure que le nombre de segments augmente, les formes à faible déflexion convergent vers les solutions analytiques.
+Le filament est modélisé comme une chaîne de segments qui peuvent fléchir les uns par rapport aux autres. Les formes statiques sont obtenues en recherchant les solutions d’équilibre d’une équation de bilan des couples, tandis que les trajectoires dynamiques proviennent de l’intégration des équations du mouvement au cours du temps. À mesure que le nombre de segments augmente, les formes à faible déflexion convergent vers les solutions analytiques (non présentées ici).
 
-Un test plus caractéristique est la **contre-flexion**. Si l’on applique un couple au milieu d’un filament résistant au cisaillement, une inflexion supplémentaire apparaît loin du point d’application. L’effet s’accentue lorsque le rapport de rigidité $\beta$, qui mesure l’élasticité de cisaillement par rapport à l’élasticité de flexion, augmente.
+Un test plus caractéristique est la **contre-flexion**. Si l’on plie un filament résistant au cisaillement en son milieu, une inflexion supplémentaire apparaît loin du point d’application. L’effet s’accentue lorsque le rapport de rigidité $\beta$, qui mesure l’élasticité de cisaillement par rapport à l’élasticité de flexion, augmente.
 
 <figure class="rf-walk-figure">
   <img src="{{ '/assets/media/projects/rheoflag/walkthrough/counterbend.webp' | relative_url }}" width="1534" height="911" alt="Formes stationnaires d’un filament sous un couple central pour un rapport de rigidité cisaillement-flexion bêta croissant." loading="lazy" decoding="async">

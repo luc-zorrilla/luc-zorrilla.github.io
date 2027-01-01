@@ -26,6 +26,7 @@ tags:
   - { label: "Autonomy & initiative", tone: rose }
 project_url: "https://luc-zorrilla.github.io/RheoFlag/forward/"
 loop_diagram: true
+hide_hero_showcase_links: true
 project_label: "Forward showcase"
 gui: "https://luc-zorrilla.github.io/RheoFlag/inverse/"
 gui_label: "Inverse showcase"
@@ -38,15 +39,15 @@ extra_css: "/assets/css/rheoflag-walkthrough.css"
 
 ## A filament in flow
 
-A slender viscoelastic filament is clamped at one end and pushed sideways by an imposed flow. The flow bends it, elastic stresses resist the bend, and internal viscous stresses set how quickly its shape can change. The same balance appears in three guises: a steady bent shape, a relaxation after a perturbation, and an oscillating tip in time-varying flow.
+A slender viscoelastic filament is clamped at one end and pushed sideways by an imposed flow. The flow bends it, elastic stresses resist the bend, and a combination of internal and external viscous stresses set how quickly its shape can change. We observe this balance in three different configurations: a steady bent shape, a relaxation after a perturbation, and an oscillating tip in time-varying flow.
 
-The **forward problem** predicts the shape from known parameters and flow. The **inverse problem** starts from observations and asks which parameters could have produced them. You can explore both directions in the [forward showcase](https://luc-zorrilla.github.io/RheoFlag/forward/) and the [inverse showcase](https://luc-zorrilla.github.io/RheoFlag/inverse/). This page follows the story that connects them, from the forward model to a practical inversion recipe.
+The **forward problem** predicts the shape from known viscoelastic parameters and external flow. The **inverse problem** starts from observations and asks which parameters could have produced them. You can explore both directions in the [forward showcase](https://luc-zorrilla.github.io/RheoFlag/forward/) and the [inverse showcase](https://luc-zorrilla.github.io/RheoFlag/inverse/). This page follows the story that connects them, from the forward model to a practical inversion recipe.
 
 ## Counterbend: when shear resists bending
 
-The filament is modelled as a chain of segments that carry bending and shear deformations. Static shapes are found by solving for equilibrium, while dynamic trajectories come from integrating the equations of motion over time. As the number of segments grows, small-deflection shapes converge to the analytical solutions.
+The filament is modelled as a chain of segments which can bend between each other. Static shapes are found by finding the equilibrium solutions of a torque balance equation, while dynamic trajectories come from integrating the equations of motion over time. As the number of segments grows, small-deflection shapes converge to the analytical solutions (not shown here).
 
-A more distinctive check is the **counterbend**. Twist a shear-resistant filament at its middle and an extra inflection develops away from the driven point. The effect becomes more pronounced as shear elasticity grows relative to bending elasticity, measured by the stiffness ratio $\beta$.
+A more distinctive check is the **counterbend**. Bend a shear-resistant filament at its middle and an extra inflection develops away from the driven point. The effect becomes more pronounced as shear elasticity grows relative to bending elasticity, measured by the stiffness ratio $\beta$.
 
 <figure class="rf-walk-figure">
   <img src="{{ '/assets/media/projects/rheoflag/walkthrough/counterbend.webp' | relative_url }}" width="1534" height="911" alt="Stationary filament shapes under a middle torque for increasing shear-to-bending stiffness ratio beta." loading="lazy" decoding="async">
