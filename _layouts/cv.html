@@ -48,6 +48,9 @@ layout: default
             <a href="{{ link.url }}" {% if link.external %}target="_blank" rel="noopener"{% endif %}>{{ link.label }}{% if link.external %} ↗{% endif %}</a>
           {% endfor %}
         </div>
+        <div class="rf-row cv-actions">
+          <a class="rf-btn rf-btn--primary" href="{{ '/assets/cv/luc-zorrilla-cv.pdf' | relative_url }}" download>{{ t.cv.download_pdf }}</a>
+        </div>
       </div>
       <figure class="cv-portrait">
         <img src="{{ '/assets/media/cv/luc-portrait.webp' | relative_url }}" width="480" height="600" alt="{% if lang == 'fr' %}Portrait de Luc Zorrilla souriant, avec un lac et des montagnes en arrière-plan{% else %}Portrait of Luc Zorrilla smiling, with a lake and mountains in the background{% endif %}" loading="eager" decoding="async">
@@ -114,7 +117,7 @@ layout: default
                       {% for project_name in exp_projects %}
                         {% assign project = site.projects | where: "lang", lang | where: "title", project_name | first %}
                         {% if project %}
-                          <a href="{{ project.url | relative_url }}" data-project-link data-project-title="{{ project.title | escape }}" data-project-tags="{{ project.tags | map: 'label' | jsonify | escape }}">{{ project.title }}</a>{% unless forloop.last %} <span class="cv-project-sep" aria-hidden="true">·</span> {% endunless %}
+                          <a{% if project_name == "DataDrivenLearning" %} class="cv-print-exclude"{% endif %} href="{{ project.url | relative_url }}" data-project-link data-project-title="{{ project.title | escape }}" data-project-tags="{{ project.tags | map: 'label' | jsonify | escape }}">{{ project.title }}</a>{% unless forloop.last %} <span class="cv-project-sep" aria-hidden="true">·</span> {% endunless %}
                         {% endif %}
                       {% endfor %}
                     </p>
@@ -172,7 +175,14 @@ layout: default
                 </div>
                 <p class="cv-entry-summary">{{ exp_summary }}</p>
 
-                {% if exp.skills %}
+                {% if exp.funding %}
+                  <p class="cv-entry-funding education-funding">
+                    <span class="cv-funding-tag">{{ t.cv.funding }}</span>
+                    <span>{{ exp.funding }}</span>
+                  </p>
+                {% endif %}
+
+                {% if exp.skills and exp.show_skills_in_cv != false %}
                   {% assign entry_skills_id = "entry-skills-edu-" | append: exp.id %}
                   {% include cv-entry-skills.html skills=exp.skills tones=cv.skill_tones variant=variant id=entry_skills_id label=t.cv.skills_toggle %}
                 {% endif %}

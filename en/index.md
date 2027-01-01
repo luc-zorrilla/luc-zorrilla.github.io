@@ -20,8 +20,12 @@ walkthrough_js: true
     <div class="hero-top">
       <div class="hero-copy">
         <h1>{{ site.title }}</h1>
-        <p class="pitch">I'm a postdoctoral researcher at <a class="hero-inline-link" href="https://www.epfl.ch/labs/lpl/" target="_blank" rel="noopener">EPFL's Living Patterns Lab</a>, working at the intersection of computational physics, scientific software, and data science. I analyze noisy high-dimensional data to model living systems — and build interactive tools that turn numerical methods into experiments anyone can explore.</p>
+        <p class="pitch">I'm a Data Scientist at <a class="hero-inline-link" href="https://www.epfl.ch/labs/lpl/" target="_blank" rel="noopener">EPFL's Living Patterns Lab</a>, working at the intersection of computational physics, scientific software, and data science. I analyze noisy high-dimensional data to model living systems — and build interactive tools that turn numerical methods into experiments anyone can explore.</p>
         <p class="status-line"><span class="rf-dot" aria-hidden="true"></span> Open to roles in mathematical modelling, scientific computing, software engineering, research and data science.</p>
+        <div class="rf-row hero-actions">
+          <a class="rf-btn rf-btn--primary" href="{{ '/assets/cv/luc-zorrilla-cv.pdf' | relative_url }}" download>{{ t.cv.download_pdf }}</a>
+          <a class="rf-btn" href="mailto:luc.zorrilla@epfl.ch">luc.zorrilla@epfl.ch</a>
+        </div>
       </div>
 
       <figure class="hero-media">

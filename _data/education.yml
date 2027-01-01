@@ -1,6 +1,7 @@
 entries:
   - id: phd
-    show_in_cv: false
+    show_in_cv: true
+    show_skills_in_cv: false
     dates: "2021 – 2025"
     role: "PhD in Physics"
     institution: "IMEDEA"
@@ -11,7 +12,8 @@ entries:
       Marie Skłodowska-Curie Actions (MSCA) ITN PHYMOT (Horizon 2020)
     summary: >-
       PhD thesis on the viscoelastic properties of <em>C. reinhardtii</em>
-      flagella, awarded September 2025 with Sobresaliente Cum Laude.
+      flagella, supervised by Marco Polin and awarded September 2025 with
+      Sobresaliente Cum Laude.
     paragraph: >-
       My doctoral research focused on the viscoelastic properties of
       <em>Chlamydomonas reinhardtii</em> flagella under the supervision of
@@ -127,9 +129,9 @@ entries:
   - id: cpge
     show_in_cv: false
     dates: "2015 – 2017"
-    role: "Mathematics & Physics track"
-    institution: "Classes préparatoires aux grandes écoles"
-    place: "France"
+    role: "Classes préparatoires — Mathematics & Physics track"
+    institution: "Lycée Gustave Eiffel"
+    place: "Bordeaux, France"
     summary: >-
       Two-year intensive programme in advanced mathematics and physics,
       equivalent to the first two years of a bachelor's degree.

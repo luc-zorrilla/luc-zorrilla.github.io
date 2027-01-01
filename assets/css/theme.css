@@ -205,6 +205,25 @@
 }
 .rf-btn--purple:hover { color: #fff; box-shadow: 0 0 26px #8b5cf655; }
 .rf-btn--small { padding: 0.42rem 0.85rem; font-size: 0.82rem; }
+.rf-btn--disabled,
+.rf-btn[aria-disabled="true"] {
+  background: #94a3b824;
+  border-color: #94a3b84d;
+  color: var(--rf-muted);
+  box-shadow: none;
+  cursor: not-allowed;
+  pointer-events: none;
+  filter: saturate(0.4);
+  opacity: 0.82;
+}
+.rf-btn--disabled:hover,
+.rf-btn[aria-disabled="true"]:hover {
+  background: #94a3b824;
+  border-color: #94a3b84d;
+  color: var(--rf-muted);
+  transform: none;
+  box-shadow: none;
+}
 
 /* Chips, labels, text helpers -------------------------------------------- */
 .rf-chip {

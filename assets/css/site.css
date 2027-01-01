@@ -187,6 +187,7 @@ body { margin: 0; }
   border-bottom-color: var(--rf-accent);
   text-decoration: none;
 }
+.hero-actions { margin-top: 1.1rem; }
 .hero .status-line {
   color: var(--rf-muted);
   font-size: 0.95rem;
@@ -1002,6 +1003,8 @@ body { margin: 0; }
 .cv-location { display: inline-flex; align-items: center; gap: 0.45rem; color: var(--rf-text-soft); }
 .cv-contact a { color: var(--rf-text-soft); border-bottom: 1px solid #ffffff26; }
 .cv-contact a:hover { color: var(--rf-accent); border-bottom-color: var(--rf-accent); text-decoration: none; }
+.cv-actions { margin-top: 1rem; }
+.about-cv-link { margin: 0.75rem 0 0; }
 
 .cv-skills-band { padding: 1rem 1.15rem; margin-top: clamp(2rem, 4vw, 2.75rem); }
 .cv-skills-band:hover, .cv-skills-band:focus-within { transform: none; border-color: var(--rf-border); }
@@ -1325,7 +1328,79 @@ a.cv-skill-chip:hover { border-color: var(--rf-accent); color: var(--rf-text); t
 .site-footer a { color: var(--rf-text-soft); }
 .site-footer a:hover { color: var(--rf-accent); }
 
+/* Print ------------------------------------------------------------------ */
+@page {
+  margin: 14mm 14mm 16mm;
+}
 @media print {
-  .site-header, .site-footer, .hero .actions, .rf-btn { display: none !important; }
-  .rf-section { padding-block: 1rem; }
+  html { scroll-behavior: auto; }
+  :root,
+  .rf-root {
+    --rf-bg: #ffffff;
+    --rf-bg-alt: #ffffff;
+    --rf-surface: #ffffff;
+    --rf-surface-2: #f3f5f8;
+    --rf-text: #111827;
+    --rf-text-soft: #1f2937;
+    --rf-muted: #4b5563;
+    --rf-border: #d1d5db;
+    --rf-border-strong: #9ca3af;
+    --rf-glass: transparent;
+    --rf-accent: #0c6b58;
+    --rf-lime: #3f6212;
+    --rf-purple: #5b21b6;
+    --rf-orange: #9a3412;
+    --rf-glow: none;
+    --rf-shadow: none;
+  }
+  html, body, .rf-root {
+    background: #fff !important;
+    color: #111827 !important;
+  }
+  .site-header, .site-footer, .hero-actions, .hero .actions, .rf-btn,
+  .cv-actions, .cv-portrait, .cv-info-link, .skill-projects-status,
+  .walkthrough-actions, .walkthrough-toc, .walkthrough-pager,
+  .cv-skills-toggle, .project-skills-toggle, video, .hero-media,
+  .card-showcase, .card-image-link {
+    display: none !important;
+  }
+  .rf-section { padding-block: 1rem !important; }
+  .rf-shell { width: auto; max-width: none; margin-inline: 0; }
+  .hero, .walkthrough-hero { border-color: #d1d5db !important; }
+  .rf-grid-bg, .rf-glow-purple, .rf-glow-orange { background: #fff !important; }
+  .rf-card, .cv-entry-card, .cv-skills-band, .cv-info-card,
+  .rf-card--glow, .rf-card--accent-bar, .sw-panel {
+    background: #fff !important;
+    border-color: #d1d5db !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    transform: none !important;
+  }
+  .rf-card--accent-bar::before { display: none !important; }
+  .rf-chip, .hero-pill, .cv-skill-chip {
+    color: #111827 !important;
+    background: #f3f5f8 !important;
+    border-color: #9ca3af !important;
+  }
+  .cv-page, .cv-page * {
+    color: #111827 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    border-color: #cbd5e1 !important;
+  }
+  .cv-timeline { padding-left: 0 !important; }
+  .cv-timeline::before, .cv-entry-dot { display: none !important; }
+  .cv-entry-skills[hidden],
+  .project-skills-panel[hidden],
+  [data-skills-panel][hidden] {
+    display: flex !important;
+  }
+  .cv-print-exclude, .cv-project-sep { display: none !important; }
+  .cv-entry-projects { gap: 0.25rem 0.6rem !important; }
+  .cv-entry, .cv-entry-card, .education-card, .cv-info-card,
+  .cv-skills-band, .project-skills-block {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
 }

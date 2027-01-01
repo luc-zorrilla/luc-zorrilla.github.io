@@ -39,6 +39,9 @@ layout: default
           {% if page.repo %}
             <a class="rf-btn" href="{{ page.repo }}" target="_blank" rel="noopener">{{ t.project_card.source_code }}</a>
           {% endif %}
+          {% if page.work_in_progress %}
+            <span class="rf-btn rf-btn--disabled" aria-disabled="true">{{ t.project_card.work_in_progress }}</span>
+          {% endif %}
           {% if page.paper %}
             <a class="rf-btn" href="{{ page.paper }}" target="_blank" rel="noopener">{{ t.project_card.read_paper }}</a>
           {% endif %}

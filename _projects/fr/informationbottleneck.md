@@ -27,7 +27,7 @@ tags:
   - { label: "Résolution de problèmes", tone: rose }
   - { label: "Souci du détail et qualité des données", tone: rose }
   - { label: "Autonomie et initiative", tone: rose }
-repo: "https://github.com/luc-zorrilla/InformationBottleneck"
+work_in_progress: true
 card_image: "/assets/media/projects/informationbottleneck/graphical-abstract.webp"
 card_image_alt: "Résumé graphique sans texte : un diagramme espace–temps de données réelles d’onde métachronale passe par un goulot d’étranglement plus étroit vers un nuage circulaire bruité de points de taille égale dont la couleur évolue dans le sens horaire avec le temps."
 math: true
@@ -95,4 +95,4 @@ En balayant la dimension latente et le compromis compression–pertinence, nous 
 
 - V. F. Geyer, J. Howard et P. Sartori, « Ciliary beating patterns map onto a low-dimensional behavioural space », *Nature Physics* **18**(3), 332–337 (2022). <a href="https://doi.org/10.1038/s41567-021-01446-2" target="_blank" rel="noopener">https://doi.org/10.1038/s41567-021-01446-2</a>. Correction de l’éditeur : *Nature Physics* **18**(3), 363 (2022), <a href="https://doi.org/10.1038/s41567-022-01552-9" target="_blank" rel="noopener">https://doi.org/10.1038/s41567-022-01552-9</a>.
 - M. S. Schmitt, M. Koch-Janusz, M. Fruchart, D. S. Seara, M. Rust et V. Vitelli, « Information theory for dimensionality reduction in dynamical systems », arXiv:2312.06608 [cond-mat.stat-mech] (2023 ; révisé en 2026). <a href="https://doi.org/10.48550/arXiv.2312.06608" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.2312.06608</a>.
-- **Code :** <a href="https://github.com/luc-zorrilla/InformationBottleneck" target="_blank" rel="noopener">github.com/luc-zorrilla/InformationBottleneck</a>.
+- **Code :** pas encore de lien.

@@ -20,8 +20,12 @@ walkthrough_js: true
     <div class="hero-top">
       <div class="hero-copy">
         <h1>{{ site.title }}</h1>
-        <p class="pitch">Je suis chercheur postdoctoral au <a class="hero-inline-link" href="https://www.epfl.ch/labs/lpl/" target="_blank" rel="noopener">Living Patterns Lab de l’EPFL</a>, à l’intersection de la physique computationnelle, du logiciel scientifique et de la science des données. J’analyse des données bruitées et de grande dimension pour modéliser les systèmes vivants — et je construis des outils interactifs qui transforment les méthodes numériques en expériences que chacun peut explorer.</p>
+        <p class="pitch">Je suis scientifique des données au <a class="hero-inline-link" href="https://www.epfl.ch/labs/lpl/" target="_blank" rel="noopener">Living Patterns Lab de l’EPFL</a>, à l’intersection de la physique computationnelle, du logiciel scientifique et de la science des données. J’analyse des données bruitées et de grande dimension pour modéliser les systèmes vivants — et je construis des outils interactifs qui transforment les méthodes numériques en expériences que chacun peut explorer.</p>
         <p class="status-line"><span class="rf-dot" aria-hidden="true"></span> Ouvert aux postes en modélisation mathématique, calcul scientifique, ingénierie logicielle, recherche et science des données.</p>
+        <div class="rf-row hero-actions">
+          <a class="rf-btn rf-btn--primary" href="{{ '/assets/cv/luc-zorrilla-cv.pdf' | relative_url }}" download>{{ t.cv.download_pdf }}</a>
+          <a class="rf-btn" href="mailto:luc.zorrilla@epfl.ch">luc.zorrilla@epfl.ch</a>
+        </div>
       </div>
 
       <figure class="hero-media">
