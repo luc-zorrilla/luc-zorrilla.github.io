@@ -208,3 +208,23 @@
     transition: none;
   }
 }
+
+/* CV core-skill linkage to entry Skills panels ---------------------------- */
+.cv-band-head {
+  flex-wrap: wrap;
+}
+.cv-entry-skills [data-skill-pill].is-skill-match {
+  border-color: var(--rf-accent);
+  background: #05df7226;
+  color: var(--rf-text);
+  font-weight: 600;
+  box-shadow: 0 0 0 1px #7ee2a866, 0 0 18px #05df7238;
+}
+.cv-entry-skills [data-skill-pill].is-skill-match::after {
+  content: " ✓";
+  margin-left: 0.3rem;
+  color: var(--rf-accent);
+  font-size: 0.82em;
+  font-weight: 700;
+  line-height: 1;
+}
