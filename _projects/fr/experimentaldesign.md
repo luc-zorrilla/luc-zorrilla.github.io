@@ -11,7 +11,7 @@ description: "Conception optimale d’expériences avec inférence bayésienne a
 summary: >
   Conception optimale d’expériences avec inférence bayésienne de modèles accélérée par la méthode adjointe. Implémentations Python de problèmes de conception d’expériences pour Poisson 1D et Poisson sphérique. Travaux en cours.
 tags:
-  - { label: "Plan d’expériences", tone: orange }
+  - { label: "Plan d’expériences", tone: teal }
   - { label: "Inférence bayésienne", tone: orange }
   - { label: "Optimisation adjointe", tone: orange }
   - { label: "Python", tone: purple }

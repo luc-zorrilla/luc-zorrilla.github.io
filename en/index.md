@@ -30,8 +30,7 @@ walkthrough_js: true
 
     <div class="hero-pills" data-pill-pack aria-label="{{ t.home.skills_aria }}">
       <span class="hero-pill hero-pill--accent">Computational Physics</span>
-      <span class="hero-pill hero-pill--accent">Scientific Software</span>
-      <span class="hero-pill hero-pill--accent">Data Science</span>
+      <span class="hero-pill hero-pill--purple">Scientific Software</span>
       <span class="hero-pill hero-pill--purple">Python</span>
       <span class="hero-pill hero-pill--purple">Julia</span>
       <span class="hero-pill hero-pill--purple">R</span>

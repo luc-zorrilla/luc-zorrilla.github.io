@@ -29,7 +29,6 @@ entries:
         description: "High-speed experiments, PIV, and time-series analysis of flagellar synchronisation."
     skills:
       - "Computational Physics"
-      - "Simulation"
       - "Inverse Problems"
       - "Bayesian Inference"
       - "Design of Experiments"
@@ -146,7 +145,5 @@ entries:
       - title: "Physics modelling"
         description: "Theoretical and applied physics problems connecting mathematical methods to physical systems."
     skills:
-      - "Mathematics"
-      - "Physics"
       - "Analytical reasoning"
       - "Problem-solving"

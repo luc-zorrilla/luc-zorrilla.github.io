@@ -31,7 +31,6 @@ entries:
         description: "Expériences haute vitesse, vélocimétrie par image de particules et analyse de séries temporelles de la synchronisation des flagelles."
     skills:
       - "Physique computationnelle"
-      - "Simulation"
       - "Problèmes inverses"
       - "Inférence bayésienne"
       - "Plan d’expériences"
@@ -152,7 +151,5 @@ entries:
       - title: "Modélisation en physique"
         description: "Problèmes de physique théorique et appliquée reliant les méthodes mathématiques aux systèmes physiques."
     skills:
-      - "Mathématiques"
-      - "Physique"
       - "Raisonnement analytique"
       - "Résolution de problèmes"

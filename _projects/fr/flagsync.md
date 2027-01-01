@@ -17,7 +17,7 @@ tags:
   - { label: "Biologie cellulaire", tone: teal }
   - { label: "Séries temporelles", tone: blue }
   - { label: "Traitement du signal", tone: blue }
-  - { label: "Synchronisation", tone: blue }
+  - { label: "Synchronisation", tone: accent }
   - { label: "Python", tone: purple }
   - { label: "Travail d’équipe et collaboration", tone: rose }
   - { label: "Respect des délais et livrables", tone: rose }

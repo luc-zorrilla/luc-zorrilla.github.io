@@ -12,10 +12,8 @@ description: "RheoFlag : simulation de filaments viscoélastiques et inférence 
 summary: >
   Comment un filament viscoélastique se plie-t-il, se relaxe-t-il et répond-il à un écoulement — et comment retrouver ses propriétés matérielles à partir de nos observations ? Nous implémentons ici un modèle de filament viscoélastique soumis à un champ d’écoulement externe, que nous utilisons comme données de référence pour résoudre un problème inverse qui retrouve les paramètres du modèle. Démonstrateur exécutable en ligne, ou application complète sur ordinateur (Python). Bientôt en cours de révision scientifique.
 tags:
-  - { label: "Simulation", tone: orange }
   - { label: "Problème inverse", tone: orange }
   - { label: "Inférence de paramètres", tone: orange }
-  - { label: "Logiciel", tone: purple }
   - { label: "Python", tone: purple }
   - { label: "Vite", tone: purple }
   - { label: "Travail d’équipe et collaboration", tone: rose }

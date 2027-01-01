@@ -16,7 +16,7 @@ tags:
   - { label: "Cell biology", tone: teal }
   - { label: "Time series", tone: blue }
   - { label: "Signal Processing", tone: blue }
-  - { label: "Synchronisation", tone: blue }
+  - { label: "Synchronisation", tone: accent }
   - { label: "Python", tone: purple }
   - { label: "Teamwork & collaboration", tone: rose }
   - { label: "Project delivery & deadlines", tone: rose }

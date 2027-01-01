@@ -9,11 +9,11 @@ profile:
 
 skill_groups:
   - tone: accent
-    label: "Research"
-  - tone: purple
-    label: "Programming & software"
+    label: "Physics & modelling"
   - tone: orange
     label: "Mathematical & statistical"
+  - tone: purple
+    label: "Programming & software"
   - tone: blue
     label: "Data & ML"
   - tone: teal
@@ -24,7 +24,6 @@ skill_groups:
 core_skills:
   - "Computational Physics"
   - "Scientific Software"
-  - "Data Science"
   - "Python"
   - "Julia"
   - "R"
@@ -45,20 +44,10 @@ core_skills:
 
 skill_tones:
   "Computational Physics": accent
-  "Scientific Software": accent
-  "Data Science": accent
   "Theoretical Biophysics": accent
   "Active & Soft Matter": accent
   "Collective Dynamics": accent
-
-  "Python": purple
-  "Julia": purple
-  "R": purple
-  "MATLAB": purple
-  "C++": purple
-  "pandas": purple
-  "Vite": purple
-  "Software": purple
+  "Synchronisation": accent
 
   "Inverse Problems": orange
   "Inverse Problem": orange
@@ -73,10 +62,7 @@ skill_tones:
   "Dimensionality Reduction": orange
   "PCA": orange
   "Information theory": orange
-  "Design of Experiments": orange
-  "Numerical methods": orange
   "Dynamical Systems": orange
-  "Simulation": orange
   "Statistical modelling": orange
   "Stochastic modelling": orange
   "Stochastic calculus": orange
@@ -84,31 +70,37 @@ skill_tones:
   "Complex analysis": orange
   "Distribution Theory": orange
   "Probability Theory": orange
-  "Financial analysis": orange
-  "Mathematics": orange
-  "Analytical reasoning": orange
+
+  "Scientific Software": purple
+  "Python": purple
+  "Julia": purple
+  "R": purple
+  "MATLAB": purple
+  "C++": purple
+  "pandas": purple
+  "Vite": purple
 
   "Deep Learning": blue
   "Physics-constrained machine learning": blue
   "Time series": blue
   "Signal Processing": blue
-  "Synchronisation": blue
   "Data quality & validation": blue
   "Statistical production workflow": blue
 
+  "Design of Experiments": teal
   "High-speed Microscopy": teal
   "PIV": teal
   "Image analysis": teal
   "Cell biology": teal
 
+  "Financial analysis": rose
+  "Analytical reasoning": rose
   "Teamwork & collaboration": rose
   "Project delivery & deadlines": rose
   "Communication": rose
   "Project Management": rose
   "Accountability": rose
   "Problem-solving": rose
-
-  "Physics": accent
 
 timeline:
   - id: epfl
@@ -161,7 +153,6 @@ timeline:
       - "Inverse Problems"
       - "Bayesian Inference"
       - "Design of Experiments"
-      - "Simulation"
       - "High-speed Microscopy"
       - "PIV"
       - "Image analysis"
@@ -215,11 +206,9 @@ variants:
       - "R"
       - "MATLAB"
       - "pandas"
-      - "Data Science"
       - "Scientific Software"
       - "Time series"
       - "Signal Processing"
-      - "Numerical methods"
       - "Data quality & validation"
       - "Deep Learning"
       - "Image analysis"
@@ -273,7 +262,6 @@ variants:
       - "High-speed Microscopy"
       - "Image analysis"
       - "Bayesian Inference"
-      - "Data Science"
       - "Inverse Problems"
       - "Scientific Software"
       - "Teamwork & collaboration"
@@ -308,7 +296,6 @@ variants:
       and clear synthesis of results. I build visualisations and interactive
       tools that make findings accessible.
     core_skills:
-      - "Data Science"
       - "Python"
       - "Julia"
       - "R"
@@ -357,7 +344,6 @@ variants:
       Bayesian inference, and machine learning. I build reproducible workflows
       to learn interpretable models from complex physical and biological data.
     core_skills:
-      - "Data Science"
       - "Bayesian Inference"
       - "MCMC methods"
       - "Probabilistic programming"
@@ -454,10 +440,8 @@ variants:
     core_skills:
       - "Computational Physics"
       - "Scientific Software"
-      - "Simulation"
       - "Inverse Problems"
       - "Statistical modelling"
-      - "Numerical methods"
       - "High-speed Microscopy"
       - "Image analysis"
       - "Python"
@@ -504,7 +488,6 @@ variants:
       - "Active & Soft Matter"
       - "Collective Dynamics"
       - "Dynamical Systems"
-      - "Simulation"
       - "Stochastic modelling"
       - "Bayesian Inference"
       - "Deep Learning"

@@ -10,11 +10,11 @@ profile:
 
 skill_groups:
   - tone: accent
-    label: "Recherche"
-  - tone: purple
-    label: "Programmation et logiciel"
+    label: "Physique et modélisation"
   - tone: orange
     label: "Mathématiques et statistiques"
+  - tone: purple
+    label: "Programmation et logiciel"
   - tone: blue
     label: "Données et ML"
   - tone: teal
@@ -25,7 +25,6 @@ skill_groups:
 core_skills:
   - "Physique computationnelle"
   - "Logiciel scientifique"
-  - "Science des données"
   - "Python"
   - "Julia"
   - "R"
@@ -46,20 +45,10 @@ core_skills:
 
 skill_tones:
   "Physique computationnelle": accent
-  "Logiciel scientifique": accent
-  "Science des données": accent
   "Biophysique théorique": accent
   "Matière active et molle": accent
   "Dynamique collective": accent
-
-  "Python": purple
-  "Julia": purple
-  "R": purple
-  "MATLAB": purple
-  "C++": purple
-  "pandas": purple
-  "Vite": purple
-  "Logiciel": purple
+  "Synchronisation": accent
 
   "Problèmes inverses": orange
   "Problème inverse": orange
@@ -73,10 +62,7 @@ skill_tones:
   "Réduction de dimension": orange
   "ACP": orange
   "Théorie de l’information": orange
-  "Plan d’expériences": orange
-  "Méthodes numériques": orange
   "Systèmes dynamiques": orange
-  "Simulation": orange
   "Modélisation statistique": orange
   "Modélisation stochastique": orange
   "Calcul stochastique": orange
@@ -84,24 +70,31 @@ skill_tones:
   "Analyse complexe": orange
   "Théorie des distributions": orange
   "Théorie des probabilités": orange
-  "Analyse financière": orange
-  "Mathématiques": orange
-  "Raisonnement analytique": orange
-  "Physique": accent
+
+  "Logiciel scientifique": purple
+  "Python": purple
+  "Julia": purple
+  "R": purple
+  "MATLAB": purple
+  "C++": purple
+  "pandas": purple
+  "Vite": purple
 
   "Apprentissage profond": blue
   "Apprentissage automatique contraint par la physique": blue
   "Séries temporelles": blue
   "Traitement du signal": blue
-  "Synchronisation": blue
   "Qualité et validation des données": blue
   "Flux de production statistique": blue
 
+  "Plan d’expériences": teal
   "Microscopie haute vitesse": teal
   "Vélocimétrie par image de particules": teal
   "Analyse d’images": teal
   "Biologie cellulaire": teal
 
+  "Analyse financière": rose
+  "Raisonnement analytique": rose
   "Travail d’équipe et collaboration": rose
   "Respect des délais et livrables": rose
   "Communication": rose
@@ -162,7 +155,6 @@ timeline:
       - "Problèmes inverses"
       - "Inférence bayésienne"
       - "Plan d’expériences"
-      - "Simulation"
       - "Microscopie haute vitesse"
       - "Vélocimétrie par image de particules"
       - "Analyse d’images"
@@ -217,11 +209,9 @@ variants:
       - "R"
       - "MATLAB"
       - "pandas"
-      - "Science des données"
       - "Logiciel scientifique"
       - "Séries temporelles"
       - "Traitement du signal"
-      - "Méthodes numériques"
       - "Qualité et validation des données"
       - "Apprentissage profond"
       - "Analyse d’images"
@@ -278,7 +268,6 @@ variants:
       - "Microscopie haute vitesse"
       - "Analyse d’images"
       - "Inférence bayésienne"
-      - "Science des données"
       - "Problèmes inverses"
       - "Logiciel scientifique"
       - "Travail d’équipe et collaboration"
@@ -316,7 +305,6 @@ variants:
       résultats. Je construis des visualisations et des outils interactifs qui
       rendent les résultats accessibles.
     core_skills:
-      - "Science des données"
       - "Python"
       - "Julia"
       - "R"
@@ -367,7 +355,6 @@ variants:
       Je construis des flux reproductibles pour apprendre des modèles
       interprétables à partir de données physiques et biologiques complexes.
     core_skills:
-      - "Science des données"
       - "Inférence bayésienne"
       - "Méthodes de Monte-Carlo par chaînes de Markov"
       - "Programmation probabiliste"
@@ -470,10 +457,8 @@ variants:
     core_skills:
       - "Physique computationnelle"
       - "Logiciel scientifique"
-      - "Simulation"
       - "Problèmes inverses"
       - "Modélisation statistique"
-      - "Méthodes numériques"
       - "Microscopie haute vitesse"
       - "Analyse d’images"
       - "Python"
@@ -521,7 +506,6 @@ variants:
       - "Matière active et molle"
       - "Dynamique collective"
       - "Systèmes dynamiques"
-      - "Simulation"
       - "Modélisation stochastique"
       - "Inférence bayésienne"
       - "Apprentissage profond"
