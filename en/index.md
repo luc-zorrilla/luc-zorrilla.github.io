@@ -36,7 +36,7 @@ walkthrough_js: true
       <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Inverse Problem" aria-pressed="false">Inverse Problem</button>
       <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Deep Learning" aria-pressed="false">Deep Learning</button>
       <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Image analysis" aria-pressed="false">Image analysis</button>
-      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Physics-constrained machine learning" aria-pressed="false">Physics-constrained machine learning</button>
+      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Data-driven modelling" aria-pressed="false">Data-driven modelling</button>
       <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Python" aria-pressed="false">Python</button>
       <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Teamwork &amp; collaboration" aria-pressed="false">Teamwork &amp; collaboration</button>
       <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Project delivery &amp; deadlines" aria-pressed="false">Project delivery &amp; deadlines</button>

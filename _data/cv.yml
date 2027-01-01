@@ -32,7 +32,7 @@ core_skills:
   - "Variational methods"
   - "Python"
   - "Deep Learning"
-  - "Physics-constrained machine learning"
+  - "Data-driven modelling"
   - "Design of Experiments"
   - "High-speed Microscopy"
   - "PIV"
@@ -70,7 +70,6 @@ skill_tones:
   "MATLAB": purple
 
   "Deep Learning": blue
-  "Physics-constrained machine learning": blue
   "Signal Processing": blue
   "Time series": blue
   "Data-driven modelling": blue
@@ -104,7 +103,7 @@ timeline:
     summary: >-
       Studying how collective dynamics emerge in living systems through theory,
       simulation, and data analysis, with current work on information-bottleneck
-      models of cilia dynamics and physics-constrained learning.
+      models of cilia dynamics and data-driven modelling.
     projects:
       - "InformationBottleneck"
       - "DataDrivenLearning"
@@ -118,7 +117,11 @@ timeline:
       - "Optimisation"
       - "Variational methods"
       - "Python"
-      - "Physics-constrained machine learning"
+      - "Data-driven modelling"
+      - "Model discovery"
+      - "Low-dimensional models"
+      - "Sparse regression"
+      - "Stochastic dynamics"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"
@@ -315,7 +318,7 @@ variants:
       - "Information theory"
       - "Variational methods"
       - "Deep Learning"
-      - "Physics-constrained machine learning"
+      - "Data-driven modelling"
       - "Dimensionality Reduction"
       - "Image analysis"
       - "Cell biology"
@@ -325,7 +328,7 @@ variants:
       - "Communication"
     focus:
       epfl: >-
-        Developing information-bottleneck and physics-constrained learning
+        Developing information-bottleneck and data-driven modelling
         methods to extract interpretable low-dimensional models from
         high-dimensional biological data.
       imedea: >-
@@ -363,7 +366,7 @@ variants:
       - "Design of Experiments"
       - "Optimisation"
       - "Variational methods"
-      - "Physics-constrained machine learning"
+      - "Data-driven modelling"
       - "Deep Learning"
       - "High-speed Microscopy"
       - "PIV"
@@ -406,7 +409,7 @@ variants:
       - "Adjoint-based Optimization"
       - "Variational methods"
       - "Dynamical Systems"
-      - "Physics-constrained machine learning"
+      - "Data-driven modelling"
       - "High-speed Microscopy"
       - "Image analysis"
       - "Python"
@@ -449,7 +452,7 @@ variants:
       - "Parameter Inference"
       - "Information theory"
       - "Variational methods"
-      - "Physics-constrained machine learning"
+      - "Data-driven modelling"
       - "Deep Learning"
       - "High-speed Microscopy"
       - "PIV"
@@ -462,8 +465,8 @@ variants:
     focus:
       epfl: >-
         Studying how collective dynamics emerge in living systems:
-        information-bottleneck analysis of cilia arrays and physics-constrained
-        learning for complex physical dynamics.
+        information-bottleneck analysis of cilia arrays and data-driven
+        modelling for complex physical dynamics.
       imedea: >-
         Investigated active rheology and hydrodynamic synchronisation of
         <em>C. reinhardtii</em> flagella using high-speed experiments, simulation,

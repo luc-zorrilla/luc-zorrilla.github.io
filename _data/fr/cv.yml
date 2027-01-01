@@ -33,7 +33,7 @@ core_skills:
   - "Méthodes variationnelles"
   - "Python"
   - "Apprentissage profond"
-  - "Apprentissage automatique contraint par la physique"
+  - "Modélisation guidée par les données"
   - "Plan d’expériences"
   - "Microscopie haute vitesse"
   - "Vélocimétrie par image de particules"
@@ -71,7 +71,6 @@ skill_tones:
   "MATLAB": purple
 
   "Apprentissage profond": blue
-  "Apprentissage automatique contraint par la physique": blue
   "Traitement du signal": blue
   "Séries temporelles": blue
   "Modélisation guidée par les données": blue
@@ -106,7 +105,7 @@ timeline:
       Étude de l’émergence des dynamiques collectives dans les systèmes vivants
       par la théorie, la simulation et l’analyse de données, avec des travaux
       actuels sur les modèles de goulot d’étranglement informationnel des
-      dynamiques de cils et l’apprentissage contraint par la physique.
+      dynamiques de cils et la modélisation guidée par les données.
     projects:
       - "InformationBottleneck"
       - "DataDrivenLearning"
@@ -120,7 +119,11 @@ timeline:
       - "Optimisation"
       - "Méthodes variationnelles"
       - "Python"
-      - "Apprentissage automatique contraint par la physique"
+      - "Modélisation guidée par les données"
+      - "Découverte de modèles"
+      - "Modèles de basse dimension"
+      - "Régression parcimonieuse"
+      - "Dynamique stochastique"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
@@ -327,7 +330,7 @@ variants:
       - "Théorie de l’information"
       - "Méthodes variationnelles"
       - "Apprentissage profond"
-      - "Apprentissage automatique contraint par la physique"
+      - "Modélisation guidée par les données"
       - "Réduction de dimension"
       - "Analyse d’images"
       - "Biologie cellulaire"
@@ -338,7 +341,7 @@ variants:
     focus:
       epfl: >-
         Développement de méthodes de goulot d’étranglement informationnel et
-        d’apprentissage contraint par la physique pour extraire des modèles
+        de modélisation guidée par les données pour extraire des modèles
         interprétables de basse dimension à partir de données biologiques de
         grande dimension.
       imedea: >-
@@ -378,7 +381,7 @@ variants:
       - "Plan d’expériences"
       - "Optimisation"
       - "Méthodes variationnelles"
-      - "Apprentissage automatique contraint par la physique"
+      - "Modélisation guidée par les données"
       - "Apprentissage profond"
       - "Microscopie haute vitesse"
       - "Vélocimétrie par image de particules"
@@ -424,7 +427,7 @@ variants:
       - "Optimisation adjointe"
       - "Méthodes variationnelles"
       - "Systèmes dynamiques"
-      - "Apprentissage automatique contraint par la physique"
+      - "Modélisation guidée par les données"
       - "Microscopie haute vitesse"
       - "Analyse d’images"
       - "Python"
@@ -468,7 +471,7 @@ variants:
       - "Inférence de paramètres"
       - "Théorie de l’information"
       - "Méthodes variationnelles"
-      - "Apprentissage automatique contraint par la physique"
+      - "Modélisation guidée par les données"
       - "Apprentissage profond"
       - "Microscopie haute vitesse"
       - "Vélocimétrie par image de particules"
@@ -482,7 +485,7 @@ variants:
       epfl: >-
         Étude de l’émergence des dynamiques collectives dans les systèmes
         vivants : analyse par goulot d’étranglement informationnel de réseaux de
-        cils et apprentissage contraint par la physique pour des dynamiques
+        cils et modélisation guidée par les données pour des dynamiques
         physiques complexes.
       imedea: >-
         Étude de la rhéologie active et de la synchronisation hydrodynamique

@@ -36,7 +36,7 @@ walkthrough_js: true
       <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Problème inverse" aria-pressed="false">Problème inverse</button>
       <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Apprentissage profond" aria-pressed="false">Apprentissage profond</button>
       <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Analyse d’images" aria-pressed="false">Analyse d’images</button>
-      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Apprentissage automatique contraint par la physique" aria-pressed="false">Apprentissage automatique contraint par la physique</button>
+      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Modélisation guidée par les données" aria-pressed="false">Modélisation guidée par les données</button>
       <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Python" aria-pressed="false">Python</button>
       <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Travail d’équipe et collaboration" aria-pressed="false">Travail d’équipe et collaboration</button>
       <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Respect des délais et livrables" aria-pressed="false">Respect des délais et livrables</button>
