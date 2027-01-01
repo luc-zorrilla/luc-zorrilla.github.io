@@ -29,14 +29,15 @@ walkthrough_js: true
     </div>
 
     <div class="hero-pills" data-pill-pack aria-label="{{ t.home.skills_aria }}">
-      <button type="button" class="hero-pill hero-pill--accent skill-project-trigger" data-skill-pill data-skill="Computational Physics" aria-pressed="false" aria-describedby="skill-projects-hint">Computational Physics</button>
-      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Scientific Software" aria-pressed="false" aria-describedby="skill-projects-hint">Scientific Software</button>
-      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Python" aria-pressed="false" aria-describedby="skill-projects-hint">Python</button>
-      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Julia" aria-pressed="false" aria-describedby="skill-projects-hint">Julia</button>
-      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="R" aria-pressed="false" aria-describedby="skill-projects-hint">R</button>
-      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="MATLAB" aria-pressed="false" aria-describedby="skill-projects-hint">MATLAB</button>
-      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Inverse Problems" aria-pressed="false" aria-describedby="skill-projects-hint">Inverse Problems</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Dynamical Systems" aria-pressed="false" aria-describedby="skill-projects-hint">Dynamical Systems</button>
+      <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Design of Experiments" aria-pressed="false" aria-describedby="skill-projects-hint">Design of Experiments</button>
       <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Bayesian Inference" aria-pressed="false" aria-describedby="skill-projects-hint">Bayesian Inference</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Information theory" aria-pressed="false" aria-describedby="skill-projects-hint">Information theory</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Inverse Problem" aria-pressed="false" aria-describedby="skill-projects-hint">Inverse Problem</button>
+      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Deep Learning" aria-pressed="false" aria-describedby="skill-projects-hint">Deep Learning</button>
+      <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Image analysis" aria-pressed="false" aria-describedby="skill-projects-hint">Image analysis</button>
+      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Physics-constrained machine learning" aria-pressed="false" aria-describedby="skill-projects-hint">Physics-constrained machine learning</button>
+      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Python" aria-pressed="false" aria-describedby="skill-projects-hint">Python</button>
       <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Teamwork &amp; collaboration" aria-pressed="false" aria-describedby="skill-projects-hint">Teamwork &amp; collaboration</button>
       <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Project delivery &amp; deadlines" aria-pressed="false" aria-describedby="skill-projects-hint">Project delivery &amp; deadlines</button>
       <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Communication" aria-pressed="false" aria-describedby="skill-projects-hint">Communication</button>
