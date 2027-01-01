@@ -2,7 +2,7 @@
 {% assign lang = project.lang | default: "en" %}
 {% assign t = site.data.i18n[lang] %}
 {% assign project_link = project.project_url | default: project.url %}
-<article class="rf-card {% if project.accent %}rf-card--glow{% else %}rf-card--accent-bar{% endif %}{% if project.loop_diagram %} rf-card--showcase{% endif %}">
+<article class="rf-card {% if project.accent %}rf-card--glow{% else %}rf-card--accent-bar{% endif %}{% if project.loop_diagram %} rf-card--showcase{% endif %}" data-project-card data-project-title="{{ project.title | escape }}" data-project-tags="{{ project.tags | map: 'label' | jsonify | escape }}">
   <h3 class="card-title">
     {% if project.coming_soon %}
       {{ project.title }}
