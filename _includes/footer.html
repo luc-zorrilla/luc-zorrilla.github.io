@@ -1,12 +1,16 @@
+{% assign lang = page.lang | default: "en" %}
+{% assign t = site.data.i18n[lang] %}
+{% assign site_desc = t.site_description | default: site.description %}
+{% assign rheo_path = "/" | append: lang | append: "/projects/rheoflag/" %}
 <footer class="site-footer">
   <div class="rf-shell site-footer-inner">
-    <span>{{ site.title }} · {{ site.description }}</span>
+    <span>{{ site.title }} · {{ site_desc }}</span>
     <span class="site-footer-links">
-      <span class="site-footer-label">Contact</span>
+      <span class="site-footer-label">{{ t.footer.contact }}</span>
       {% for link in site.data.links.footer %}
         <a href="{{ link.url }}" {% if link.external %}target="_blank" rel="noopener"{% endif %}>{{ link.label }}</a>
       {% endfor %}
-      <a href="{{ '/projects/rheoflag/' | absolute_url }}">RheoFlag ↗</a>
+      <a href="{{ rheo_path | absolute_url }}">RheoFlag ↗</a>
     </span>
   </div>
 </footer>

@@ -59,9 +59,25 @@ body { margin: 0; }
   text-decoration: none;
 }
 .site-links a[aria-current="page"] { border-bottom: 1px solid var(--rf-accent); }
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: 0.35rem;
+  font-family: var(--rf-font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+.lang-switch a { color: var(--rf-muted); padding-block: 0.2rem; }
+.lang-switch a:hover { color: var(--rf-accent); text-decoration: none; }
+.lang-current { color: var(--rf-accent); }
+.lang-sep { color: var(--rf-border-strong); }
 @media (max-width: 640px) {
   .site-nav { gap: 0.75rem; flex-wrap: wrap; padding-block: 0.7rem; }
   .site-links { gap: 0.35rem 1rem; flex-wrap: wrap; width: 100%; margin-left: 0; }
+  .lang-switch { margin-left: auto; }
 }
 
 /* Hero ------------------------------------------------------------------- */

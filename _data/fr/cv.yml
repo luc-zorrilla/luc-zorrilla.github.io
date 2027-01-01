@@ -1,0 +1,508 @@
+profile:
+  name: Luc Zorrilla
+  tagline: "Physicien computationnel et scientifique des données"
+  location: "Lausanne, Suisse"
+  summary: >-
+    Scientifique au Living Patterns Laboratory de l’EPFL, travaillant à la
+    croisée de la physique computationnelle, de l’analyse de données et du
+    logiciel scientifique. Je transforme des données complexes et bruitées en
+    modèles et outils faciles à explorer, tester et partager.
+
+skill_groups:
+  - tone: accent
+    label: "Domaines et recherche"
+  - tone: purple
+    label: "Programmation et logiciel"
+  - tone: orange
+    label: "Mathématiques et statistiques"
+  - tone: blue
+    label: "Données, apprentissage automatique et expérimental"
+  - tone: rose
+    label: "Compétences transversales"
+
+core_skills:
+  - "Physique computationnelle"
+  - "Logiciel scientifique"
+  - "Science des données"
+  - "Python · Julia · R · MATLAB"
+  - "Problèmes inverses"
+  - "Inférence bayésienne"
+  - "C++"
+  - "pandas"
+  - "Apprentissage profond"
+  - "Méthodes de Monte-Carlo par chaînes de Markov"
+  - "Travail d’équipe et collaboration"
+  - "Respect des délais et livrables"
+  - "Communication"
+
+skill_tones:
+  "Physique computationnelle": accent
+  "Logiciel scientifique": accent
+  "Science des données": accent
+  "Biophysique théorique": accent
+  "Matière active et molle": accent
+  "Dynamique collective": accent
+
+  "Python · Julia · R · MATLAB": purple
+  "Python": purple
+  "Matlab": purple
+  "C++": purple
+  "pandas": purple
+  "Vite": purple
+  "Logiciel": purple
+
+  "Problèmes inverses": orange
+  "Problème inverse": orange
+  "Inférence bayésienne": orange
+  "Inférence de paramètres": orange
+  "Méthodes de Monte-Carlo par chaînes de Markov": orange
+  "Programmation probabiliste": orange
+  "Optimisation": orange
+  "Méthodes variationnelles": orange
+  "Optimisation adjointe": orange
+  "Réduction de dimension": orange
+  "ACP": orange
+  "Théorie de l’information": orange
+  "Plan d’expériences": orange
+  "Méthodes numériques": orange
+  "Systèmes dynamiques": orange
+  "Simulation": orange
+  "Modélisation statistique": orange
+  "Modélisation stochastique": orange
+  "Calcul stochastique": orange
+  "Éléments finis": orange
+  "Analyse complexe": orange
+  "Théorie des distributions": orange
+  "Théorie des probabilités": orange
+  "Analyse financière": orange
+  "Mathématiques": orange
+  "Raisonnement analytique": orange
+  "Physique": accent
+
+  "Apprentissage profond": blue
+  "Apprentissage automatique contraint par la physique": blue
+  "Enregistrement haute vitesse": blue
+  "Microscopie": blue
+  "Vélocimétrie par image de particules": blue
+  "Séries temporelles": blue
+  "Traitement du signal": blue
+  "Synchronisation": blue
+  "Qualité et validation des données": blue
+  "Flux de production statistique": blue
+
+  "Travail d’équipe et collaboration": rose
+  "Respect des délais et livrables": rose
+  "Communication": rose
+  "Gestion de projet": rose
+  "Responsabilité": rose
+  "Résolution de problèmes": rose
+
+timeline:
+  - id: epfl
+    dates: "2026 – présent"
+    dates_exact: "2026 – présent"
+    role: "Scientifique"
+    institution: "EPFL"
+    institution_full: "École polytechnique fédérale de Lausanne"
+    institution_url: "https://www.epfl.ch/labs/lpl/"
+    lab: "Living Patterns Laboratory"
+    place: "Lausanne, Suisse"
+    summary: >-
+      Étude de l’émergence des dynamiques collectives dans les systèmes vivants
+      par la théorie, la simulation et l’analyse de données, avec des travaux
+      actuels sur les modèles de goulot d’étranglement informationnel des
+      dynamiques de cils et l’apprentissage contraint par la physique.
+    projects:
+      - "InformationBottleneck"
+      - "DataDrivenLearning"
+    skills:
+      - "Systèmes dynamiques"
+      - "Apprentissage profond"
+      - "Théorie de l’information"
+      - "Méthodes variationnelles"
+      - "Apprentissage automatique contraint par la physique"
+      - "Python"
+      - "Qualité et validation des données"
+      - "Travail d’équipe et collaboration"
+      - "Respect des délais et livrables"
+      - "Communication"
+
+  - id: imedea
+    dates: "2021 – 2025"
+    dates_exact: "2021 – sept. 2025"
+    role: "Chercheur doctoral en physique"
+    institution: "IMEDEA (UIB–CSIC)"
+    institution_full: "Institut Mediterrani d'Estudis Avançats"
+    institution_url: "https://imedea.uib-csic.es/en/"
+    place: "Esporles / Palma, Espagne"
+    summary: >-
+      Étude des propriétés viscoélastiques des flagelles de <em>C. reinhardtii</em>
+      par expériences haute vitesse, simulation et problèmes inverses,
+      aboutissant à un doctorat avec mention Sobresaliente Cum Laude sous la
+      direction de Marco Polin.
+    projects:
+      - "RheoFlag"
+      - "ExperimentalDesign"
+      - "FlagSync"
+    skills:
+      - "Problèmes inverses"
+      - "Inférence bayésienne"
+      - "Plan d’expériences"
+      - "Simulation"
+      - "Vélocimétrie par image de particules"
+      - "Traitement du signal"
+      - "Séries temporelles"
+      - "Logiciel scientifique"
+      - "Python"
+      - "Travail d’équipe et collaboration"
+      - "Respect des délais et livrables"
+      - "Communication"
+
+project_extras:
+  "InformationBottleneck":
+    - "ACP"
+    - "Qualité et validation des données"
+  "DataDrivenLearning":
+    - "Qualité et validation des données"
+  "RheoFlag":
+    - "Flux de production statistique"
+    - "Qualité et validation des données"
+  "ExperimentalDesign":
+    - "Qualité et validation des données"
+  "FlagSync":
+    - "pandas"
+    - "Flux de production statistique"
+    - "Qualité et validation des données"
+
+publications:
+  - "zorrilla2025hydrodynamics"
+  - "metra2021temperature"
+
+languages:
+  - label: "Français"
+    level: "Langue maternelle"
+  - label: "Anglais"
+    level: "Courant"
+  - label: "Espagnol"
+    level: "Courant"
+
+variants:
+  data-python:
+    tagline: "Développeur Python · Données et analytique"
+    summary: >-
+      Physicien computationnel et scientifique des données construisant des
+      flux numériques, des analyses de données et des logiciels scientifiques
+      interactifs en Python. Expérimenté avec pandas, les séries temporelles,
+      le traitement du signal et les méthodes numériques, avec une expérience
+      pratique du développement de logiciels scientifiques.
+    core_skills:
+      - "Python · Julia · R · MATLAB"
+      - "pandas"
+      - "Science des données"
+      - "Logiciel scientifique"
+      - "Séries temporelles"
+      - "Traitement du signal"
+      - "Méthodes numériques"
+      - "Qualité et validation des données"
+      - "Apprentissage profond"
+      - "C++"
+      - "Travail d’équipe et collaboration"
+      - "Respect des délais et livrables"
+      - "Communication"
+    focus:
+      epfl: >-
+        Construction de flux d’analyse et d’outils interactifs pour des données
+        biologiques de grande dimension, incluant réduction de dimension,
+        inférence bayésienne et méthodes d’apprentissage profond.
+      imedea: >-
+        Développement de flux de simulation et de traitement de données en
+        Python pour les expériences sur les flagelles, incluant traitement par
+        vélocimétrie par image de particules, analyse de séries temporelles,
+        inférence statistique et une vitrine web pour interagir avec les
+        modèles.
+      kth: >-
+        Double diplôme avec ENSTA Paris. Projet de recherche utilisant C++ et
+        la programmation probabiliste ; mémoire de master sur des modèles de
+        génétique statistique des distributions de génomes viraux.
+      ensta: >-
+        Diplôme d’ingénieur français, double diplôme avec KTH. Mathématiques
+        appliquées, probabilités, optimisation et calcul scientifique.
+    project_order:
+      epfl:
+        - "InformationBottleneck"
+        - "DataDrivenLearning"
+      imedea:
+        - "FlagSync"
+        - "RheoFlag"
+        - "ExperimentalDesign"
+
+  statistical-production:
+    tagline: "Consultant données et production statistique"
+    summary: >-
+      Physicien computationnel et scientifique des données avec de l’expérience
+      en modélisation statistique, analyse de séries temporelles et flux de
+      travail scientifiques reproductibles. À l’aise avec R et Python, la
+      qualité et la validation des données, et la documentation des analyses
+      au moyen de logiciels fonctionnels.
+    core_skills:
+      - "Python · Julia · R · MATLAB"
+      - "Flux de production statistique"
+      - "Qualité et validation des données"
+      - "Séries temporelles"
+      - "Modélisation statistique"
+      - "Traitement du signal"
+      - "Inférence bayésienne"
+      - "Science des données"
+      - "Problèmes inverses"
+      - "Logiciel scientifique"
+      - "Travail d’équipe et collaboration"
+      - "Respect des délais et livrables"
+      - "Communication"
+    focus:
+      epfl: >-
+        Analyse de données biologiques de grande dimension avec des méthodes
+        statistiques et informationnelles tout en maintenant la qualité et la
+        validation des données à chaque étape de l’analyse.
+      imedea: >-
+        Construction de flux reproductibles en Python pour le traitement des
+        données et la production statistique dans RheoFlag et FlagSync, des
+        enregistrements bruts aux séries temporelles validées et aux
+        estimations de paramètres.
+      kth: >-
+        Double diplôme avec ENSTA Paris. Statistiques, modélisation
+        stochastique et recherche utilisant C++, les méthodes de Monte-Carlo
+        par chaînes de Markov et la programmation probabiliste.
+    project_order:
+      epfl:
+        - "InformationBottleneck"
+        - "DataDrivenLearning"
+      imedea:
+        - "RheoFlag"
+        - "FlagSync"
+        - "ExperimentalDesign"
+
+  data-analyst:
+    tagline: "Analyste de données · Python scientifique"
+    summary: >-
+      Physicien computationnel et scientifique des données expérimenté dans
+      l’analyse exploratoire d’ensembles de données complexes, le Python
+      scientifique, la modélisation statistique et la synthèse claire des
+      résultats. Je construis des visualisations et des outils interactifs qui
+      rendent les résultats accessibles.
+    core_skills:
+      - "Science des données"
+      - "Python · Julia · R · MATLAB"
+      - "pandas"
+      - "Apprentissage profond"
+      - "Réduction de dimension"
+      - "Qualité et validation des données"
+      - "Séries temporelles"
+      - "Traitement du signal"
+      - "Logiciel scientifique"
+      - "Physique computationnelle"
+      - "Travail d’équipe et collaboration"
+      - "Respect des délais et livrables"
+      - "Communication"
+    focus:
+      epfl: >-
+        Exploration d’ensembles de données de grande dimension avec l’ACP, les
+        méthodes variationnelles et l’apprentissage profond pour identifier une
+        structure de basse dimension dans des dynamiques collectives complexes.
+      imedea: >-
+        Combinaison de microscopie haute vitesse, de vélocimétrie par image de
+        particules, d’analyse de séries temporelles, de traitement du signal et
+        de modélisation statistique pour tester des hypothèses sur la
+        synchronisation des flagelles.
+      kth: >-
+        Double diplôme avec ENSTA Paris. Mémoire de master sur des modèles de
+        génétique statistique des distributions de génomes viraux ; projet de
+        recherche en C++ et programmation probabiliste.
+    project_order:
+      epfl:
+        - "InformationBottleneck"
+        - "DataDrivenLearning"
+      imedea:
+        - "FlagSync"
+        - "RheoFlag"
+        - "ExperimentalDesign"
+
+  data-scientist:
+    tagline: "Scientifique des données · Modélisation statistique et apprentissage automatique"
+    summary: >-
+      Scientifique à l’EPFL travaillant à l’intersection de la modélisation
+      statistique, de l’inférence bayésienne et de l’apprentissage automatique.
+      Je construis des flux reproductibles pour apprendre des modèles
+      interprétables à partir de données physiques et biologiques complexes.
+    core_skills:
+      - "Science des données"
+      - "Inférence bayésienne"
+      - "Méthodes de Monte-Carlo par chaînes de Markov"
+      - "Programmation probabiliste"
+      - "Apprentissage profond"
+      - "Modélisation statistique"
+      - "Python · Julia · R · MATLAB"
+      - "Apprentissage automatique contraint par la physique"
+      - "Problèmes inverses"
+      - "Qualité et validation des données"
+      - "Travail d’équipe et collaboration"
+      - "Respect des délais et livrables"
+      - "Communication"
+    focus:
+      epfl: >-
+        Développement de méthodes de goulot d’étranglement informationnel et
+        d’apprentissage contraint par la physique pour extraire des modèles
+        interprétables de basse dimension à partir de données biologiques de
+        grande dimension.
+      imedea: >-
+        Construction de flux d’inférence bayésienne et d’estimation de
+        paramètres combinant simulation, modélisation statistique et
+        traitement du signal pour inférer les propriétés viscoélastiques à
+        partir de données expérimentales.
+      kth: >-
+        Double diplôme avec ENSTA Paris. Mémoire de master sur des modèles de
+        génétique statistique des distributions de génomes viraux ; projet de
+        recherche utilisant les méthodes de Monte-Carlo par chaînes de Markov,
+        la programmation probabiliste et C++.
+    project_order:
+      epfl:
+        - "InformationBottleneck"
+        - "DataDrivenLearning"
+      imedea:
+        - "RheoFlag"
+        - "ExperimentalDesign"
+        - "FlagSync"
+
+  computational-physicist:
+    tagline: "Physicien computationnel · Mathématiques appliquées"
+    summary: >-
+      Physicien computationnel travaillant sur les systèmes dynamiques, les
+      problèmes inverses et l’inférence probabiliste. Je développe du code de
+      simulation et des algorithmes statistiques en Python et C++ pour
+      comprendre des systèmes physiques et biologiques complexes.
+    core_skills:
+      - "Physique computationnelle"
+      - "Python · Julia · R · MATLAB"
+      - "C++"
+      - "Systèmes dynamiques"
+      - "Inférence bayésienne"
+      - "Méthodes de Monte-Carlo par chaînes de Markov"
+      - "Programmation probabiliste"
+      - "Problèmes inverses"
+      - "Optimisation adjointe"
+      - "Logiciel scientifique"
+      - "Apprentissage profond"
+      - "Travail d’équipe et collaboration"
+      - "Respect des délais et livrables"
+      - "Communication"
+    focus:
+      epfl: >-
+        Travail sur des modèles de systèmes dynamiques du comportement
+        collectif, combinant inférence variationnelle, théorie de l’information
+        et apprentissage profond.
+      imedea: >-
+        Développement de modèles de simulation et de solveurs de problèmes
+        inverses pour des filaments viscoélastiques, incluant la conception
+        expérimentale adjointe et l’inférence bayésienne de paramètres en
+        Python.
+      kth: >-
+        Double diplôme avec ENSTA Paris. Projet de recherche utilisant C++, les
+        méthodes de Monte-Carlo par chaînes de Markov et la programmation
+        probabiliste ; parcours de physique théorique.
+    project_order:
+      epfl:
+        - "InformationBottleneck"
+        - "DataDrivenLearning"
+      imedea:
+        - "RheoFlag"
+        - "ExperimentalDesign"
+        - "FlagSync"
+
+  molecular-modeling:
+    tagline: "Physicien computationnel · Simulation et méthodes inverses"
+    summary: >-
+      Physicien computationnel avec de l’expérience en modélisation de
+      systèmes continus et biophysiques, en résolution de problèmes inverses et
+      en développement de logiciels scientifiques. Solide formation en physique
+      statistique, simulation et inférence de modèles guidée par les données.
+    core_skills:
+      - "Physique computationnelle"
+      - "Logiciel scientifique"
+      - "Simulation"
+      - "Problèmes inverses"
+      - "Modélisation statistique"
+      - "Méthodes numériques"
+      - "Python · Julia · R · MATLAB"
+      - "C++"
+      - "Inférence bayésienne"
+      - "Qualité et validation des données"
+      - "Travail d’équipe et collaboration"
+      - "Respect des délais et livrables"
+      - "Communication"
+    focus:
+      epfl: >-
+        Application de méthodes de physique statistique et de théorie de
+        l’information à des systèmes dynamiques de grande dimension, avec
+        inférence variationnelle et modélisation guidée par les données.
+      imedea: >-
+        Développement de modèles de filaments continus et viscoélastiques, de
+        code de simulation et de méthodes inverses pour inférer les paramètres
+        matériels à partir d’observations expérimentales.
+      kth: >-
+        Double diplôme avec ENSTA Paris. Parcours de physique théorique avec
+        recherche utilisant C++, les méthodes de Monte-Carlo par chaînes de
+        Markov et la programmation probabiliste.
+    project_order:
+      epfl:
+        - "InformationBottleneck"
+        - "DataDrivenLearning"
+      imedea:
+        - "RheoFlag"
+        - "ExperimentalDesign"
+        - "FlagSync"
+    exact_dates: true
+
+  theoretical-biophysics:
+    tagline: "Biophysique théorique et computationnelle"
+    summary: >-
+      Scientifique à l’EPFL travaillant sur les dynamiques collectives dans les
+      systèmes vivants, des flagelles actifs aux réseaux de cils. Je combine
+      modélisation stochastique, simulation et apprentissage profond pour relier
+      les interactions microscopiques au comportement émergent.
+    core_skills:
+      - "Biophysique théorique"
+      - "Matière active et molle"
+      - "Dynamique collective"
+      - "Systèmes dynamiques"
+      - "Simulation"
+      - "Modélisation stochastique"
+      - "Inférence bayésienne"
+      - "Apprentissage profond"
+      - "Python · Julia · R · MATLAB"
+      - "Logiciel scientifique"
+      - "Travail d’équipe et collaboration"
+      - "Respect des délais et livrables"
+      - "Communication"
+    focus:
+      epfl: >-
+        Étude de l’émergence des dynamiques collectives dans les systèmes
+        vivants : analyse par goulot d’étranglement informationnel de réseaux de
+        cils et apprentissage contraint par la physique pour des dynamiques
+        physiques complexes.
+      imedea: >-
+        Étude de la rhéologie active et de la synchronisation hydrodynamique
+        des flagelles de <em>C. reinhardtii</em> par expériences haute vitesse,
+        simulation et inférence bayésienne.
+      kth: >-
+        Double diplôme avec ENSTA Paris. Parcours de physique théorique ;
+        mémoire de master sur des modèles de génétique statistique des
+        distributions de génomes viraux ; projet de recherche utilisant C++,
+        les méthodes de Monte-Carlo par chaînes de Markov et la programmation
+        probabiliste.
+    project_order:
+      epfl:
+        - "InformationBottleneck"
+        - "DataDrivenLearning"
+      imedea:
+        - "FlagSync"
+        - "RheoFlag"
+        - "ExperimentalDesign"

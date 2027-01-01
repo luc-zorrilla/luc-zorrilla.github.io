@@ -1,6 +1,8 @@
-<nav class="sw-loop" aria-label="RheoFlag forward and inverse showcases">
+{% assign lang = include.lang | default: page.lang | default: "en" %}
+{% assign t = site.data.i18n[lang] %}
+<nav class="sw-loop" aria-label="{{ t.rheoflag_loop.aria_label }}">
   <div class="sw-loop-pane sw-loop-pane--params">
-    <span class="sw-loop-pane-label">Parameters</span>
+    <span class="sw-loop-pane-label">{{ t.rheoflag_loop.parameters }}</span>
     <svg class="sw-loop-glyph" viewBox="0 0 160 90" aria-hidden="true" focusable="false">
       <ellipse cx="80" cy="45" rx="62" ry="37" fill="none" stroke="#8b5cf6" stroke-opacity=".16" stroke-width="1.2"/>
       <ellipse cx="80" cy="45" rx="41" ry="24" fill="none" stroke="#8b5cf6" stroke-opacity=".28" stroke-width="1.2"/>
@@ -14,12 +16,12 @@
   </div>
 
   <a class="sw-loop-route sw-loop-route--forward" href="{{ include.forward_url }}" target="_blank" rel="noopener">
-    <span class="sw-loop-label">Forward showcase</span>
+    <span class="sw-loop-label">{{ t.rheoflag_loop.forward_showcase }}</span>
     <span class="sw-loop-arrow" aria-hidden="true"></span>
   </a>
 
   <div class="sw-loop-pane sw-loop-pane--filament">
-    <span class="sw-loop-pane-label">Filament</span>
+    <span class="sw-loop-pane-label">{{ t.rheoflag_loop.filament }}</span>
     <svg class="sw-loop-glyph" viewBox="0 0 160 90" aria-hidden="true" focusable="false">
       <g fill="none" stroke="#ff9d3c" stroke-width="1.1" stroke-linecap="round">
         <path d="M 24 52 Q 72 52 126 82" stroke-opacity=".14"/>
@@ -27,7 +29,7 @@
         <path d="M 24 52 Q 72 52 143 61" stroke-opacity=".20"/>
         <path d="M 24 52 Q 72 52 145 50" stroke-opacity=".16"/>
         <path d="M 24 52 Q 72 52 142 39" stroke-opacity=".20"/>
-        <path d="M 24 52 Q 72 51 135 28" stroke-opacity=".23"/>
+        <path d="M 24 52 Q 71 51 135 28" stroke-opacity=".23"/>
         <path d="M 24 52 Q 70 51 124 18" stroke-opacity=".16"/>
       </g>
       <path d="M 24 52 Q 71 50 134 26" fill="none" stroke="#ff9d3c" stroke-opacity=".16" stroke-width="7" stroke-linecap="round"/>
@@ -40,7 +42,7 @@
   </div>
 
   <a class="sw-loop-route sw-loop-route--inverse" href="{{ include.inverse_url }}" target="_blank" rel="noopener">
-    <span class="sw-loop-label">Inverse showcase</span>
+    <span class="sw-loop-label">{{ t.rheoflag_loop.inverse_showcase }}</span>
     <span class="sw-loop-arrow" aria-hidden="true"></span>
   </a>
 </nav>

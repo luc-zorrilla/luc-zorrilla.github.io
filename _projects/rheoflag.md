@@ -1,4 +1,6 @@
 ---
+lang: en
+alternate: /fr/projects/rheoflag/
 layout: walkthrough
 title: RheoFlag
 hero_title: "Rheology of Viscoelastic filaments"

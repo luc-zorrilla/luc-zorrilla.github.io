@@ -1,4 +1,6 @@
 ---
+lang: en
+alternate: /fr/projects/flagsync/
 layout: walkthrough
 title: FlagSync
 order: 2

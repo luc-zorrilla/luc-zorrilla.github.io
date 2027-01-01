@@ -1,7 +1,7 @@
 ---
-layout: cv
+layout: redirect
 title: "CV — Computational physicist"
-description: "Tailored CV for computational physicist and applied mathematician roles."
-cv_variant: computational-physicist
+redirect_to: "/en/cv/computational-physicist/"
+permalink: "/cv/computational-physicist/"
 noindex: true
 ---

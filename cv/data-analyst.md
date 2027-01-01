@@ -1,7 +1,7 @@
 ---
-layout: cv
+layout: redirect
 title: "CV — Data analyst"
-description: "Tailored CV for data analyst roles."
-cv_variant: data-analyst
+redirect_to: "/en/cv/data-analyst/"
+permalink: "/cv/data-analyst/"
 noindex: true
 ---

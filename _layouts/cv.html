@@ -1,7 +1,14 @@
 ---
 layout: default
 ---
+{% assign lang = page.lang | default: "en" %}
+{% assign t = site.data.i18n[lang] %}
 {% assign cv = site.data.cv %}
+{% assign education_data = site.data.education %}
+{% if lang == "fr" %}
+  {% assign cv = site.data.fr.cv %}
+  {% assign education_data = site.data.fr.education %}
+{% endif %}
 {% assign variant = cv.variants[page.cv_variant] %}
 
 {% assign tagline = cv.profile.tagline %}
@@ -12,11 +19,13 @@ layout: default
   {% assign summary = variant.summary | default: summary %}
   {% assign core_skills = variant.core_skills | default: core_skills %}
 {% endif %}
+{% assign education_path = "/" | append: lang | append: "/education/" %}
+{% assign publications_path = "/" | append: lang | append: "/publications/" %}
 
 <section class="rf-section cv-page">
   <div class="rf-shell cv-shell">
     <header class="cv-header">
-      <p class="rf-eyebrow">Curriculum vitae</p>
+      <p class="rf-eyebrow">{{ t.cv.eyebrow }}</p>
       <h1 class="cv-name">{{ cv.profile.name }}</h1>
       <p class="cv-tagline">{{ tagline }}</p>
       <p class="cv-summary">{{ summary }}</p>
@@ -30,7 +39,7 @@ layout: default
 
     <section class="cv-skills-band rf-card" aria-labelledby="cv-core-skills">
       <div class="cv-band-head">
-        <h2 id="cv-core-skills" class="cv-section-label">Core skills</h2>
+        <h2 id="cv-core-skills" class="cv-section-label">{{ t.cv.core_skills }}</h2>
       </div>
       <div class="cv-skill-groups">
         {% for group in cv.skill_groups %}
@@ -58,7 +67,7 @@ layout: default
 
     <section class="cv-section" aria-labelledby="cv-experience-title">
       <div class="cv-section-head">
-        <h2 id="cv-experience-title">Experience</h2>
+        <h2 id="cv-experience-title">{{ t.cv.experience }}</h2>
       </div>
       <ol class="cv-timeline">
         {% for exp in cv.timeline %}
@@ -88,9 +97,9 @@ layout: default
 
               {% if exp_projects %}
                 <p class="cv-entry-projects">
-                  <span class="cv-projects-label">Projects</span>
+                  <span class="cv-projects-label">{{ t.cv.projects_label }}</span>
                   {% for project_name in exp_projects %}
-                    {% assign project = site.projects | where: "title", project_name | first %}
+                    {% assign project = site.projects | where: "lang", lang | where: "title", project_name | first %}
                     {% if project %}
                       <a href="{{ project.url | relative_url }}">{{ project.title }}</a>{% unless forloop.last %} <span class="cv-project-sep" aria-hidden="true">·</span> {% endunless %}
                     {% endif %}
@@ -101,9 +110,9 @@ layout: default
               {% if exp.skills %}
                 <div class="cv-entry-skills">
                   {% if variant %}
-                    {% include cv-skill-pills.html skills=exp.skills variant=variant %}
+                    {% include cv-skill-pills.html skills=exp.skills tones=cv.skill_tones variant=variant %}
                   {% else %}
-                    {% include cv-skill-pills.html skills=exp.skills %}
+                    {% include cv-skill-pills.html skills=exp.skills tones=cv.skill_tones %}
                   {% endif %}
                 </div>
               {% endif %}
@@ -115,11 +124,11 @@ layout: default
 
     <section class="cv-section" aria-labelledby="cv-education-title">
       <div class="cv-section-head">
-        <h2 id="cv-education-title">Education</h2>
-        <a class="rf-link cv-info-link" href="{{ '/education/' | relative_url }}">More detail →</a>
+        <h2 id="cv-education-title">{{ t.cv.education }}</h2>
+        <a class="rf-link cv-info-link" href="{{ education_path | relative_url }}">{{ t.cv.more_detail }}</a>
       </div>
       <ol class="cv-timeline">
-        {% for exp in site.data.education.entries %}
+        {% for exp in education_data.entries %}
           {% if exp.show_in_cv %}
             {% assign exp_summary = exp.summary %}
             {% if variant %}
@@ -145,9 +154,9 @@ layout: default
                 {% if exp.skills %}
                   <div class="cv-entry-skills">
                     {% if variant %}
-                      {% include cv-skill-pills.html skills=exp.skills variant=variant %}
+                      {% include cv-skill-pills.html skills=exp.skills tones=cv.skill_tones variant=variant %}
                     {% else %}
-                      {% include cv-skill-pills.html skills=exp.skills %}
+                      {% include cv-skill-pills.html skills=exp.skills tones=cv.skill_tones %}
                     {% endif %}
                   </div>
                 {% endif %}
@@ -160,7 +169,7 @@ layout: default
 
     <div class="cv-bottom">
       <section class="rf-card cv-info-card" aria-labelledby="cv-languages-title">
-        <h2 id="cv-languages-title" class="cv-section-label">Languages</h2>
+        <h2 id="cv-languages-title" class="cv-section-label">{{ t.cv.languages }}</h2>
         <ul class="cv-languages">
           {% for language in cv.languages %}
             <li><strong>{{ language.label }}</strong><span>{{ language.level }}</span></li>
@@ -170,8 +179,8 @@ layout: default
 
       <section class="rf-card cv-info-card" aria-labelledby="cv-publications-title">
         <div class="cv-info-head">
-          <h2 id="cv-publications-title" class="cv-section-label">Selected publications</h2>
-          <a class="rf-link cv-info-link" href="{{ '/publications/' | relative_url }}">All publications →</a>
+          <h2 id="cv-publications-title" class="cv-section-label">{{ t.cv.selected_publications }}</h2>
+          <a class="rf-link cv-info-link" href="{{ publications_path | relative_url }}">{{ t.cv.all_publications }}</a>
         </div>
         <ul class="cv-pubs">
           {% for pub_key in cv.publications %}

@@ -10,7 +10,7 @@ permalink: pretty
 collections:
   projects:
     output: true
-    permalink: /projects/:name/
+    permalink: /en/projects/:name/
 defaults:
   - scope:
       path: ""

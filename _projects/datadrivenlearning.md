@@ -1,4 +1,6 @@
 ---
+lang: en
+alternate: /fr/projects/datadrivenlearning/
 layout: coming-soon
 coming_soon: true
 title: DataDrivenLearning

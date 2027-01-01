@@ -19,13 +19,13 @@ entries:
       The thesis was awarded September 2025 with Sobresaliente Cum Laude.
     examples:
       - title: "RheoFlag"
-        url: "/projects/rheoflag/"
+        url: "/en/projects/rheoflag/"
         description: "Viscoelastic filament modelling, inverse problems, and an interactive simulation showcase."
       - title: "ExperimentalDesign"
-        url: "/projects/experimentaldesign/"
+        url: "/en/projects/experimentaldesign/"
         description: "Optimal experiment design with adjoint-accelerated Bayesian inference."
       - title: "FlagSync"
-        url: "/projects/flagsync/"
+        url: "/en/projects/flagsync/"
         description: "High-speed experiments, PIV, and time-series analysis of flagellar synchronisation."
     skills:
       - "Computational Physics"

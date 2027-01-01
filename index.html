@@ -1,0 +1,64 @@
+---
+layout: null
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luc Zorrilla</title>
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var languages = [];
+      if (navigator.languages && navigator.languages.length) {
+        languages = Array.prototype.slice.call(navigator.languages);
+      } else if (navigator.language) {
+        languages = [navigator.language];
+      }
+
+      var detected = "";
+      for (var i = 0; i < languages.length; i++) {
+        var code = String(languages[i] || "").toLowerCase();
+        if (code === "fr" || code.indexOf("fr-") === 0) {
+          detected = "fr";
+          break;
+        }
+        if (code === "en" || code.indexOf("en-") === 0) {
+          detected = "en";
+          break;
+        }
+      }
+
+      if (!detected) {
+        var zone = "";
+        try {
+          zone = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+        } catch (error) {
+          zone = "";
+        }
+        var frenchZones = [
+          "Europe/Paris", "Europe/Monaco", "Europe/Brussels", "Europe/Luxembourg",
+          "Europe/Andorra", "America/Martinique", "America/Guadeloupe",
+          "America/Cayenne", "America/Port-au-Prince", "Indian/Reunion",
+          "Indian/Mayotte", "Pacific/Noumea", "Pacific/Tahiti", "Africa/Abidjan",
+          "Africa/Dakar", "Africa/Douala", "Africa/Kinshasa", "Africa/Brazzaville",
+          "Africa/Libreville", "Africa/Bamako", "Africa/Ouagadougou", "Africa/Niamey",
+          "Africa/Conakry", "Africa/Porto-Novo", "Africa/Lome", "Africa/Ndjamena",
+          "Africa/Bangui", "Africa/Algiers", "Africa/Tunis", "Africa/Nouakchott",
+          "Africa/Casablanca"
+        ];
+        if (frenchZones.indexOf(zone) !== -1) {
+          detected = "fr";
+        }
+      }
+
+      window.location.replace("/" + (detected || "en") + "/");
+    })();
+  </script>
+</head>
+<body>
+  <p><a href="/en/">English</a> · <a href="/fr/">Français</a></p>
+</body>
+</html>

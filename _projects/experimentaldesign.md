@@ -1,4 +1,6 @@
 ---
+lang: en
+alternate: /fr/projects/experimentaldesign/
 layout: walkthrough
 title: ExperimentalDesign
 order: 3

@@ -1,0 +1,155 @@
+entries:
+  - id: phd
+    show_in_cv: false
+    dates: "2021 – 2025"
+    role: "Doctorat en physique"
+    institution: "IMEDEA (UIB–CSIC)"
+    institution_full: "Institut Mediterrani d'Estudis Avançats"
+    institution_url: "https://imedea.uib-csic.es/en/"
+    place: "Esporles / Palma, Espagne"
+    summary: >-
+      Thèse de doctorat sur les propriétés viscoélastiques des flagelles de
+      <em>C. reinhardtii</em>, soutenue en septembre 2025 avec la mention
+      Sobresaliente Cum Laude.
+    paragraph: >-
+      Mes travaux doctoraux ont porté sur les propriétés viscoélastiques des
+      flagelles de <em>Chlamydomonas reinhardtii</em> sous la direction de Marco
+      Polin. J’ai combiné microscopie haute vitesse et vélocimétrie par image
+      de particules avec modélisation continue, problèmes inverses et inférence
+      bayésienne pour retrouver les propriétés mécaniques à partir de données
+      expérimentales bruitées. La thèse a été soutenue en septembre 2025 avec
+      la mention Sobresaliente Cum Laude.
+    examples:
+      - title: "RheoFlag"
+        url: "/fr/projects/rheoflag/"
+        description: "Modélisation de filaments viscoélastiques, problèmes inverses et démonstrateur de simulation interactif."
+      - title: "ExperimentalDesign"
+        url: "/fr/projects/experimentaldesign/"
+        description: "Conception optimale d’expériences avec inférence bayésienne accélérée par la méthode adjointe."
+      - title: "FlagSync"
+        url: "/fr/projects/flagsync/"
+        description: "Expériences haute vitesse, vélocimétrie par image de particules et analyse de séries temporelles de la synchronisation des flagelles."
+    skills:
+      - "Physique computationnelle"
+      - "Simulation"
+      - "Problèmes inverses"
+      - "Inférence bayésienne"
+      - "Plan d’expériences"
+      - "Optimisation adjointe"
+      - "Vélocimétrie par image de particules"
+      - "Traitement du signal"
+      - "Séries temporelles"
+      - "Logiciel scientifique"
+      - "Python"
+      - "Qualité et validation des données"
+      - "Travail d’équipe et collaboration"
+      - "Respect des délais et livrables"
+      - "Communication"
+
+  - id: kth
+    show_in_cv: true
+    dates: "2019 – 2021"
+    role: "Master en génie physique — parcours physique théorique"
+    institution: "KTH Royal Institute of Technology"
+    institution_url: "https://www.kth.se/en"
+    place: "Stockholm, Suède"
+    summary: >-
+      Double diplôme avec ENSTA Paris. Mémoire de master sur des modèles de
+      génétique statistique des distributions de génomes viraux, avec une
+      recherche utilisant C++, les méthodes de Monte-Carlo par chaînes de
+      Markov et la programmation probabiliste.
+    paragraph: >-
+      À KTH, j’ai suivi le parcours de physique théorique dans le cadre d’un
+      double diplôme avec ENSTA Paris. Le programme combinait physique
+      statistique, processus stochastiques, calcul scientifique et apprentissage
+      automatique, avec un mémoire de master sur des modèles de génétique
+      statistique des distributions de génomes viraux. Un projet de recherche
+      distinct a appliqué les méthodes de Monte-Carlo par chaînes de Markov et
+      la programmation probabiliste en C++, tandis que Python, l’apprentissage
+      profond et le calcul stochastique ont soutenu les travaux de modélisation
+      et d’analyse de données.
+    examples:
+      - title: "Mémoire de master — génétique statistique"
+        description: "Modélisation des distributions de génomes viraux avec des méthodes de génétique statistique."
+      - title: "Projet de recherche — inférence probabiliste"
+        description: "Implémentation de méthodes de Monte-Carlo par chaînes de Markov et de programmation probabiliste en C++."
+      - title: "Cours de calcul stochastique et d’apprentissage profond"
+        description: "Application du calcul stochastique et de méthodes d’apprentissage profond en Python."
+    skills:
+      - "Python"
+      - "C++"
+      - "Apprentissage profond"
+      - "Calcul stochastique"
+      - "Méthodes de Monte-Carlo par chaînes de Markov"
+      - "Programmation probabiliste"
+      - "Modélisation statistique"
+
+  - id: ensta
+    show_in_cv: true
+    dates: "2017 – 2021"
+    role: "Diplôme d’ingénieur grande école"
+    institution: "ENSTA Paris"
+    institution_url: "https://www.ensta-paris.fr/en"
+    place: "Palaiseau, France"
+    summary: >-
+      Diplôme d’ingénieur grande école, double diplôme avec KTH Royal Institute
+      of Technology. Mathématiques appliquées, probabilités, optimisation et
+      calcul scientifique, avec gestion de projet et analyse financière.
+    paragraph: >-
+      À ENSTA Paris, j’ai obtenu le diplôme d’ingénieur grande école en cinq
+      ans, conjointement avec le double diplôme de master à KTH. Le programme
+      couvrait les mathématiques appliquées, l’analyse complexe, la théorie des
+      distributions, la théorie des probabilités, le calcul stochastique,
+      l’optimisation, les éléments finis et le calcul scientifique, complété par
+      la gestion de projet, la responsabilité et l’analyse financière. J’ai
+      utilisé Python, Matlab et C++ dans des projets de modélisation, de calcul
+      numérique et en groupe.
+    examples:
+      - title: "Projets d’éléments finis et de calcul scientifique"
+        description: "Implémentation de modèles par éléments finis et de flux de calcul scientifique en Matlab et Python."
+      - title: "Cours d’optimisation et de probabilités"
+        description: "Application de l’optimisation, de la théorie des probabilités et du calcul stochastique à des problèmes d’ingénierie."
+      - title: "Gestion de projet et analyse financière"
+        description: "Travaux de groupe portant sur la planification, la responsabilité et l’évaluation financière."
+    skills:
+      - "Python"
+      - "Matlab"
+      - "C++"
+      - "Éléments finis"
+      - "Analyse complexe"
+      - "Théorie des distributions"
+      - "Théorie des probabilités"
+      - "Optimisation"
+      - "Calcul stochastique"
+      - "Gestion de projet"
+      - "Responsabilité"
+      - "Analyse financière"
+
+  - id: cpge
+    show_in_cv: false
+    dates: "2015 – 2017"
+    role: "Filière mathématiques et physique"
+    institution: "Classes préparatoires aux grandes écoles"
+    place: "France"
+    summary: >-
+      Programme intensif de deux ans en mathématiques et physique avancées,
+      équivalent aux deux premières années d’une licence.
+    paragraph: >-
+      Avant d’entrer à ENSTA Paris, j’ai suivi deux années de classes
+      préparatoires aux grandes écoles, un programme intensif en mathématiques
+      et physique avancées équivalent aux deux premières années d’une licence.
+      La formation mettait l’accent sur la résolution analytique de problèmes,
+      la modélisation théorique et des épreuves écrites et orales régulières, et
+      fournissait les fondations mathématiques du diplôme d’ingénieur qui a
+      suivi. Avec les trois années à ENSTA et le master à KTH, cela correspond
+      à cinq années d’études supérieures.
+    examples:
+      - title: "Mathématiques avancées"
+        description: "Cours intensifs d’analyse, d’algèbre et de probabilités avec épreuves écrites et orales hebdomadaires."
+      - title: "Modélisation en physique"
+        description: "Problèmes de physique théorique et appliquée reliant les méthodes mathématiques aux systèmes physiques."
+    skills:
+      - "Mathématiques"
+      - "Physique"
+      - "Raisonnement analytique"
+      - "Résolution de problèmes"

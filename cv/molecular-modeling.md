@@ -1,7 +1,7 @@
 ---
-layout: cv
+layout: redirect
 title: "CV — Molecular modeling postdoc"
-description: "Tailored CV for the Ghent molecular modeling postdoctoral position."
-cv_variant: molecular-modeling
+redirect_to: "/en/cv/molecular-modeling/"
+permalink: "/cv/molecular-modeling/"
 noindex: true
 ---

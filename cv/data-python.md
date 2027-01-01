@@ -1,7 +1,7 @@
 ---
-layout: cv
+layout: redirect
 title: "CV — Python · Data solutions"
-description: "Tailored CV for Python, data solutions, and analytics roles."
-cv_variant: data-python
+redirect_to: "/en/cv/data-python/"
+permalink: "/cv/data-python/"
 noindex: true
 ---

@@ -1,11 +1,16 @@
 ---
 layout: default
+lang: en
+alternate: /fr/
 title: Home
 description: Computational physics, scientific software, data science, and interactive simulation.
 walkthrough_js: true
 ---
 
-{% assign projects = site.projects | sort: "order" %}
+{% assign lang = page.lang %}
+{% assign t = site.data.i18n[lang] %}
+{% assign projects_path = "/" | append: lang | append: "/projects/" %}
+{% assign projects = site.projects | where: "lang", lang | sort: "order" %}
 {% assign flagship = projects | where: "featured", true | first %}
 {% assign flagship_link = flagship.project_url | default: flagship.url %}
 
@@ -14,7 +19,7 @@ walkthrough_js: true
     <div class="hero-top">
       <div class="hero-copy">
         <h1>{{ site.title }}</h1>
-        <div class="hero-pills" aria-label="Research areas, technical skills, and soft skills">
+        <div class="hero-pills" aria-label="{{ t.home.skills_aria }}">
           <div class="hero-pill-row">
             <span class="hero-pill hero-pill--accent">Computational Physics</span>
             <span class="hero-pill hero-pill--accent">Scientific Software</span>
@@ -49,15 +54,15 @@ walkthrough_js: true
     <article class="rf-card rf-card--glow sw-panel">
       <div class="sw-main">
         <div class="sw-heading">
-          <h2>Selected Work</h2>
+          <h2>{{ t.home.selected_work }}</h2>
           <span class="sw-sep" aria-hidden="true">—</span>
           <h3><a class="sw-title-link" href="{{ flagship.url | relative_url }}">{{ flagship.title }}</a></h3>
           <p class="rf-eyebrow sw-tag">{{ flagship.eyebrow }}</p>
           <p class="sw-question">{{ flagship.question }}</p>
         </div>
         <p class="sw-summary">{{ flagship.summary | strip }}</p>
-        <p class="sw-hint"><strong>Play with showcases below!</strong></p>
-        {% include rheoflag-loop.html forward_url=flagship_link inverse_url=flagship.gui %}
+        <p class="sw-hint"><strong>{{ t.home.play_with_showcases }}</strong></p>
+        {% include rheoflag-loop.html forward_url=flagship_link inverse_url=flagship.gui lang=lang %}
       </div>
 
       <figure class="sw-media">
@@ -69,7 +74,7 @@ walkthrough_js: true
           preload="metadata"
           poster="{{ '/assets/media/projects/rheoflag/selected-work-preview-poster.jpg' | relative_url }}"
           data-autoplay
-          aria-label="Animated RheoFlag filament sweep under oscillatory cross-flow with tip trajectory">
+          aria-label="{{ t.home.video_aria }}">
           <source src="{{ '/assets/media/projects/rheoflag/selected-work-preview.mp4' | relative_url }}" type="video/mp4">
         </video>
       </figure>
@@ -81,8 +86,8 @@ walkthrough_js: true
 <section class="rf-section" style="padding-top: 0;">
   <div class="rf-shell">
     <div class="section-head">
-      <h2>Other projects</h2>
-      <p><a class="rf-link" href="{{ '/projects/' | relative_url }}">All projects →</a></p>
+      <h2>{{ t.home.other_projects }}</h2>
+      <p><a class="rf-link" href="{{ projects_path | relative_url }}">{{ t.home.all_projects }}</a></p>
     </div>
     <div class="card-grid">
       {% for project in projects %}

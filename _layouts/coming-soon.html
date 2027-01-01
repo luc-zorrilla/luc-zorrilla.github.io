@@ -1,6 +1,9 @@
 ---
 layout: default
 ---
+{% assign lang = page.lang | default: "en" %}
+{% assign t = site.data.i18n[lang] %}
+{% assign projects_path = "/" | append: lang | append: "/projects/" %}
 <section class="rf-section">
   <div class="rf-shell">
     <div class="rf-card coming-soon-card">
@@ -8,12 +11,12 @@ layout: default
       {% if page.question %}
         <p class="coming-soon-question">{{ page.question }}</p>
       {% endif %}
-      <p class="coming-soon-status">Coming soon</p>
+      <p class="coming-soon-status">{{ t.coming_soon.title }}</p>
       {% if page.summary %}
         <p class="coming-soon-copy">{{ page.summary | strip }}</p>
       {% endif %}
       <div class="rf-row">
-        <a class="rf-btn rf-btn--small" href="{{ '/projects/' | relative_url }}">← All projects</a>
+        <a class="rf-btn rf-btn--small" href="{{ projects_path | relative_url }}">{{ t.coming_soon.all_projects }}</a>
       </div>
     </div>
   </div>

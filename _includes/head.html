@@ -1,14 +1,27 @@
+{% assign lang = page.lang | default: "en" %}
+{% assign t = site.data.i18n[lang] %}
+{% assign alt_lang = "fr" %}{% if lang == "fr" %}{% assign alt_lang = "en" %}{% endif %}
+{% assign site_desc = t.site_description | default: site.description %}
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
-  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="description" content="{{ page.description | default: site_desc | escape }}">
   {% if page.noindex %}
   <meta name="robots" content="noindex, nofollow">
   {% endif %}
+  {% if page.url %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% endif %}
+  {% if page.alternate %}
+  <link rel="alternate" hreflang="{{ alt_lang }}" href="{{ page.alternate | absolute_url }}">
+  <link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+  {% endif %}
   <meta property="og:title" content="{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}">
-  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site_desc | escape }}">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="{% if lang == 'fr' %}fr_FR{% else %}en_US{% endif %}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
