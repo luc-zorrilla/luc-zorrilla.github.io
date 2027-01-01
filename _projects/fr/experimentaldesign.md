@@ -16,6 +16,7 @@ tags:
   - { label: "Optimisation adjointe", tone: blue }
   - { label: "Python", tone: purple }
   - { label: "Théorie de l’information", tone: orange }
+  - { label: "Problème inverse", tone: orange }
 repo: "https://github.com/luc-zorrilla/ExperimentalDesign"
 card_image: "/assets/media/projects/experimentaldesign/graphical-abstract.webp"
 card_image_alt: "Schéma avec une courbe de vérité commune, des courbes a priori et d’incertitude, des gaussiennes larges et étroites estompées, deux points de données sélectionnés en ambre et une flèche ambre « arg max U(d) »."

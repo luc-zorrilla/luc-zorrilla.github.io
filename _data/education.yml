@@ -43,7 +43,6 @@ entries:
       - "Signal Processing"
       - "Synchronisation"
       - "Python"
-      - "Vite"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
       - "Communication"
@@ -66,20 +65,20 @@ entries:
       stochastic processes, scientific computing, and machine learning, with a
       master's thesis on statistical-genetics models of viral genome
       distributions. A separate research project applied MCMC methods and
-      probabilistic programming in C++, while Python, deep learning, and
-      stochastic calculus supported modelling and data-analysis work.
+      probabilistic programming in C++, while Python and deep learning
+      supported modelling and data-analysis work.
     examples:
       - title: "Master's thesis — statistical genetics"
         description: "Modelled viral genome distributions using statistical-genetics methods."
       - title: "Research project — probabilistic inference"
         description: "Implemented MCMC methods and probabilistic programming in C++."
-      - title: "Stochastic calculus & deep learning coursework"
-        description: "Applied stochastic calculus and deep-learning methods in Python."
+      - title: "Deep learning coursework"
+        description: "Applied deep-learning methods in Python."
     skills:
       - "Python"
       - "C++"
       - "Deep Learning"
-      - "Stochastic calculus"
+      - "Stochastic dynamics"
       - "MCMC methods"
       - "Statistical Physics"
       - "Analytical reasoning"
@@ -99,15 +98,15 @@ entries:
       At ENSTA Paris I completed the five-year Diplôme d'ingénieur grande
       école, jointly with the KTH master's double degree. The programme covered
       applied mathematics, complex analysis, distribution theory, probability
-      theory, stochastic calculus, time series, optimization, finite elements,
-      and scientific computing, complemented by project management, accounting,
-      and financial analysis. I used Python, MATLAB, and C++ in modelling,
+      theory, time series, optimization, finite elements, and scientific
+      computing, complemented by project management, accounting, and
+      financial analysis. I used Python, MATLAB, and C++ in modelling,
       numerical, and group projects.
     examples:
       - title: "Finite-element & scientific computing projects"
         description: "Implemented finite-element models and scientific computing workflows in MATLAB and Python."
       - title: "Optimization & probability coursework"
-        description: "Applied optimization, probability theory, stochastic calculus, and time series to engineering problems."
+        description: "Applied optimization, probability theory, and time series to engineering problems."
       - title: "Project management & financial analysis"
         description: "Group project work covering planning, accounting, and financial evaluation."
     skills:
@@ -119,7 +118,6 @@ entries:
       - "Complex analysis"
       - "Distribution Theory"
       - "Probability Theory"
-      - "Stochastic calculus"
       - "Time series"
       - "Project Management"
       - "Accounting"

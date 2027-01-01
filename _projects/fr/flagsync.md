@@ -19,6 +19,9 @@ tags:
   - { label: "Séries temporelles", tone: blue }
   - { label: "Traitement du signal", tone: blue }
   - { label: "Synchronisation", tone: accent }
+  - { label: "Dynamiques collectives", tone: accent }
+  - { label: "Dynamique ciliaire", tone: accent }
+  - { label: "Dynamique stochastique", tone: accent }
   - { label: "Python", tone: purple }
   - { label: "Travail d’équipe et collaboration", tone: rose }
   - { label: "Respect des délais et livrables", tone: rose }

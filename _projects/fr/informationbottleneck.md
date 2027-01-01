@@ -11,8 +11,6 @@ description: "Application de méthodes existantes de goulot d’étranglement in
 summary: >
   Les rangées de cils se coordonnent en ondes métachronales voyageant sur la cellule, alors que les enregistrements haute vitesse contiennent bien plus de détail que l’onde elle-même. En appliquant des méthodes existantes de goulot d’étranglement informationnel exact et variationnel, ce projet cherche une représentation de basse dimension de la dynamique des cils de Didinium qui préserve l’information nécessaire pour prédire le mouvement futur tout en écartant le bruit et la redondance. Travaux en cours.
 tags:
-  - { label: "Dynamiques collectives", tone: accent }
-  - { label: "Dynamique ciliaire", tone: accent }
   - { label: "Systèmes dynamiques", tone: accent }
   - { label: "Apprentissage profond", tone: blue }
   - { label: "Analyse d’images", tone: teal }

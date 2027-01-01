@@ -53,10 +53,8 @@ skill_tones:
   "Analyse complexe": orange
   "Théorie des distributions": orange
   "Théorie des probabilités": orange
-  "Calcul stochastique": orange
 
   "Python": purple
-  "Vite": purple
   "C++": purple
   "MATLAB": purple
   "R": purple
@@ -146,7 +144,6 @@ timeline:
     skills:
       - "Problème inverse"
       - "Python"
-      - "Vite"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
@@ -185,7 +182,6 @@ variants:
       pratique de la création d’outils scientifiques interactifs.
     core_skills:
       - "Python"
-      - "Vite"
       - "Inférence bayésienne"
       - "Séries temporelles"
       - "Traitement du signal"

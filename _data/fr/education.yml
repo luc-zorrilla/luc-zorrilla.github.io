@@ -45,7 +45,6 @@ entries:
       - "Traitement du signal"
       - "Synchronisation"
       - "Python"
-      - "Vite"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
       - "Communication"
@@ -70,21 +69,20 @@ entries:
       automatique, avec un mémoire de master sur des modèles de génétique
       statistique des distributions de génomes viraux. Un projet de recherche
       distinct a appliqué les méthodes de Monte-Carlo par chaînes de Markov et
-      la programmation probabiliste en C++, tandis que Python, l’apprentissage
-      profond et le calcul stochastique ont soutenu les travaux de modélisation
-      et d’analyse de données.
+      la programmation probabiliste en C++, tandis que Python et l’apprentissage
+      profond ont soutenu les travaux de modélisation et d’analyse de données.
     examples:
       - title: "Mémoire de master — génétique statistique"
         description: "Modélisation des distributions de génomes viraux avec des méthodes de génétique statistique."
       - title: "Projet de recherche — inférence probabiliste"
         description: "Implémentation de méthodes de Monte-Carlo par chaînes de Markov et de programmation probabiliste en C++."
-      - title: "Cours de calcul stochastique et d’apprentissage profond"
-        description: "Application du calcul stochastique et de méthodes d’apprentissage profond en Python."
+      - title: "Cours d’apprentissage profond"
+        description: "Application de méthodes d’apprentissage profond en Python."
     skills:
       - "Python"
       - "C++"
       - "Apprentissage profond"
-      - "Calcul stochastique"
+      - "Dynamique stochastique"
       - "Méthodes de Monte-Carlo par chaînes de Markov"
       - "Physique statistique"
       - "Raisonnement analytique"
@@ -105,17 +103,16 @@ entries:
       À ENSTA Paris, j’ai obtenu le diplôme d’ingénieur grande école en cinq
       ans, conjointement avec le double diplôme de master à KTH. Le programme
       couvrait les mathématiques appliquées, l’analyse complexe, la théorie des
-      distributions, la théorie des probabilités, le calcul stochastique, les
-      séries temporelles, l’optimisation, les éléments finis et le calcul
-      scientifique, complété par la gestion de projet, la comptabilité et
-      l’analyse financière. J’ai
+      distributions, la théorie des probabilités, les séries temporelles,
+      l’optimisation, les éléments finis et le calcul scientifique, complété par
+      la gestion de projet, la comptabilité et l’analyse financière. J’ai
       utilisé Python, MATLAB et C++ dans des projets de modélisation, de calcul
       numérique et en groupe.
     examples:
       - title: "Projets d’éléments finis et de calcul scientifique"
         description: "Implémentation de modèles par éléments finis et de flux de calcul scientifique en MATLAB et Python."
       - title: "Cours d’optimisation et de probabilités"
-        description: "Application de l’optimisation, de la théorie des probabilités, du calcul stochastique et des séries temporelles à des problèmes d’ingénierie."
+        description: "Application de l’optimisation, de la théorie des probabilités et des séries temporelles à des problèmes d’ingénierie."
       - title: "Gestion de projet et analyse financière"
         description: "Travaux de groupe portant sur la planification, la comptabilité et l’évaluation financière."
     skills:
@@ -127,7 +124,6 @@ entries:
       - "Analyse complexe"
       - "Théorie des distributions"
       - "Théorie des probabilités"
-      - "Calcul stochastique"
       - "Séries temporelles"
       - "Gestion de projet"
       - "Comptabilité"

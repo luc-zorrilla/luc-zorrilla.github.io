@@ -18,6 +18,9 @@ tags:
   - { label: "Time series", tone: blue }
   - { label: "Signal Processing", tone: blue }
   - { label: "Synchronisation", tone: accent }
+  - { label: "Collective Dynamics", tone: accent }
+  - { label: "Cilia dynamics", tone: accent }
+  - { label: "Stochastic dynamics", tone: accent }
   - { label: "Python", tone: purple }
   - { label: "Teamwork & collaboration", tone: rose }
   - { label: "Project delivery & deadlines", tone: rose }

@@ -15,6 +15,7 @@ tags:
   - { label: "Adjoint-based Optimization", tone: blue }
   - { label: "Python", tone: purple }
   - { label: "Information theory", tone: orange }
+  - { label: "Inverse Problem", tone: orange }
 repo: "https://github.com/luc-zorrilla/ExperimentalDesign"
 card_image: "/assets/media/projects/experimentaldesign/graphical-abstract.webp"
 card_image_alt: "Diagram with a shared truth curve, prior and uncertainty curves, faded wide and tight Gaussians, two amber selected data points, and an amber arrow labelled arg max U(d)."
