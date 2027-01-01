@@ -32,7 +32,7 @@ entries:
         url: "/fr/projects/flagsync/"
         description: "Expériences haute vitesse, vélocimétrie par image de particules et analyse de séries temporelles de la synchronisation des flagelles."
     skills:
-      - "Problème inverse"
+      - "Problèmes inverses"
       - "Plan d’expériences"
       - "Inférence bayésienne"
       - "Optimisation adjointe"

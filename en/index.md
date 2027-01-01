@@ -33,7 +33,7 @@ walkthrough_js: true
       <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Design of Experiments" aria-pressed="false">Design of Experiments</button>
       <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Bayesian Inference" aria-pressed="false">Bayesian Inference</button>
       <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Information theory" aria-pressed="false">Information theory</button>
-      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Inverse Problem" aria-pressed="false">Inverse Problem</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Inverse Problems" aria-pressed="false">Inverse Problems</button>
       <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Deep Learning" aria-pressed="false">Deep Learning</button>
       <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Image analysis" aria-pressed="false">Image analysis</button>
       <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Data-driven modelling" aria-pressed="false">Data-driven modelling</button>

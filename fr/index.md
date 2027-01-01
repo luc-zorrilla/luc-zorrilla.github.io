@@ -33,7 +33,7 @@ walkthrough_js: true
       <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Plan d’expériences" aria-pressed="false">Plan d’expériences</button>
       <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Inférence bayésienne" aria-pressed="false">Inférence bayésienne</button>
       <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Théorie de l’information" aria-pressed="false">Théorie de l’information</button>
-      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Problème inverse" aria-pressed="false">Problème inverse</button>
+      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Problèmes inverses" aria-pressed="false">Problèmes inverses</button>
       <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Apprentissage profond" aria-pressed="false">Apprentissage profond</button>
       <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Analyse d’images" aria-pressed="false">Analyse d’images</button>
       <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Modélisation guidée par les données" aria-pressed="false">Modélisation guidée par les données</button>

@@ -25,7 +25,7 @@ skill_groups:
 core_skills:
   - "Dynamiques collectives"
   - "Dynamique stochastique"
-  - "Problème inverse"
+  - "Problèmes inverses"
   - "Physique statistique"
   - "Théorie de l’information"
   - "Python"
@@ -57,7 +57,7 @@ skill_tones:
   "Systèmes dynamiques": accent
 
   "Physique statistique": orange
-  "Problème inverse": orange
+  "Problèmes inverses": orange
   "Théorie de l’information": orange
   "Analyse complexe": orange
   "Théorie des distributions": orange
@@ -156,7 +156,7 @@ timeline:
       - "Dynamiques collectives"
       - "Dynamique ciliaire"
       - "Dynamique stochastique"
-      - "Problème inverse"
+      - "Problèmes inverses"
       - "Python"
       - "Julia"
       - "Travail d’équipe et collaboration"
@@ -245,7 +245,7 @@ variants:
       reproductible et la documentation au moyen de logiciels testés.
     core_skills:
       - "Inférence bayésienne"
-      - "Problème inverse"
+      - "Problèmes inverses"
       - "Théorie de l’information"
       - "Plan d’expériences"
       - "Séries temporelles"
@@ -333,7 +333,7 @@ variants:
       interprétables à partir de données physiques et biologiques complexes.
     core_skills:
       - "Inférence bayésienne"
-      - "Problème inverse"
+      - "Problèmes inverses"
       - "Systèmes dynamiques"
       - "Théorie de l’information"
       - "Apprentissage profond"
@@ -380,7 +380,7 @@ variants:
     core_skills:
       - "Synchronisation"
       - "Systèmes dynamiques"
-      - "Problème inverse"
+      - "Problèmes inverses"
       - "Inférence bayésienne"
       - "Théorie de l’information"
       - "Optimisation adjointe"
@@ -425,7 +425,7 @@ variants:
       statistique, simulation et inférence de modèles guidée par les données.
     core_skills:
       - "Physique statistique"
-      - "Problème inverse"
+      - "Problèmes inverses"
       - "Inférence bayésienne"
       - "Plan d’expériences"
       - "Optimisation adjointe"

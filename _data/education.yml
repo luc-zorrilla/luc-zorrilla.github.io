@@ -30,7 +30,7 @@ entries:
         url: "/en/projects/flagsync/"
         description: "High-speed experiments, PIV, and time-series analysis of flagellar synchronisation."
     skills:
-      - "Inverse Problem"
+      - "Inverse Problems"
       - "Design of Experiments"
       - "Bayesian Inference"
       - "Adjoint-based Optimization"

@@ -11,7 +11,7 @@ description: "RheoFlag: viscoelastic filament simulation and parameter inference
 summary: >
   How does a viscoelastic filament bend, relax and respond to flow — and how can we recover its material properties from what we observe? Here we implement a model of a viscoelastic filament under an external flow field, which we use as ground truth data to solve an inverse problem that retrieves model parameters. Run showcase online, or full app on Desktop (Python). Soon under scientific review.
 tags:
-  - { label: "Inverse Problem", tone: orange }
+  - { label: "Inverse Problems", tone: orange }
   - { label: "Cilia dynamics", tone: accent }
   - { label: "Cell biology", tone: teal }
   - { label: "Bayesian Inference", tone: blue }
