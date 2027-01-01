@@ -11,13 +11,14 @@ summary: >
   Cilia arrays coordinate into travelling metachronal waves, yet high-speed recordings contain far more detail than the wave itself. Applying existing exact and variational information bottleneck methods, this project seeks a low-dimensional representation of Didinium cilia dynamics that keeps what is needed to predict future motion while discarding noise and redundant detail. Ongoing work.
 tags:
   - { label: "Collective Dynamics", tone: accent }
-  - { label: "Dynamical Systems", tone: orange }
+  - { label: "Cilia dynamics", tone: accent }
+  - { label: "Dynamical Systems", tone: accent }
   - { label: "Deep Learning", tone: blue }
   - { label: "Image analysis", tone: teal }
   - { label: "Cell biology", tone: teal }
-  - { label: "Dimensionality Reduction", tone: orange }
+  - { label: "Dimensionality Reduction", tone: blue }
   - { label: "Information theory", tone: orange }
-  - { label: "Variational methods", tone: orange }
+  - { label: "Variational methods", tone: accent }
   - { label: "Python", tone: purple }
   - { label: "Teamwork & collaboration", tone: rose }
   - { label: "Project delivery & deadlines", tone: rose }

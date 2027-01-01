@@ -13,7 +13,7 @@ summary: >
 tags:
   - { label: "Plan d’expériences", tone: teal }
   - { label: "Inférence bayésienne", tone: orange }
-  - { label: "Optimisation adjointe", tone: orange }
+  - { label: "Optimisation adjointe", tone: accent }
   - { label: "Python", tone: purple }
   - { label: "Théorie de l’information", tone: orange }
 repo: "https://github.com/luc-zorrilla/ExperimentalDesign"

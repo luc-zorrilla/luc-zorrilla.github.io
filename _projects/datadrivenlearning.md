@@ -11,9 +11,8 @@ summary: >
   How do we turn measurements of a physical system into a small set of equations that captures its behaviour? This project explores systematic ways to learn compact, interpretable models — governing equations and effective force fields — directly from data, rather than fitting a black box.
 tags:
   - { label: "Data-driven modelling", tone: blue }
-  - { label: "Model learning", tone: teal }
-  - { label: "Stochastic dynamics", tone: teal }
-  - { label: "Dynamical Systems", tone: orange }
+  - { label: "Stochastic dynamics", tone: accent }
+  - { label: "Dynamical Systems", tone: accent }
 repo: "https://github.com/luc-zorrilla/DataDrivenLearning"
 card_image: "/assets/media/projects/datadrivenlearning/graphical-abstract.webp"
 card_image_alt: "Graphical abstract: stacked wavy data lines pass through a box with two meshing gears to produce a damped oscillation curve and the formula ẍ = −ω²x − γẋ"

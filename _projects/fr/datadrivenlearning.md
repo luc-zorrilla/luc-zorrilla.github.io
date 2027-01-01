@@ -12,9 +12,8 @@ summary: >
   Comment transformer des mesures d’un système physique en quelques équations qui capturent son comportement ? Ce projet explore des méthodes systématiques pour apprendre des modèles compacts et interprétables — équations d’évolution et champs de forces effectifs — directement à partir des données, plutôt que d’ajuster une boîte noire.
 tags:
   - { label: "Modélisation guidée par les données", tone: blue }
-  - { label: "Apprentissage de modèles", tone: teal }
-  - { label: "Dynamique stochastique", tone: teal }
-  - { label: "Systèmes dynamiques", tone: orange }
+  - { label: "Dynamique stochastique", tone: accent }
+  - { label: "Systèmes dynamiques", tone: accent }
 repo: "https://github.com/luc-zorrilla/DataDrivenLearning"
 card_image: "/assets/media/projects/datadrivenlearning/graphical-abstract.webp"
 card_image_alt: "Résumé graphique : des lignes de données ondulées empilées traversent une boîte à deux engrenages pour produire une courbe d’oscillation amortie et la formule ẍ = −ω²x − γẋ"

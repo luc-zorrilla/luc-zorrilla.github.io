@@ -10,13 +10,13 @@ profile:
 
 skill_groups:
   - tone: accent
-    label: "Physique et modélisation"
+    label: "Théorie et modélisation"
   - tone: orange
-    label: "Mathématiques et statistiques"
+    label: "Mathématiques et inférence"
   - tone: purple
     label: "Programmation et logiciel"
   - tone: blue
-    label: "Données et ML"
+    label: "Données, signaux et ML"
   - tone: teal
     label: "Expérimental"
   - tone: rose
@@ -24,6 +24,7 @@ skill_groups:
 
 core_skills:
   - "Systèmes dynamiques"
+  - "Dynamiques collectives"
   - "Problème inverse"
   - "Inférence bayésienne"
   - "Réduction de dimension"
@@ -43,18 +44,19 @@ skill_tones:
   "Synchronisation": accent
   "Physique statistique": accent
   "Dynamiques collectives": accent
+  "Dynamique ciliaire": accent
+  "Dynamique stochastique": accent
+  "Systèmes dynamiques": accent
+  "Méthodes variationnelles": accent
+  "Éléments finis": accent
+  "Optimisation adjointe": accent
 
   "Inférence bayésienne": orange
   "Problème inverse": orange
   "Théorie de l’information": orange
-  "Méthodes variationnelles": orange
-  "Optimisation adjointe": orange
-  "Réduction de dimension": orange
-  "Systèmes dynamiques": orange
   "Analyse complexe": orange
   "Théorie des distributions": orange
   "Théorie des probabilités": orange
-  "Éléments finis": orange
   "Méthodes de Monte-Carlo par chaînes de Markov": orange
   "Calcul stochastique": orange
 
@@ -69,14 +71,13 @@ skill_tones:
   "Traitement du signal": blue
   "Séries temporelles": blue
   "Modélisation guidée par les données": blue
+  "Réduction de dimension": blue
 
   "Biologie cellulaire": teal
   "Plan d’expériences": teal
   "Microscopie haute vitesse": teal
   "Analyse d’images": teal
   "Vélocimétrie par image de particules": teal
-  "Apprentissage de modèles": teal
-  "Dynamique stochastique": teal
 
   "Communication": rose
   "Respect des délais et livrables": rose
@@ -106,6 +107,7 @@ timeline:
       - "DataDrivenLearning"
     skills:
       - "Dynamiques collectives"
+      - "Dynamique ciliaire"
       - "Systèmes dynamiques"
       - "Apprentissage profond"
       - "Analyse d’images"
@@ -115,7 +117,6 @@ timeline:
       - "Méthodes variationnelles"
       - "Python"
       - "Modélisation guidée par les données"
-      - "Apprentissage de modèles"
       - "Dynamique stochastique"
       - "Travail d’équipe et collaboration"
       - "Respect des délais et livrables"
@@ -454,6 +455,7 @@ variants:
       les interactions microscopiques au comportement émergent.
     core_skills:
       - "Dynamiques collectives"
+      - "Dynamique ciliaire"
       - "Synchronisation"
       - "Systèmes dynamiques"
       - "Inférence bayésienne"

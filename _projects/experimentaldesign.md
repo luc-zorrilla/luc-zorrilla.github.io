@@ -12,7 +12,7 @@ summary: >
 tags:
   - { label: "Design of Experiments", tone: teal }
   - { label: "Bayesian Inference", tone: orange }
-  - { label: "Adjoint-based Optimization", tone: orange }
+  - { label: "Adjoint-based Optimization", tone: accent }
   - { label: "Python", tone: purple }
   - { label: "Information theory", tone: orange }
 repo: "https://github.com/luc-zorrilla/ExperimentalDesign"

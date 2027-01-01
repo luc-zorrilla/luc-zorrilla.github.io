@@ -9,13 +9,13 @@ profile:
 
 skill_groups:
   - tone: accent
-    label: "Physics & modelling"
+    label: "Theory & modelling"
   - tone: orange
-    label: "Mathematical & statistical"
+    label: "Mathematics & inference"
   - tone: purple
     label: "Programming & software"
   - tone: blue
-    label: "Data & ML"
+    label: "Data, signals & ML"
   - tone: teal
     label: "Experimental"
   - tone: rose
@@ -23,6 +23,7 @@ skill_groups:
 
 core_skills:
   - "Dynamical Systems"
+  - "Collective Dynamics"
   - "Inverse Problem"
   - "Bayesian Inference"
   - "Dimensionality Reduction"
@@ -42,17 +43,18 @@ skill_tones:
   "Synchronisation": accent
   "Statistical Physics": accent
   "Collective Dynamics": accent
+  "Cilia dynamics": accent
+  "Stochastic dynamics": accent
+  "Dynamical Systems": accent
+  "Variational methods": accent
+  "Finite Elements": accent
+  "Adjoint-based Optimization": accent
 
-  "Adjoint-based Optimization": orange
   "Bayesian Inference": orange
-  "Dimensionality Reduction": orange
-  "Dynamical Systems": orange
   "Information theory": orange
   "Inverse Problem": orange
-  "Variational methods": orange
   "Complex analysis": orange
   "Distribution Theory": orange
-  "Finite Elements": orange
   "MCMC methods": orange
   "Probability Theory": orange
   "Stochastic calculus": orange
@@ -68,14 +70,13 @@ skill_tones:
   "Signal Processing": blue
   "Time series": blue
   "Data-driven modelling": blue
+  "Dimensionality Reduction": blue
 
   "Cell biology": teal
   "Design of Experiments": teal
   "High-speed Microscopy": teal
   "Image analysis": teal
   "PIV": teal
-  "Model learning": teal
-  "Stochastic dynamics": teal
 
   "Communication": rose
   "Project delivery & deadlines": rose
@@ -104,6 +105,7 @@ timeline:
       - "DataDrivenLearning"
     skills:
       - "Collective Dynamics"
+      - "Cilia dynamics"
       - "Dynamical Systems"
       - "Deep Learning"
       - "Image analysis"
@@ -113,7 +115,6 @@ timeline:
       - "Variational methods"
       - "Python"
       - "Data-driven modelling"
-      - "Model learning"
       - "Stochastic dynamics"
       - "Teamwork & collaboration"
       - "Project delivery & deadlines"
@@ -435,6 +436,7 @@ variants:
       emergent behaviour.
     core_skills:
       - "Collective Dynamics"
+      - "Cilia dynamics"
       - "Synchronisation"
       - "Dynamical Systems"
       - "Bayesian Inference"
