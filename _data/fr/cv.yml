@@ -3,7 +3,7 @@ profile:
   tagline: "Physicien computationnel et scientifique des données"
   location: "Lausanne, Suisse"
   summary: >-
-    Scientifique au Living Patterns Laboratory de l’EPFL, travaillant à la
+    Scientifique des données au Living Patterns Laboratory de l’EPFL, travaillant à la
     croisée de la physique computationnelle, de l’analyse de données et du
     logiciel scientifique. Je transforme des données complexes et bruitées en
     modèles et outils faciles à explorer, tester et partager.
@@ -109,7 +109,7 @@ timeline:
   - id: epfl
     dates: "2026 – présent"
     dates_exact: "2026 – présent"
-    role: "Scientifique"
+    role: "Scientifique des données"
     institution: "EPFL"
     institution_full: "École polytechnique fédérale de Lausanne"
     institution_url: "https://www.epfl.ch/labs/lpl/"
@@ -141,10 +141,10 @@ timeline:
     dates: "2021 – 2025"
     dates_exact: "2021 – sept. 2025"
     role: "Chercheur doctoral en physique"
-    institution: "IMEDEA (UIB–CSIC)"
+    institution: "IMEDEA"
     institution_full: "Institut Mediterrani d'Estudis Avançats"
     institution_url: "https://imedea.uib-csic.es/en/"
-    place: "Esporles / Palma, Espagne"
+    place: "Esporles"
     summary: >-
       Étude des propriétés viscoélastiques des flagelles de <em>C. reinhardtii</em>
       par expériences haute vitesse, simulation et problèmes inverses,
@@ -189,7 +189,6 @@ project_extras:
 
 publications:
   - "zorrilla2025hydrodynamics"
-  - "metra2021temperature"
 
 languages:
   - label: "Français"
@@ -350,7 +349,7 @@ variants:
   data-scientist:
     tagline: "Scientifique des données · Modélisation statistique et apprentissage automatique"
     summary: >-
-      Scientifique à l’EPFL travaillant à l’intersection de la modélisation
+      Scientifique des données à l’EPFL travaillant à l’intersection de la modélisation
       statistique, de l’inférence bayésienne et de l’apprentissage automatique.
       Je construis des flux reproductibles pour apprendre des modèles
       interprétables à partir de données physiques et biologiques complexes.
@@ -491,7 +490,7 @@ variants:
   theoretical-biophysics:
     tagline: "Biophysique théorique et computationnelle"
     summary: >-
-      Scientifique à l’EPFL travaillant sur les dynamiques collectives dans les
+      Scientifique des données à l’EPFL travaillant sur les dynamiques collectives dans les
       systèmes vivants, des flagelles actifs aux réseaux de cils. Je combine
       modélisation stochastique, simulation et apprentissage profond pour relier
       les interactions microscopiques au comportement émergent.

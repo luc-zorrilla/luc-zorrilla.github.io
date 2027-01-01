@@ -29,19 +29,19 @@ walkthrough_js: true
     </div>
 
     <div class="hero-pills" aria-label="{{ t.home.skills_aria }}">
-      <div class="hero-pill-row">
+      <div class="hero-pill-group">
         <span class="hero-pill hero-pill--accent">Computational Physics</span>
         <span class="hero-pill hero-pill--accent">Scientific Software</span>
         <span class="hero-pill hero-pill--accent">Data Science</span>
       </div>
-      <div class="hero-pill-row">
+      <div class="hero-pill-group">
         <span class="hero-pill hero-pill--purple">Python · Julia · R · MATLAB</span>
       </div>
-      <div class="hero-pill-row">
+      <div class="hero-pill-group">
         <span class="hero-pill hero-pill--orange">Inverse Problems</span>
         <span class="hero-pill hero-pill--orange">Bayesian Inference</span>
       </div>
-      <div class="hero-pill-row">
+      <div class="hero-pill-group">
         <span class="hero-pill hero-pill--rose">Teamwork &amp; collaboration</span>
         <span class="hero-pill hero-pill--rose">Project delivery &amp; deadlines</span>
         <span class="hero-pill hero-pill--rose">Communication</span>

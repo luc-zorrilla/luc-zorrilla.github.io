@@ -52,7 +52,6 @@ en:
     preprint: "Preprint ↗"
     pdf: "PDF ↗"
   cv:
-    eyebrow: "Curriculum vitae"
     core_skills: "Core skills"
     experience: "Experience"
     education: "Education"
@@ -131,7 +130,6 @@ fr:
     preprint: "Prépublication ↗"
     pdf: "PDF ↗"
   cv:
-    eyebrow: "Curriculum vitæ"
     core_skills: "Compétences principales"
     experience: "Expérience"
     education: "Formation"

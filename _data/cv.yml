@@ -3,7 +3,7 @@ profile:
   tagline: "Computational physicist & data scientist"
   location: "Lausanne, Switzerland"
   summary: >-
-    Scientist at EPFL's Living Patterns Laboratory, working across computational
+    Data Scientist at EPFL's Living Patterns Laboratory, working across computational
     physics, data analysis, and scientific software. I turn complex, noisy data
     into models and tools that are easy to explore, test, and share.
 
@@ -110,7 +110,7 @@ timeline:
   - id: epfl
     dates: "2026 – present"
     dates_exact: "2026 – present"
-    role: "Scientist"
+    role: "Data Scientist"
     institution: "EPFL"
     institution_full: "École polytechnique fédérale de Lausanne"
     institution_url: "https://www.epfl.ch/labs/lpl/"
@@ -141,14 +141,14 @@ timeline:
     dates: "2021 – 2025"
     dates_exact: "2021 – Sep 2025"
     role: "PhD Researcher in Physics"
-    institution: "IMEDEA (UIB–CSIC)"
+    institution: "IMEDEA"
     institution_full: "Institut Mediterrani d'Estudis Avançats"
     institution_url: "https://imedea.uib-csic.es/en/"
-    place: "Esporles / Palma, Spain"
+    place: "Esporles"
     summary: >-
       Investigated the viscoelastic properties of <em>C. reinhardtii</em>
       flagella through high-speed experiments, simulation, and inverse problems,
-      earning a PhD with Sobresaliente Cum Laude under Marco Polin.
+      earning a PhD with Sobresaliente Cum Laude under the supervision of Marco Polin.
     projects:
       - "RheoFlag"
       - "ExperimentalDesign"
@@ -188,7 +188,6 @@ project_extras:
 
 publications:
   - "zorrilla2025hydrodynamics"
-  - "metra2021temperature"
 
 languages:
   - label: "French"
@@ -341,7 +340,7 @@ variants:
   data-scientist:
     tagline: "Data scientist · Statistical modelling & machine learning"
     summary: >-
-      Scientist at EPFL working at the intersection of statistical modelling,
+      Data Scientist at EPFL working at the intersection of statistical modelling,
       Bayesian inference, and machine learning. I build reproducible workflows
       to learn interpretable models from complex physical and biological data.
     core_skills:
@@ -474,7 +473,7 @@ variants:
   theoretical-biophysics:
     tagline: "Theoretical & computational biophysics"
     summary: >-
-      Scientist at EPFL working on collective dynamics in living systems, from
+      Data Scientist at EPFL working on collective dynamics in living systems, from
       active flagella to cilia arrays. I combine stochastic modelling,
       simulation, and deep learning to connect microscopic interactions to
       emergent behaviour.
