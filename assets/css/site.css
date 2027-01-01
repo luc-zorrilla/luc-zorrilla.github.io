@@ -1114,6 +1114,33 @@ a.cv-skill-chip:hover { border-color: var(--rf-accent); color: var(--rf-text); t
 .cv-institution-full { display: block; color: var(--rf-muted); font-size: 0.78rem; margin-top: 0.12rem; }
 .cv-entry-summary { color: var(--rf-text-soft); font-size: 0.9rem; line-height: 1.58; margin: 0; }
 .cv-entry-summary em { color: var(--rf-text); }
+.cv-entry-funding {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 0.55rem;
+  margin: 0.65rem 0 0;
+  color: var(--rf-text-soft);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+.cv-funding-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.14rem 0.5rem;
+  border: 1px solid #7ee2a84d;
+  border-radius: 999px;
+  background: #05df7210;
+  color: var(--rf-accent);
+  font-family: var(--rf-font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.35;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.education-funding { margin-top: 0.75rem; }
 .cv-entry-projects {
   display: flex;
   flex-wrap: wrap;

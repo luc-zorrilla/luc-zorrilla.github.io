@@ -116,6 +116,13 @@ layout: default
               </div>
               <p class="cv-entry-summary">{{ exp_summary }}</p>
 
+              {% if exp.funding %}
+                <p class="cv-entry-funding">
+                  <span class="cv-funding-tag">{{ t.cv.funding }}</span>
+                  <span>{{ exp.funding }}</span>
+                </p>
+              {% endif %}
+
               {% if exp_projects %}
                 <p class="cv-entry-projects">
                   <span class="cv-projects-label">{{ t.cv.projects_label }}</span>

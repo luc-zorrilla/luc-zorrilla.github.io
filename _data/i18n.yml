@@ -55,6 +55,7 @@ en:
     core_skills: "Core skills"
     experience: "Experience"
     education: "Education"
+    funding: "Funding"
     more_detail: "More detail →"
     languages: "Languages"
     selected_publications: "Selected publications"
@@ -73,6 +74,7 @@ en:
     title: "Education"
     intro: "Five years of higher education recognised through the ENSTA engineering degree and KTH master's, preceded by two years of classes préparatoires."
     examples_heading: "Examples & projects"
+    funding: "Funding"
     skill_groups: "Skill groups"
     legend_aria: "Skill group color key"
   rheoflag_loop:
@@ -141,6 +143,7 @@ fr:
     core_skills: "Compétences principales"
     experience: "Expérience"
     education: "Formation"
+    funding: "Financement"
     more_detail: "Plus de détails →"
     languages: "Langues"
     selected_publications: "Publications sélectionnées"
@@ -159,6 +162,7 @@ fr:
     title: "Formation"
     intro: "Cinq années d’études supérieures reconnues par le diplôme d’ingénieur ENSTA et le master KTH, précédées de deux années de classes préparatoires."
     examples_heading: "Exemples et projets"
+    funding: "Financement"
     skill_groups: "Groupes de compétences"
     legend_aria: "Légende des couleurs des groupes de compétences"
   rheoflag_loop:
