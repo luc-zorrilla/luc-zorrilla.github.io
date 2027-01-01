@@ -6,9 +6,9 @@ title: InformationBottleneck
 order: 4
 eyebrow: "INFORMATION THEORY · BIOPHYSICS"
 question: "Can a few variables capture the essential dynamics of a metachronal wave?"
-description: "Information bottleneck analysis of high-speed Didinium recordings, from exact compression of discrete states to deep variational encoders."
+description: "Applying existing exact and variational information bottleneck methods to high-speed Didinium recordings of metachronal waves."
 summary: >
-  Cilia arrays coordinate into travelling metachronal waves, yet high-speed recordings contain far more detail than the wave itself. Using exact and variational information bottleneck methods, this project seeks a low-dimensional representation that keeps what is needed to predict future ciliary motion while discarding noise and redundant detail. Ongoing work.
+  Cilia arrays coordinate into travelling metachronal waves, yet high-speed recordings contain far more detail than the wave itself. Applying existing exact and variational information bottleneck methods, this project seeks a low-dimensional representation of Didinium cilia dynamics that keeps what is needed to predict future motion while discarding noise and redundant detail. Ongoing work.
 tags:
   - { label: "Dynamical Systems", tone: orange }
   - { label: "Deep Learning", tone: blue }
@@ -32,7 +32,7 @@ math: true
 
 Cilia are the microscopic beating appendages that move fluid across cell surfaces. On the surface of the ciliate *Didinium*, thousands of cilia beat in a coordinated travelling pattern called a **metachronal wave**. High-speed recordings capture this wave in space and time, but they also capture much more: local fluctuations, variations in ciliary shape, illumination changes and noise. The recordings are therefore high-dimensional, even though the coordinated wave may be governed by only a few collective variables.
 
-This project asks a simple question: **how much of the recording can we throw away while still retaining the information needed to predict how the wave will evolve?** To answer it, we use the **information bottleneck (IB)**, a principled way to compress data while preserving what is *relevant* for a chosen prediction task. The work combines exact IB on discrete states with deep variational IB on high-speed image data.
+This project asks a simple question: **how much of the recording can we throw away while still retaining the information needed to predict how the wave will evolve?** To answer it, I apply the **information bottleneck (IB)**, a principled way to compress data while preserving what is *relevant* for a chosen prediction task. The IB framework and its exact and variational implementations come from the cited works (Schmitt et al., 2023); this project focuses on applying those existing methods to *Didinium* metachronal-wave recordings, rather than developing the IB methods themselves.
 
 ## The information bottleneck idea
 
@@ -75,10 +75,12 @@ In this project, we treat the high-speed recording of the *Didinium* cilia array
 - ignores frame-to-frame noise and redundant local detail,
 - reveals the effective dimensionality and collective coordinates of the wave, such as its phase and propagation.
 
-Two complementary implementations make this possible:
+To apply the bottleneck to the recordings, I use two existing, complementary IB implementations from the cited work:
 
 - **Exact IB** (`exactIB/`, `src/exact_IB_utils/`) solves the discrete bottleneck with Blahut–Arimoto iterations on binned states and transfer operators. It provides exact compression–relevance curves and benchmarks on simulated systems such as the double well, four well and Stuart–Landau oscillator.
 - **Variational IB** (`variational_ib/`, `src/variational_IB_utils/`) trains deep encoders with the KL and InfoNCE bounds above. It scales to image and video data and includes an experimental one-dimensional periodic wave recording in `variational_ib/MW_1D`.
+
+These implementations are inherited from the cited authors' IB framework; the contribution of this project is their application to high-speed *Didinium* recordings and the interpretation of the resulting low-dimensional variables for metachronal-wave dynamics.
 
 By sweeping the latent dimension and the compression–relevance tradeoff, we can ask how many variables are needed to describe the metachronal wave, compare the learned dynamics with the full high-dimensional recording, and build a data-driven route from raw high-speed imaging to a minimal dynamical description of the cilia array. This is ongoing work.
 

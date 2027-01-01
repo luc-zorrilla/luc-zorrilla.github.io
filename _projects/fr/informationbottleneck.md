@@ -7,9 +7,9 @@ title: InformationBottleneck
 order: 4
 eyebrow: "THÉORIE DE L’INFORMATION · BIOPHYSIQUE"
 question: "Quelques variables suffisent-elles à capturer la dynamique essentielle d’une onde métachronale ?"
-description: "Analyse par goulot d’étranglement informationnel d’enregistrements haute vitesse de Didinium, de la compression exacte d’états discrets aux encodeurs variationnels profonds."
+description: "Application de méthodes existantes de goulot d’étranglement informationnel exact et variationnel à des enregistrements haute vitesse d’ondes métachronales de Didinium."
 summary: >
-  Les rangées de cils se coordonnent en ondes métachronales voyageant sur la cellule, alors que les enregistrements haute vitesse contiennent bien plus de détail que l’onde elle-même. À l’aide de méthodes exactes et variationnelles de goulot d’étranglement informationnel, ce projet cherche une représentation de basse dimension qui préserve l’information nécessaire pour prédire le mouvement futur des cils tout en écartant le bruit et la redondance. Travaux en cours.
+  Les rangées de cils se coordonnent en ondes métachronales voyageant sur la cellule, alors que les enregistrements haute vitesse contiennent bien plus de détail que l’onde elle-même. En appliquant des méthodes existantes de goulot d’étranglement informationnel exact et variationnel, ce projet cherche une représentation de basse dimension de la dynamique des cils de Didinium qui préserve l’information nécessaire pour prédire le mouvement futur tout en écartant le bruit et la redondance. Travaux en cours.
 tags:
   - { label: "Systèmes dynamiques", tone: orange }
   - { label: "Apprentissage profond", tone: blue }
@@ -33,7 +33,7 @@ math: true
 
 Les cils sont les appendices microscopiques battants qui déplacent le fluide à la surface des cellules. Sur la surface du cilié *Didinium*, des milliers de cils battent selon un motif voyageant coordonné appelé **onde métachronale**. Les enregistrements haute vitesse capturent cette onde dans l’espace et le temps, mais aussi bien plus : fluctuations locales, variations de forme des cils, changements d’éclairage et bruit. Les enregistrements sont donc de grande dimension, alors que l’onde coordonnée pourrait être gouvernée par seulement quelques variables collectives.
 
-Ce projet pose une question simple : **quelle part de l’enregistrement pouvons-nous écarter tout en conservant l’information nécessaire pour prédire l’évolution de l’onde ?** Pour y répondre, nous utilisons le **goulot d’étranglement informationnel** (information bottleneck, IB), une méthode rigoureuse pour compresser des données tout en préservant ce qui est *pertinent* pour une tâche de prédiction donnée. Le travail combine l’IB exact sur des états discrets et l’IB variationnel profond sur données d’images haute vitesse.
+Ce projet pose une question simple : **quelle part de l’enregistrement pouvons-nous écarter tout en conservant l’information nécessaire pour prédire l’évolution de l’onde ?** Pour y répondre, j’applique le **goulot d’étranglement informationnel** (information bottleneck, IB), une méthode rigoureuse pour compresser des données tout en préservant ce qui est *pertinent* pour une tâche de prédiction donnée. Le cadre IB et ses implémentations exacte et variationnelle proviennent des travaux cités (Schmitt et al., 2023) ; ce projet se concentre sur l’application de ces méthodes existantes aux enregistrements d’ondes métachronales de *Didinium*, plutôt que sur le développement des méthodes IB elles-mêmes.
 
 ## L’idée du goulot d’étranglement informationnel
 
@@ -76,10 +76,12 @@ Dans ce projet, nous traitons l’enregistrement haute vitesse du réseau de cil
 - ignore le bruit image par image et les détails locaux redondants,
 - révèle la dimension effective et les coordonnées collectives de l’onde, comme sa phase et sa propagation.
 
-Deux implémentations complémentaires rendent cela possible :
+Pour appliquer le goulot aux enregistrements, j’utilise deux implémentations IB existantes et complémentaires issues des travaux cités :
 
 - **IB exact** (`exactIB/`, `src/exact_IB_utils/`) résout le goulot discret par itérations de Blahut–Arimoto sur des états discrétisés et des opérateurs de transfert. Il fournit des courbes exactes compression–pertinence et des références sur des systèmes simulés comme le double puits, le quadruple puits et l’oscillateur de Stuart–Landau.
 - **IB variationnel** (`variational_ib/`, `src/variational_IB_utils/`) entraîne des encodeurs profonds avec les bornes KL et InfoNCE ci-dessus. Il passe à l’échelle des images et des vidéos et inclut un enregistrement expérimental d’onde périodique unidimensionnelle dans `variational_ib/MW_1D`.
+
+Ces implémentations sont héritées du cadre IB des auteurs cités ; la contribution de ce projet réside dans leur application à des enregistrements haute vitesse de *Didinium* et dans l’interprétation des variables de basse dimension obtenues pour la dynamique des ondes métachronales.
 
 En balayant la dimension latente et le compromis compression–pertinence, nous pouvons demander combien de variables suffisent à décrire l’onde métachronale, comparer la dynamique apprise à l’enregistrement complet de grande dimension, et construire une voie guidée par les données de l’imagerie haute vitesse brute à une description dynamique minimale du réseau de cils. Travaux en cours.
 
