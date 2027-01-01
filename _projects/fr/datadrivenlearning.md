@@ -16,6 +16,7 @@ tags:
   - { label: "Modèles de basse dimension", tone: orange }
   - { label: "Régression parcimonieuse", tone: orange }
   - { label: "Dynamique stochastique", tone: teal }
+  - { label: "Systèmes dynamiques", tone: orange }
 repo: "https://github.com/luc-zorrilla/DataDrivenLearning"
 card_image: "/assets/media/projects/datadrivenlearning/graphical-abstract.webp"
 card_image_alt: "Résumé graphique : données bruitées, découverte parcimonieuse d’un modèle et loi physique simple qui prédit des données non vues"
@@ -23,10 +24,6 @@ math: true
 ---
 
 ## Vue d’ensemble
-
-{% capture graphical_abstract_caption %}Des trajectoires expérimentales bruitées sont confrontées à une bibliothèque de termes candidats par régression parcimonieuse, qui ne conserve que les quelques termes nécessaires pour expliquer la dynamique observée. L’équation parcimonieuse obtenue est interprétable et prédit des données non vues (illustré avec un oscillateur harmonique amorti comme exemple).{% endcapture %}
-
-{% include media-figure.html src="/assets/media/projects/datadrivenlearning/graphical-abstract.webp" alt="Résumé graphique en trois panneaux sur fond bleu nuit intitulé Des données bruitées aux lois physiques simples. Panneau de gauche, Données bruitées : points bleus et verts de séries temporelles bruitées pour deux états x et v. Panneau central, Découverte parcimonieuse du modèle : une matrice de bibliothèque de candidats Θ multipliée par un vecteur de coefficients ξ presque vide égale un vecteur cible de dérivées ẋ, avec des cases vertes mettant en évidence les quelques termes sélectionnés. Panneau de droite, Loi simple et prédiction : l’équation découverte ẍ = −ω²x − γẋ au-dessus d’un graphique de validation où une courbe modèle verte lisse suit des données bleues bruitées et extrapole dans une région de prévision ombrée." title="Des données bruitées aux lois physiques simples." caption=graphical_abstract_caption class="media-figure--diagram" %}
 
 Beaucoup de systèmes physiques paraissent compliqués — une cellule qui migre, une bille dans un fluide, un tissu en croissance — mais leur comportement est souvent gouverné par quelques variables et des règles simples. Ce projet explore comment retrouver ces règles directement à partir des données : à partir de mesures de l’évolution d’un système, nous cherchons un modèle mathématique *simple* qui l’explique et qu’une personne peut lire et comprendre.
 
