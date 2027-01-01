@@ -17,7 +17,7 @@ tags:
   - { label: "Information theory", tone: orange }
 repo: "https://github.com/luc-zorrilla/ExperimentalDesign"
 card_image: "/assets/media/projects/experimentaldesign/graphical-abstract.webp"
-card_image_alt: "Graphical abstract: uncertain parameters, candidate measurement positions, expected information gain maximised with adjoint gradients, and a tighter posterior after measuring."
+card_image_alt: "Diagram with a shared truth curve, prior and uncertainty curves, faded wide and tight Gaussians, two amber selected data points, and an amber arrow labelled arg max U(d)."
 math: true
 ---
 

@@ -18,7 +18,7 @@ tags:
   - { label: "Théorie de l’information", tone: orange }
 repo: "https://github.com/luc-zorrilla/ExperimentalDesign"
 card_image: "/assets/media/projects/experimentaldesign/graphical-abstract.webp"
-card_image_alt: "Résumé graphique : paramètres incertains, positions de mesure candidates, gain d’information attendu maximisé par gradients adjoints, et loi a posteriori plus étroite après la mesure."
+card_image_alt: "Schéma avec une courbe de vérité commune, des courbes a priori et d’incertitude, des gaussiennes larges et étroites estompées, deux points de données sélectionnés en ambre et une flèche ambre « arg max U(d) »."
 math: true
 ---
 
