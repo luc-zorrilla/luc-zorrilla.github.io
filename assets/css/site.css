@@ -1258,7 +1258,7 @@ a.cv-skill-chip:hover { border-color: var(--rf-accent); color: var(--rf-text); t
   .cv-header { gap: 1rem 1.1rem; }
   .cv-portrait { width: 6.25rem; border-radius: 12px; }
   .cv-portrait img { border-radius: 9px; }
-  .cv-header-main { flex-direction: column; align-items: flex-start; gap: 0.2rem; }
+  .cv-header-main { flex-direction: column; align-items: stretch; gap: 0.2rem; }
   .cv-tagline { margin-left: 0; text-align: left; }
 }
 @media (max-width: 600px) {
