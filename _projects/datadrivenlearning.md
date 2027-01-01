@@ -16,10 +16,16 @@ tags:
   - { label: "Sparse regression", tone: orange }
   - { label: "Stochastic dynamics", tone: teal }
 repo: "https://github.com/luc-zorrilla/DataDrivenLearning"
+card_image: "/assets/media/projects/datadrivenlearning/graphical-abstract.webp"
+card_image_alt: "Graphical abstract: noisy data, sparse model discovery, and a simple physical law that predicts unseen data"
 math: true
 ---
 
 ## Overview
+
+{% capture graphical_abstract_caption %}Noisy experimental trajectories are searched over a candidate library of terms using sparse regression, which keeps only the few terms needed to explain the observed dynamics. The resulting parsimonious equation is interpretable and predicts unseen data (illustrated with a damped harmonic oscillator as a running example).{% endcapture %}
+
+{% include media-figure.html src="/assets/media/projects/datadrivenlearning/graphical-abstract.webp" alt="Three-panel graphical abstract on a dark navy background titled From noisy data to simple physical laws. Left panel, Noisy data: noisy blue and green time-series points for two states x and v. Center panel, Sparse model discovery: a candidate library matrix Θ multiplied by a mostly empty sparse coefficient vector ξ equals a target derivative vector ẋ, with green cells highlighting the few selected terms. Right panel, Simple law and prediction: the discovered equation ẍ = −ω²x − γẋ above a validation plot where a smooth green model curve tracks noisy blue data and extrapolates into a shaded forecast region." title="From noisy data to simple physical laws." caption=graphical_abstract_caption class="media-figure--diagram" %}
 
 Many physical systems look complicated — a migrating cell, a bead in a fluid, a growing tissue — yet their behaviour is often governed by a few variables and simple rules. This project explores how to find those rules directly from data: given measurements of how a system moves or changes, we search for a *simple* mathematical model that explains it and that a person can read and understand.
 
