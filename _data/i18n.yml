@@ -37,7 +37,6 @@ en:
     play_with_showcases: "Play with showcases below!"
     other_projects: "Other projects"
     all_projects: "All projects →"
-    skills_aria: "Research areas, technical skills, and soft skills"
     video_aria: "Animated RheoFlag filament sweep under oscillatory cross-flow with tip trajectory"
   projects:
     title: "Projects"
@@ -134,7 +133,6 @@ fr:
     play_with_showcases: "Explorez les démonstrateurs ci-dessous !"
     other_projects: "Autres projets"
     all_projects: "Tous les projets →"
-    skills_aria: "Domaines de recherche, compétences techniques et compétences humaines"
     video_aria: "Balayage animé d’un filament RheoFlag sous un écoulement croisé oscillant avec trajectoire de l’extrémité"
   projects:
     title: "Projets"

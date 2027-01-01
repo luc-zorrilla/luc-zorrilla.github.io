@@ -2,6 +2,7 @@
 {% assign lang = project.lang | default: "en" %}
 {% assign t = site.data.i18n[lang] %}
 {% assign project_link = project.project_url | default: project.url %}
+{% assign project_skills_id = project.url | slugify | prepend: "project-skills-" %}
 <article class="rf-card {% if project.accent %}rf-card--glow{% else %}rf-card--accent-bar{% endif %}{% if project.loop_diagram %} rf-card--showcase{% endif %}" data-project-card data-project-title="{{ project.title | escape }}" data-project-tags="{{ project.tags | map: 'label' | jsonify | escape }}">
   <h3 class="card-title">
     {% if project.coming_soon %}
@@ -30,11 +31,7 @@
   {% endif %}
   <p class="card-desc">{{ project.summary | strip }}</p>
   {% unless project.loop_diagram or project.card_image %}
-    <div class="card-meta" data-pill-pack>
-      {% for tag in project.tags %}
-        <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}" data-project-tag="{{ tag.label | escape }}">{{ tag.label }}</span>
-      {% endfor %}
-    </div>
+    {% include project-skills.html tags=project.tags id=project_skills_id label=t.cv.skills_toggle class="project-skills-block--card" %}
     <div class="card-foot">
       {% if project.coming_soon %}
         <span class="rf-btn rf-btn--small card-coming-soon">{{ t.project_card.coming_soon }}</span>
@@ -47,10 +44,6 @@
     </div>
   {% endunless %}
   {% if project.loop_diagram or project.card_image %}
-    <div class="card-meta card-meta--after-media" data-pill-pack>
-      {% for tag in project.tags %}
-        <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}" data-project-tag="{{ tag.label | escape }}">{{ tag.label }}</span>
-      {% endfor %}
-    </div>
+    {% include project-skills.html tags=project.tags id=project_skills_id label=t.cv.skills_toggle class="project-skills-block--card project-skills-block--after-media" %}
   {% endif %}
 </article>

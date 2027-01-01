@@ -1,0 +1,15 @@
+{% assign project_skill_tags = include.tags %}
+{% if project_skill_tags and project_skill_tags.size > 0 %}
+<div class="project-skills-block{% if include.class %} {{ include.class }}{% endif %}">
+  <button type="button" class="cv-skills-toggle project-skills-toggle" data-skills-toggle aria-expanded="false" aria-controls="{{ include.id }}">
+    <span class="cv-skills-toggle-label">{{ include.label }}</span>
+    <span class="cv-skills-toggle-count">({{ project_skill_tags.size }})</span>
+    <span class="cv-skills-toggle-icon" aria-hidden="true"></span>
+  </button>
+  <div id="{{ include.id }}" class="cv-entry-skills project-skills-panel" data-skills-panel data-pill-pack hidden>
+    {% for tag in project_skill_tags %}
+      <button type="button" class="rf-chip skill-project-trigger{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}" data-skill-pill data-skill="{{ tag.label | escape }}" data-project-tag="{{ tag.label | escape }}" aria-pressed="false">{{ tag.label }}</button>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}

@@ -13,6 +13,7 @@ walkthrough_js: true
 {% assign projects = site.projects | where: "lang", lang | sort: "order" %}
 {% assign flagship = projects | where: "featured", true | first %}
 {% assign flagship_link = flagship.project_url | default: flagship.url %}
+{% assign selected_skills_id = "selected-work-skills-" | append: lang %}
 
 <section class="hero rf-grid-bg rf-glow-purple">
   <div class="rf-shell">
@@ -28,20 +29,6 @@ walkthrough_js: true
       </figure>
     </div>
 
-    <div class="hero-pills" data-pill-pack aria-label="{{ t.home.skills_aria }}">
-      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Dynamical Systems" aria-pressed="false">Dynamical Systems</button>
-      <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Design of Experiments" aria-pressed="false">Design of Experiments</button>
-      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Bayesian Inference" aria-pressed="false">Bayesian Inference</button>
-      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Information theory" aria-pressed="false">Information theory</button>
-      <button type="button" class="hero-pill hero-pill--orange skill-project-trigger" data-skill-pill data-skill="Inverse Problems" aria-pressed="false">Inverse Problems</button>
-      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Deep Learning" aria-pressed="false">Deep Learning</button>
-      <button type="button" class="hero-pill hero-pill--teal skill-project-trigger" data-skill-pill data-skill="Image analysis" aria-pressed="false">Image analysis</button>
-      <button type="button" class="hero-pill hero-pill--blue skill-project-trigger" data-skill-pill data-skill="Data-driven modelling" aria-pressed="false">Data-driven modelling</button>
-      <button type="button" class="hero-pill hero-pill--purple skill-project-trigger" data-skill-pill data-skill="Python" aria-pressed="false">Python</button>
-      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Teamwork &amp; collaboration" aria-pressed="false">Teamwork &amp; collaboration</button>
-      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Project delivery &amp; deadlines" aria-pressed="false">Project delivery &amp; deadlines</button>
-      <button type="button" class="hero-pill hero-pill--rose skill-project-trigger" data-skill-pill data-skill="Communication" aria-pressed="false">Communication</button>
-    </div>
   </div>
 </section>
 
@@ -57,13 +44,9 @@ walkthrough_js: true
           <p class="sw-question">{{ flagship.question }}</p>
         </div>
         <p class="sw-summary">{{ flagship.summary | strip }}</p>
-        <div class="card-meta sw-tags" data-pill-pack>
-          {% for tag in flagship.tags %}
-            <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}" data-project-tag="{{ tag.label | escape }}">{{ tag.label }}</span>
-          {% endfor %}
-        </div>
         <p class="sw-hint"><strong>{{ t.home.play_with_showcases }}</strong></p>
         {% include rheoflag-loop.html forward_url=flagship_link inverse_url=flagship.gui lang=lang %}
+        {% include project-skills.html tags=flagship.tags id=selected_skills_id label=t.cv.skills_toggle class="sw-skills" %}
       </div>
 
       <figure class="sw-media">

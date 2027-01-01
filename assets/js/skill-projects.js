@@ -262,11 +262,15 @@
 
   function findPanelToggle(panel) {
     if (!panel || !panel.id) return null;
-    var card = panel.closest ? panel.closest('.cv-entry-card') : null;
-    var root = card || document;
-    var toggles = root.querySelectorAll('[data-skills-toggle][aria-controls]');
-    for (var i = 0; i < toggles.length; i++) {
-      if (toggles[i].getAttribute('aria-controls') === panel.id) return toggles[i];
+    var container = panel.closest
+      ? panel.closest('.cv-entry-card, [data-project-card]')
+      : null;
+    var roots = container ? [container, document] : [document];
+    for (var r = 0; r < roots.length; r++) {
+      var toggles = roots[r].querySelectorAll('[data-skills-toggle][aria-controls]');
+      for (var i = 0; i < toggles.length; i++) {
+        if (toggles[i].getAttribute('aria-controls') === panel.id) return toggles[i];
+      }
     }
     return null;
   }
@@ -421,6 +425,7 @@
   function collectCardMatches(skill) {
     var cards = getTargets({ mode: 'cards', root: document });
     var matchedCards = [];
+    var revealedPanels = false;
     for (var i = 0; i < cards.length; i++) {
       var card = cards[i];
       var chips = card.querySelectorAll('[data-project-tag]');
@@ -435,9 +440,14 @@
       }
       if (cardMatched) {
         revealAncestors(card);
+        var panels = card.querySelectorAll('[data-skills-panel], .cv-entry-skills');
+        for (var p = 0; p < panels.length; p++) {
+          if (revealSkillPanel(panels[p])) revealedPanels = true;
+        }
         matchedCards.push(card);
       }
     }
+    if (revealedPanels) refreshPillPack();
     return matchedCards;
   }
 
@@ -471,7 +481,7 @@
 
     var preservePanel = null;
     if (typeof trigger.closest === 'function') {
-      preservePanel = trigger.closest('.cv-entry-skills');
+      preservePanel = trigger.closest('.cv-entry-skills, [data-skills-panel]');
     }
     clearSelection(false, preservePanel);
 

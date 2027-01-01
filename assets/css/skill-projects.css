@@ -77,6 +77,45 @@
   border-top: 0;
 }
 
+/* Project cards + selected work skills collapse --------------------------- */
+.project-skills-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  min-width: 0;
+}
+.project-skills-block--card {
+  margin-top: auto;
+}
+.rf-card .project-skills-block + .card-foot {
+  margin-top: 0.85rem;
+}
+.project-skills-toggle {
+  flex: 0 0 auto;
+  margin-left: 0;
+}
+.project-skills-panel {
+  width: 100%;
+  margin-top: 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--rf-border);
+}
+.project-skills-panel[hidden] {
+  display: none;
+}
+.project-skills-block .rf-chip {
+  color: #ffffff;
+  font-family: var(--rf-font-body);
+  line-height: 1.35;
+}
+.sw-main .sw-skills {
+  margin-top: 0.85rem;
+}
+.sw-main .sw-skills .cv-skills-toggle {
+  margin-left: 0;
+}
+
 /* Skill pill triggers ---------------------------------------------------- */
 .skill-project-trigger {
   -webkit-appearance: none;
