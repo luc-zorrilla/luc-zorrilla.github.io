@@ -12,7 +12,7 @@ description: Selected projects and interactive simulations.
 <section class="rf-section">
   <div class="rf-shell">
     <div class="section-head">
-      <h2>{{ t.projects.title }}</h2>
+      <h1>{{ t.projects.title }}</h1>
       <p>{{ t.projects.lede }}</p>
     </div>
 
@@ -35,7 +35,7 @@ description: Selected projects and interactive simulations.
 
     <div class="card-grid">
       {% for project in projects %}
-        {% include project-card.html project=project %}
+        {% include project-card.html project=project heading_level=2 %}
       {% endfor %}
     </div>
   </div>

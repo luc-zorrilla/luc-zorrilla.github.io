@@ -13,7 +13,7 @@ description: Parcours académique de Luc Zorrilla — doctorat en physique, mast
 <section class="rf-section">
   <div class="rf-shell">
     <div class="section-head">
-      <h2>{{ t.education.title }}</h2>
+      <h1>{{ t.education.title }}</h1>
       <p>{{ t.education.intro }}</p>
     </div>
 
@@ -44,7 +44,7 @@ description: Parcours académique de Luc Zorrilla — doctorat en physique, mast
               <span class="cv-dates">{{ edu.dates }}</span>
               <span class="cv-place">{{ edu.place }}</span>
             </div>
-            <h3 class="cv-role">{{ edu.role }}</h3>
+            <h2 class="cv-role">{{ edu.role }}</h2>
             <p class="cv-institution">
               {% if edu.institution_url %}
                 <a href="{{ edu.institution_url }}" target="_blank" rel="noopener">{{ edu.institution }}</a>
@@ -63,7 +63,7 @@ description: Parcours académique de Luc Zorrilla — doctorat en physique, mast
 
             {% if edu.examples %}
               <div class="education-examples">
-                <h4 class="education-subhead">{{ t.education.examples_heading }}</h4>
+                <h3 class="education-subhead">{{ t.education.examples_heading }}</h3>
                 <ul class="education-example-list">
                   {% for example in edu.examples %}
                     <li>

@@ -42,7 +42,7 @@
 <section class="rf-section skills-page" data-skill-count="{{ all_skills.size }}">
   <div class="rf-shell">
     <div class="section-head">
-      <h2>{{ t.skills_page.title }}</h2>
+      <h1>{{ t.skills_page.title }}</h1>
       <p>{{ t.skills_page.lede }}</p>
     </div>
 
@@ -57,10 +57,10 @@
         {% endfor %}
         {% if group_has_skill %}
           <section class="skills-group" aria-labelledby="skills-group-{{ group.tone }}">
-            <h3 class="skills-group-title" id="skills-group-{{ group.tone }}">
+            <h2 class="skills-group-title" id="skills-group-{{ group.tone }}">
               <span class="skill-legend-swatch skill-legend-swatch--{{ group.tone }}" aria-hidden="true"></span>
               {{ group.label }}
-            </h3>
+            </h2>
             <div class="skills-table-wrap" tabindex="0" role="region" aria-label="{{ group.label | escape }}">
               <table class="skills-table">
                 <caption class="skills-visually-hidden">{{ group.label }} — {{ t.skills_page.table_caption }}</caption>

@@ -3,14 +3,19 @@
 {% assign t = site.data.i18n[lang] %}
 {% assign project_link = project.project_url | default: project.url %}
 {% assign project_skills_id = project.url | slugify | prepend: "project-skills-" %}
+{% capture card_title %}
+  {% if project.coming_soon %}
+    {{ project.title }}
+  {% else %}
+    <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+  {% endif %}
+{% endcapture %}
 <article class="rf-card {% if project.accent %}rf-card--glow{% else %}rf-card--accent-bar{% endif %}{% if project.loop_diagram %} rf-card--showcase{% endif %}" data-project-card data-project-title="{{ project.title | escape }}" data-project-tags="{{ project.tags | map: 'label' | jsonify | escape }}">
-  <h3 class="card-title">
-    {% if project.coming_soon %}
-      {{ project.title }}
-    {% else %}
-      <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
-    {% endif %}
-  </h3>
+  {% if include.heading_level == 2 %}
+    <h2 class="card-title">{{ card_title | strip }}</h2>
+  {% else %}
+    <h3 class="card-title">{{ card_title | strip }}</h3>
+  {% endif %}
   {% if project.question %}
     <p class="card-question">{{ project.question }}</p>
   {% endif %}

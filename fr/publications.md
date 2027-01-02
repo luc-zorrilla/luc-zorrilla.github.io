@@ -12,7 +12,7 @@ description: Publications et prépublications.
 <section class="rf-section">
   <div class="rf-shell">
     <div class="section-head">
-      <h2>{{ t.publications.title }}</h2>
+      <h1>{{ t.publications.title }}</h1>
     </div>
 
     {% assign groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}
@@ -21,7 +21,7 @@ description: Publications et prépublications.
         <section class="pub-year-group">
           <div class="pub-year-head">
             <span class="pub-year-dot" aria-hidden="true"></span>
-            <h3 class="pub-year">{{ group.name }}</h3>
+            <h2 class="pub-year">{{ group.name }}</h2>
           </div>
           <div class="pub-list">
             {% for pub in group.items %}

@@ -537,6 +537,7 @@ body { margin: 0; }
   color: var(--rf-text-soft);
   padding-block: clamp(3.25rem, 7vw, 5rem);
 }
+.about-section h1,
 .about-section h2 {
   color: var(--rf-text);
   font-size: clamp(1.8rem, 3.6vw, 2.45rem);
@@ -610,6 +611,7 @@ body { margin: 0; }
   margin-bottom: 2rem;
   flex-wrap: wrap;
 }
+.section-head h1,
 .section-head h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); }
 .section-head p { color: var(--rf-muted); margin: 0; font-size: 0.9rem; }
 
