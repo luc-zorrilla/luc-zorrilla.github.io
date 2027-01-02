@@ -7,9 +7,9 @@ title: InformationBottleneck
 order: 4
 eyebrow: "THÉORIE DE L’INFORMATION · BIOPHYSIQUE"
 question: "Quelques variables suffisent-elles à capturer la dynamique essentielle d’une onde métachronale ?"
-description: "Application de méthodes existantes de goulot d’étranglement informationnel exactes et variationnelles à des enregistrements haute vitesse d’ondes métachronales de Didinium."
+description: "Application de méthodes de réduction de dimension telles que le goulot d’étranglement informationnel à des enregistrements haute vitesse d’ondes métachronales de Didinium."
 summary: >
-  Les rangées de cils se coordonnent en ondes métachronales voyageant sur la cellule, alors que les enregistrements haute vitesse contiennent bien plus de détail que l’onde elle-même. En appliquant des méthodes existantes de goulot d’étranglement informationnel exactes et variationnelles, ce projet cherche une représentation de basse dimension de la dynamique des cils de Didinium qui préserve l’information nécessaire pour prédire le mouvement futur tout en écartant le bruit et la redondance. Travaux en cours.
+  Les rangées de cils se coordonnent en ondes métachronales voyageant sur la cellule, alors que les enregistrements haute vitesse contiennent bien plus de détail que l’onde elle-même. En appliquant des méthodes de réduction de dimension telles que le goulot d’étranglement informationnel, ce projet pourrait révéler un plongement de basse dimension de la dynamique des cils de Didinium tout en écartant le bruit et la redondance. Travaux en cours.
 tags:
   - { label: "Dynamiques collectives", tone: accent }
   - { label: "Dynamique ciliaire", tone: accent }
@@ -37,44 +37,36 @@ math: true
 
 Les cils sont les appendices microscopiques battants qui déplacent le fluide à la surface des cellules. Sur la surface du cilié *Didinium*, des milliers de cils battent selon un motif voyageant coordonné appelé **onde métachronale**. Les enregistrements haute vitesse capturent cette onde dans l’espace et le temps, mais aussi bien plus : fluctuations locales, variations de forme des cils, changements d’éclairage et bruit. Les enregistrements sont donc de grande dimension, alors que l’onde coordonnée pourrait être gouvernée par seulement quelques variables collectives.
 
-Ce projet pose une question simple : **quelle part de l’enregistrement pouvons-nous écarter tout en conservant l’information nécessaire pour prédire l’évolution de l’onde ?** Pour y répondre, j’applique le **goulot d’étranglement informationnel** (information bottleneck, IB), une méthode rigoureuse pour compresser des données tout en préservant ce qui est *pertinent* pour une tâche de prédiction donnée. Le cadre IB et ses implémentations exactes et variationnelles proviennent des travaux cités (Schmitt et al., 2023) ; ce projet se concentre sur l’application de ces méthodes existantes aux enregistrements d’ondes métachronales de *Didinium*, plutôt que sur le développement des méthodes IB elles-mêmes.
+**Quelle part de l’enregistrement pouvons-nous écarter tout en conservant l’information nécessaire pour prédire l’évolution de l’onde ?** Pour y répondre, j’applique le **goulot d’étranglement informationnel** (information bottleneck, IB), une technique de compression de données issue de la théorie de l’information qui préserve ce qui est *pertinent* pour une tâche de prédiction donnée. Le cadre IB et ses implémentations exactes et variationnelles proviennent du groupe de Seara (Schmitt et al., 2023), avec lequel nous avons mis en place une collaboration. Ce projet vise à appliquer ces méthodes existantes aux enregistrements d’ondes métachronales de *Didinium*.
 
 ## L’idée du goulot d’étranglement informationnel
 
-Supposons que $X$ désigne les données observées — par exemple un profil spatial des cils à l’instant $t$ — et $Y$ ce que l’on cherche à prédire, comme le profil à un instant ultérieur $t+\Delta t$. Nous cherchons une représentation compressée $T$ déterminée par $X$ mais dotée de bien moins de degrés de liberté. Le goulot impose deux exigences concurrentes :
+Supposons que $X$ désigne les données observées — par exemple un profil spatial des cils à l’instant $t$ — et $Y$ ce que l’on cherche à prédire, comme le profil à un instant ultérieur $t+\Delta t$. Nous cherchons une représentation compressée $H$ déterminée par $X$ mais dotée de bien moins de degrés de liberté. Le goulot impose deux exigences concurrentes :
 
-- **Compression :** $T$ doit retenir le moins d’information possible sur $X$, en écartant le bruit et les détails redondants. On la mesure par l’information mutuelle $I(X;T)$.
-- **Pertinence :** $T$ doit tout de même conserver l’information sur $X$ qui aide à prédire $Y$. On la mesure par $I(T;Y)$.
+- **Compression :** $H$ doit retenir le moins d’information possible sur $X$, en écartant le bruit et les détails redondants. On la mesure par l’information mutuelle $I(X;H)$.
+- **Pertinence :** $H$ doit tout de même conserver l’information sur $X$ qui aide à prédire $Y$. On la mesure par $I(H;Y)$.
 
 Le goulot d’étranglement informationnel équilibre ces deux exigences dans un seul objectif :
 
 $$
-\mathcal{L}_{\mathrm{IB}} = I(X;T) - \beta\,I(T;Y),
+\mathcal{L}_{\mathrm{IB}} = I(X;H) - \beta\,I(H;Y),
 $$
 
-ce qui équivaut à minimiser le coût de compression sous une contrainte de pertinence minimale,
+Le paramètre $\beta$ sélectionne un point de la courbe de compromis : une compression plus forte peut écarter de l’information utile, tandis que conserver plus de détail conserve aussi plus de bruit. Pour un système dynamique, on pose $X=X_t$ et $Y=X_{t+\Delta t}$. La représentation obtenue n’est pas choisie à la main : c’est la variable compressée qui prédit le mieux l’avenir du système. Lorsqu’une séparation nette d’échelles de temps existe, cette approche retrouve naturellement les variables lentes de la réduction de modèle classique, mais elle s’applique aussi lorsque cette séparation n’est pas apparente (Schmitt et al., 2023).
+
+Pour les enregistrements de grande dimension, l’optimisation exacte devient rapidement intraitable. L’**IB variationnel** remplace $H$ par un encodeur neuronal $q(h\mid x)$ et optimise une borne calculable. Le terme de compression est majoré par une divergence de Kullback–Leibler,
 
 $$
-\min_{p(t\mid x)} I(X;T)
-\quad\text{sous contrainte}\quad
-I(T;Y)\ge I_0 .
+I(X;H) \le \mathbb{E}_{p(x)}\!\left[D_{\mathrm{KL}}\!\left(q(h\mid x)\,\|\,p(h)\right)\right],
 $$
 
-Le paramètre $\beta$ (ou la cible $I_0$) sélectionne un point de la courbe de compromis : une compression plus forte peut écarter de l’information utile, tandis que conserver plus de détail conserve aussi plus de bruit. Pour un système dynamique, on pose $X=X_t$ et $Y=X_{t+\Delta t}$. La représentation obtenue n’est pas choisie à la main : c’est la variable compressée qui prédit le mieux l’avenir du système. Lorsqu’une séparation nette d’échelles de temps existe, cette approche retrouve naturellement les variables lentes de la réduction de modèle classique, mais elle s’applique aussi lorsque cette séparation n’est pas apparente (Schmitt et al., 2023).
-
-Pour les enregistrements de grande dimension, l’optimisation exacte devient intraitable. L’**IB variationnel** remplace $T$ par un encodeur neuronal $q(t\mid x)$ et optimise une borne calculable. Le terme de compression est majoré par une divergence de Kullback–Leibler,
-
-$$
-I(X;T) \le \mathbb{E}_{p(x)}\!\left[D_{\mathrm{KL}}\!\left(q(t\mid x)\,\|\,p(t)\right)\right],
-$$
-
-tandis que le terme de pertinence est minoré par un décodeur appris ou un estimateur contrastif tel qu’InfoNCE. Entraîner l’encodeur sur ces bornes offre un moyen pratique d’apprendre des coordonnées de basse dimension directement à partir d’images ou de séries temporelles.
+tandis que le terme de pertinence est minoré par un décodeur appris ou un estimateur contrastif tel qu’InfoNCE. Entraîner l’encodeur sur ces bornes offre un moyen pratique d’apprendre des coordonnées de basse dimension directement à partir d’images ou de séries temporelles de grande dimension. Il a été montré que — sous certaines hypothèses — la structure mathématique de l’encodeur appris suit étroitement celle de l’IB exact, nous donnant un outil puissant qui peut aussi être interprété physiquement.
 
 ## Application aux ondes métachronales de *Didinium*
 
 La motivation pour étudier les cils de manière basse dimension vient d’expériences sur des cils isolés : malgré de grandes variations de fréquence et d’amplitude du battement selon les conditions, l’espace des formes d’onde ciliaires est effectivement de basse dimension (Geyer et al., 2022). La question suivante est de savoir si un réseau couplé de cils, battant ensemble en onde métachronale, peut lui aussi être décrit par un petit ensemble de variables collectives.
 
-Dans ce projet, nous traitons l’enregistrement haute vitesse du réseau de cils de *Didinium* comme un système dynamique. Le motif spatial actuel des cils est l’entrée $X_t$, et un motif ultérieur est la cible $X_{t+\Delta t}$. L’objectif est d’apprendre une représentation latente compacte $T$ qui :
+Dans ce projet, nous traitons l’enregistrement haute vitesse du réseau de cils de *Didinium* comme un système dynamique. Le motif spatial actuel des cils est l’entrée $X_t$, et un motif ultérieur est la cible $X_{t+\Delta t}$. L’objectif est d’apprendre une représentation latente compacte $H$ qui :
 
 - préserve l’information prédictive sur l’onde future,
 - ignore le bruit image par image et les détails locaux redondants,

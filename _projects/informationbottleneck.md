@@ -6,9 +6,9 @@ title: InformationBottleneck
 order: 4
 eyebrow: "INFORMATION THEORY · BIOPHYSICS"
 question: "Can a few variables capture the essential dynamics of a metachronal wave?"
-description: "Applying existing exact and variational information bottleneck methods to high-speed Didinium recordings of metachronal waves."
+description: "Applying dimensionality reduction methods such as the information bottleneck to high-speed Didinium recordings of metachronal waves."
 summary: >
-  Cilia arrays coordinate into travelling metachronal waves, yet high-speed recordings contain far more detail than the wave itself. Applying existing exact and variational information bottleneck methods, this project seeks a low-dimensional representation of Didinium cilia dynamics that keeps what is needed to predict future motion while discarding noise and redundant detail. Ongoing work.
+  Cilia arrays coordinate into travelling metachronal waves, yet high-speed recordings contain far more detail than the wave itself. Applying dimensionality reduction methods such as the information bottleneck could unveil a low-dimensional embedding of Didinium cilia dynamics while discarding noise and redundant detail. Ongoing work.
 tags:
   - { label: "Collective Dynamics", tone: accent }
   - { label: "Cilia dynamics", tone: accent }
@@ -36,44 +36,36 @@ math: true
 
 Cilia are the microscopic beating appendages that move fluid across cell surfaces. On the surface of the ciliate *Didinium*, thousands of cilia beat in a coordinated travelling pattern called a **metachronal wave**. High-speed recordings capture this wave in space and time, but they also capture much more: local fluctuations, variations in ciliary shape, illumination changes and noise. The recordings are therefore high-dimensional, even though the coordinated wave may be governed by only a few collective variables.
 
-This project asks a simple question: **how much of the recording can we throw away while still retaining the information needed to predict how the wave will evolve?** To answer it, I apply the **information bottleneck (IB)**, a principled way to compress data while preserving what is *relevant* for a chosen prediction task. The IB framework and its exact and variational implementations come from the cited works (Schmitt et al., 2023); this project focuses on applying those existing methods to *Didinium* metachronal-wave recordings, rather than developing the IB methods themselves.
+**How much of the recording can we throw away while still retaining the information needed to predict how the wave will evolve?** To answer it, I apply the **information bottleneck (IB)**, a data compression technique coming from information theory that preserves what is *relevant* for a chosen prediction task. The IB framework and its exact and variational implementations come from Seara's group (Schmitt et al., 2023) which we have spun a collaboration with. This project aims at applying those existing methods to *Didinium* metachronal-wave recordings.
 
 ## The information bottleneck idea
 
-Suppose $X$ is the data we observe — for example, a spatial profile of cilia at time $t$ — and $Y$ is what we care about predicting, such as the profile at a later time $t+\Delta t$. We look for a compressed representation $T$ that is determined by $X$ but has far fewer degrees of freedom. The bottleneck has two competing demands:
+Suppose $X$ is the data we observe — for example, a spatial profile of cilia at time $t$ — and $Y$ is what we care about predicting, such as the profile at a later time $t+\Delta t$. We look for a compressed representation $H$ that is determined by $X$ but has far fewer degrees of freedom. The bottleneck has two competing demands:
 
-- **Compression:** $T$ should retain as little information about $X$ as possible, discarding noise and redundant detail. This is measured by the mutual information $I(X;T)$.
-- **Relevance:** $T$ should still retain the information about $X$ that helps predict $Y$. This is measured by $I(T;Y)$.
+- **Compression:** $H$ should retain as little information about $X$ as possible, discarding noise and redundant detail. This is measured by the mutual information $I(X;H)$.
+- **Relevance:** $H$ should still retain the information about $X$ that helps predict $Y$. This is measured by $I(H;Y)$.
 
 The information bottleneck balances these two demands in one objective:
 
 $$
-\mathcal{L}_{\mathrm{IB}} = I(X;T) - \beta\,I(T;Y),
+\mathcal{L}_{\mathrm{IB}} = I(X;H) - \beta\,I(H;Y),
 $$
 
-which is equivalent to minimising the compression cost subject to a minimum relevance,
+The parameter $\beta$ selects a point on the tradeoff curve: stronger compression may discard useful information, while keeping more detail also keeps more noise. For a dynamical system we set $X=X_t$ and $Y=X_{t+\Delta t}$. The resulting representation is not chosen by hand; it is the compressed variable that best predicts the system's future. When a clear separation of timescales exists, this naturally recovers the slow variables of standard model reduction, but it can also be applied when no such separation is apparent (Schmitt et al., 2023).
+
+For high-dimensional recordings, the exact optimisation rapidly becomes intractable. **Variational IB** replaces $H$ with a neural-network encoder $q(h\mid x)$ and optimises a tractable bound. The compression term is upper-bounded by a Kullback–Leibler divergence,
 
 $$
-\min_{p(t\mid x)} I(X;T)
-\quad\text{subject to}\quad
-I(T;Y)\ge I_0 .
+I(X;H) \le \mathbb{E}_{p(x)}\!\left[D_{\mathrm{KL}}\!\left(q(h\mid x)\,\|\,p(h)\right)\right],
 $$
 
-The parameter $\beta$ (or the target $I_0$) selects a point on the tradeoff curve: stronger compression may discard useful information, while keeping more detail also keeps more noise. For a dynamical system we set $X=X_t$ and $Y=X_{t+\Delta t}$. The resulting representation is not chosen by hand; it is the compressed variable that best predicts the system's future. When a clear separation of timescales exists, this naturally recovers the slow variables of standard model reduction, but it can also be applied when no such separation is apparent (Schmitt et al., 2023).
-
-For high-dimensional recordings, the exact optimisation becomes intractable. **Variational IB** replaces $T$ with a neural-network encoder $q(t\mid x)$ and optimises a tractable bound. The compression term is upper-bounded by a Kullback–Leibler divergence,
-
-$$
-I(X;T) \le \mathbb{E}_{p(x)}\!\left[D_{\mathrm{KL}}\!\left(q(t\mid x)\,\|\,p(t)\right)\right],
-$$
-
-while the relevance term is lower-bounded by a learned decoder or a contrastive estimator such as InfoNCE. Training the encoder against these bounds gives a practical way to learn low-dimensional coordinates directly from images or time series.
+while the relevance term is lower-bounded by a learned decoder or a contrastive estimator such as InfoNCE. Training the encoder against these bounds gives a practical way to learn low-dimensional coordinates directly from images or high-dimensional time series. It has been shown that - under some assumptions - the mathematical structure of the learned encoder follows closely the one of the exact IB, giving us a powerful which can also be interpreted physically.
 
 ## Applying it to *Didinium* metachronal waves
 
 Motivation for looking at cilia in a low-dimensional way comes from single-cilium experiments: despite large changes in beat frequency and amplitude across conditions, the space of ciliary waveform shapes is effectively low-dimensional (Geyer et al., 2022). The next question is whether a coupled array of cilia, beating together in a metachronal wave, can likewise be described by a small set of collective variables.
 
-In this project, we treat the high-speed recording of the *Didinium* cilia array as a dynamical system. The current spatial pattern of the cilia is the input $X_t$, and a later pattern is the target $X_{t+\Delta t}$. The aim is to learn a compact latent representation $T$ that:
+In this project, we treat the high-speed recording of the *Didinium* cilia array as a dynamical system. The current spatial pattern of the cilia is the input $X_t$, and a later pattern is the target $X_{t+\Delta t}$. The aim is to learn a compact latent representation $H$ that:
 
 - preserves the predictive information about the future wave,
 - ignores frame-to-frame noise and redundant local detail,
