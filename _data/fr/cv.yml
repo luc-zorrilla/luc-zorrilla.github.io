@@ -38,7 +38,7 @@ core_skills:
   - "C++"
   - "Inférence bayésienne"
   - "Réduction de dimension"
-  - "Méthodes de Monte-Carlo par chaînes de Markov"
+  - "Monte-Carlo"
   - "Traitement du signal"
   - "Apprentissage profond"
   - "Modélisation guidée par les données"
@@ -83,7 +83,7 @@ skill_tones:
   "Optimisation adjointe": blue
   "Éléments finis": blue
   "Inférence bayésienne": blue
-  "Méthodes de Monte-Carlo par chaînes de Markov": blue
+  "Monte-Carlo": blue
 
   "Biologie cellulaire": teal
   "Plan d’expériences": teal
