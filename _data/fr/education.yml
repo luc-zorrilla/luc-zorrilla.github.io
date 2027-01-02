@@ -12,16 +12,16 @@ entries:
       Actions Marie Skłodowska-Curie (MSCA) – ITN PHYMOT (Horizon 2020)
     summary: >-
       Thèse de doctorat sur les propriétés viscoélastiques des flagelles de
-      <em>C. reinhardtii</em>, dirigée par Marco Polin et soutenue en septembre
-      2025 avec la mention Sobresaliente Cum Laude.
+      <em>C. reinhardtii</em>, dirigée par Marco Polin et soutenue avec la
+      mention Sobresaliente Cum Laude.
     paragraph: >-
       Mes travaux doctoraux ont porté sur les propriétés viscoélastiques des
       flagelles de <em>Chlamydomonas reinhardtii</em> sous la direction de Marco
       Polin. J’ai combiné la microscopie haute vitesse et la vélocimétrie par
       image de particules avec la modélisation continue, les problèmes inverses
       et l’inférence bayésienne pour retrouver les propriétés mécaniques à
-      partir de données expérimentales bruitées. La thèse a été soutenue en
-      septembre 2025 avec la mention Sobresaliente Cum Laude.
+      partir de données expérimentales bruitées. La thèse a été soutenue avec
+      la mention Sobresaliente Cum Laude.
     examples:
       - title: "RheoFlag"
         url: "/fr/projects/rheoflag/"

@@ -24,7 +24,7 @@ walkthrough_js: true
         <p class="status-line"><span class="rf-dot" aria-hidden="true"></span> Open to roles in mathematical modelling, scientific computing, software engineering, research and data science.</p>
         <div class="rf-row hero-actions">
           <a class="rf-btn rf-btn--primary" href="{{ '/assets/cv/luc-zorrilla-cv.pdf' | relative_url }}" download>{{ t.cv.download_pdf }}</a>
-          <a class="rf-btn" href="mailto:luc.zorrilla@epfl.ch">luc.zorrilla@epfl.ch</a>
+          <a class="rf-btn" href="mailto:luc.zorrilla@epfl.ch">email</a>
         </div>
       </div>
 

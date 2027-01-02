@@ -19,7 +19,6 @@ description: About Luc Zorrilla — Data Scientist at EPFL's Living Patterns Lab
       <p>Before moving to Lausanne, I completed my PhD in Physics at <a href="https://imedea.uib-csic.es/en/" target="_blank" rel="noopener">IMEDEA</a> on the viscoelastic properties of eukaryotic flagella under the supervision of <a href="https://mpolin.com/" target="_blank" rel="noopener">Marco Polin</a>, and I've continued working across simulation, inverse problems, Bayesian inference, and data-driven modelling ever since. I'm open to research and industry roles where these skills can help make sense of complex systems or turn messy data into reliable models and tools.</p>
       <p>Outside the lab, you have chances to find me on a hiking trail with a good view and perhaps no phone reception. If not, I might be playing board games in a warm place.</p>
       <p class="about-personal">Feel free to reach out for collaborations, scientific chat, or opportunities — and if you're a PhD or master student, for personal advice.</p>
-      <p class="about-cv-link"><a class="rf-link" href="{{ '/assets/cv/luc-zorrilla-cv.pdf' | relative_url }}" download>{{ t.cv.download_pdf }} →</a></p>
     </div>
   </div>
 </section>

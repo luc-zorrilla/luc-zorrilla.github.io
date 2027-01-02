@@ -23,11 +23,8 @@ layout: default
           {% endif %}
         </div>
         {% if page.tags %}
-          <div class="card-meta" data-pill-pack>
-            {% for tag in page.tags %}
-              <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}">{{ tag.label }}</span>
-            {% endfor %}
-          </div>
+          {% assign walkthrough_skills_id = page.url | slugify | prepend: "walkthrough-skills-" %}
+          {% include project-skills.html tags=page.tags id=walkthrough_skills_id label=t.cv.skills_toggle class="walkthrough-skills" plain=true %}
         {% endif %}
         <div class="rf-row walkthrough-actions">
           {% unless page.hide_hero_showcase_links %}

@@ -1,7 +1,6 @@
 {% assign lang = page.lang | default: "en" %}
 {% assign t = site.data.i18n[lang] %}
 {% assign site_desc = t.site_description | default: site.description %}
-{% assign rheo_path = "/" | append: lang | append: "/projects/rheoflag/" %}
 {% assign education_path = "/" | append: lang | append: "/education/" %}
 {% assign skills_path = "/" | append: lang | append: "/skills/" %}
 <footer class="site-footer">
@@ -17,7 +16,6 @@
         {% for link in site.data.links.footer %}
           <a href="{{ link.url }}" {% if link.external %}target="_blank" rel="noopener"{% endif %}>{{ link.label }}</a>
         {% endfor %}
-        <a href="{{ rheo_path | absolute_url }}">RheoFlag ↗</a>
       </span>
     </span>
   </div>

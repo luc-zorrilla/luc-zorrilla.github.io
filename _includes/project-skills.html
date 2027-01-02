@@ -8,7 +8,11 @@
   </button>
   <div id="{{ include.id }}" class="cv-entry-skills project-skills-panel" data-skills-panel data-pill-pack hidden>
     {% for tag in project_skill_tags %}
-      <button type="button" class="rf-chip skill-project-trigger{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}" data-skill-pill data-skill="{{ tag.label | escape }}" data-project-tag="{{ tag.label | escape }}" aria-pressed="false">{{ tag.label }}</button>
+      {% if include.plain %}
+        <span class="rf-chip{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}">{{ tag.label }}</span>
+      {% else %}
+        <button type="button" class="rf-chip skill-project-trigger{% if tag.tone %} rf-chip--{{ tag.tone }}{% endif %}" data-skill-pill data-skill="{{ tag.label | escape }}" data-project-tag="{{ tag.label | escape }}" aria-pressed="false">{{ tag.label }}</button>
+      {% endif %}
     {% endfor %}
   </div>
 </div>
