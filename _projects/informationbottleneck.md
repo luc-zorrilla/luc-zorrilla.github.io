@@ -59,7 +59,7 @@ $$
 I(X;H) \le \mathbb{E}_{p(x)}\!\left[D_{\mathrm{KL}}\!\left(q(h\mid x)\,\|\,p(h)\right)\right],
 $$
 
-while the relevance term is lower-bounded by a learned decoder or a contrastive estimator such as InfoNCE. Training the encoder against these bounds gives a practical way to learn low-dimensional coordinates directly from images or high-dimensional time series. It has been shown that - under some assumptions - the mathematical structure of the learned encoder follows closely the one of the exact IB, giving us a powerful which can also be interpreted physically.
+while the relevance term is lower-bounded by a learned decoder or a contrastive estimator such as InfoNCE. Training the encoder against these bounds gives a practical way to learn low-dimensional coordinates directly from images or high-dimensional time series. It has been shown that - under some assumptions - the mathematical structure of the learned encoder follows closely the one of the exact IB, giving us a powerful tool which can also be interpreted physically.
 
 ## Applying it to *Didinium* metachronal waves
 
@@ -71,16 +71,16 @@ In this project, we treat the high-speed recording of the *Didinium* cilia array
 - ignores frame-to-frame noise and redundant local detail,
 - reveals the effective dimensionality and collective coordinates of the wave, such as its phase and propagation.
 
-{% include media-figure.html src="/assets/media/projects/informationbottleneck/mw-data-example.webp" alt="Two-panel figure on a dark navy background. Left: space–time kymograph of the experimental metachronal wave across 503 spatial sites and 300 time frames, with tilted bright bands showing a travelling wave. Right: three vertically offset snapshots of the curvature signal across sites 0–220 at frames 24, 48 and 72, showing the wave profile shifted along the array." title="Real metachronal-wave data" caption="Space–time kymograph (left; first 300 of 1,526 frames) and spatial snapshots (right; sites 0–220 at frames 24, 48 and 72) from the experimental one-dimensional MW recording <code>variational_ib/MW_1D/data/MW_1D.npy</code> (503 sites). The tilted bands and shifted profiles show the metachronal wave travelling along the cilia array." class="media-figure--diagram" %}
+{% include media-figure.html src="/assets/media/projects/informationbottleneck/mw-data-example.webp" alt="Two-panel figure on a dark navy background. Left: space–time kymograph of the experimental metachronal wave across 503 spatial sites and 300 time frames, with tilted bright bands showing a travelling wave. Right: three vertically offset snapshots of the curvature signal across sites 0–220 at frames 24, 48 and 72, showing the wave profile shifted along the array." title="Real metachronal-wave data" caption="Space–time kymograph (left; first 300 of 1,526 frames) and spatial snapshots (right; sites 0–220 at frames 24, 48 and 72) from the experimental one-dimensional MW recording (503 sites). The tilted bands and shifted profiles show the metachronal wave travelling along the cilia array." class="media-figure--diagram" %}
 
-To apply the bottleneck to the recordings, I use two existing, complementary IB implementations from the cited work:
+To apply the bottleneck to the recordings, I use two existing, complementary IB implementations from Schmitt et al. (2023):
 
-- **Exact IB** (`exactIB/`, `src/exact_IB_utils/`) solves the discrete bottleneck with Blahut–Arimoto iterations on binned states and transfer operators. It provides exact compression–relevance curves and benchmarks on simulated systems such as the double well, four well and Stuart–Landau oscillator.
-- **Variational IB** (`variational_ib/`, `src/variational_IB_utils/`) trains deep encoders with the KL and InfoNCE bounds above. It scales to image and video data and includes an experimental one-dimensional periodic wave recording in `variational_ib/MW_1D`.
+- **Exact IB** solves the discrete bottleneck with Blahut–Arimoto iterations on binned states and transfer operators. In practice this method is intractable for high-dimensional data, but it can be a good start to understand your data and the method itself.
+- **Variational IB** trains deep encoders with the KL and InfoNCE bounds above. It can be used on image, video data and time series alike.
 
 These implementations are inherited from the cited authors' IB framework; the contribution of this project is their application to high-speed *Didinium* recordings and the interpretation of the resulting low-dimensional variables for metachronal-wave dynamics.
 
-By sweeping the latent dimension and the compression–relevance tradeoff, we can ask how many variables are needed to describe the metachronal wave, compare the learned dynamics with the full high-dimensional recording, and build a data-driven route from raw high-speed imaging to a minimal dynamical description of the cilia array. This is ongoing work.
+By sweeping the latent dimension and the compression–relevance tradeoff, we can ask how many variables are needed to describe the metachronal wave, compare the learned dynamics with the full high-dimensional recording, and build a data-driven route from raw high-speed imaging to a minimal dynamical description of the cilia array (see [DataDrivenLearning]({{ '/en/projects/datadrivenlearning/' | relative_url }})). This is ongoing work.
 
 ## References
 
