@@ -65,7 +65,7 @@ Release an initially bent filament and its tip moves back towards the straight s
 
 ## A spring–dashpot view of the oscillating tip
 
-The full filament has many degrees of freedom, but its tip response can be summarised by a much smaller model: a two-dimensional spring–dashpot. In oscillatory flow the tip amplitude as a function of frequency is well described by this harmonic model, which is simple enough to fit directly. The knee frequency where the response starts to fall moves to lower frequency as $\tau_b$ increases. Comparing the fitted knee with the elastic-only ($\tau_b = 0$) elasto-hydrodynamic knee therefore gives a first estimate of how much internal dissipation matters.
+The full filament has many degrees of freedom, but its tip response can be summarised by a much smaller model: a two-dimensional spring–dashpot.
 
 To understand this response, reduce the tip to a particle of displacement $u(t)$ attached to a spring of stiffness $k$ and a dashpot of coefficient $\gamma$ in parallel, driven by a sinusoidal force of amplitude $B$ and angular frequency $\omega_0$:
 
@@ -75,16 +75,18 @@ Seeking the periodic solution $u(t)=C\sin(\omega_0 t-\phi)$ gives
 
 $$C=\frac{B}{\sqrt{k^2+(\omega_0\gamma)^2}},\qquad \phi=\arctan\!\left(\frac{\omega_0\gamma}{k}\right).$$
 
-The motion is therefore controlled by the single timescale $\tau=\gamma/k$. At low frequency ($\omega_0\tau\ll1$) the spring dominates: $u$ follows the force in phase with amplitude $B/k$. At high frequency ($\omega_0\tau\gg1$) the dashpot dominates: the response lags by $\pi/2$ and its amplitude decays as $B/(\omega_0\gamma)$. Dividing by the static amplitude and defining the dimensionless frequency $x=\omega_0\tau$ (identified with $\omega_0\tau_b$ for the tip) gives
+The motion is therefore controlled by the single timescale $\tau=\gamma/k$. At low frequency ($\omega_0\tau\ll1$) the spring dominates: $u$ follows the force in phase with amplitude $B/k$. At high frequency ($\omega_0\tau\gg1$) the dashpot dominates: the response lags by $\pi/2$ and its amplitude decays as $B/(\omega_0\gamma)$. Dividing by the static amplitude and defining the dimensionless frequency $x=\omega_0\tau$ gives
 
 $$\frac{C}{B/k}=\frac{1}{\sqrt{1+x^2}}.$$
 
-This is the harmonic response fitted in the figure. Its knee is at $x=1$ ($\omega_0=1/\tau_b$), where the amplitude is $1/\sqrt{2}$; at high frequency it falls as $1/x$, a straight line of slope $-1$ on log–log axes that moves to lower frequency as $\tau_b$ increases.
+This is the harmonic response fitted in the figure. Its knee is at $x=1$ ($\omega_0=1/\tau_b$); at high frequency amplitude falls as $1/x$, a straight line of slope $-1$ on log–log axes that moves to lower frequency as $\tau_b$ increases.
 
 <figure class="rf-walk-figure">
   <img src="{{ '/assets/media/projects/rheoflag/walkthrough/harmonic-response.webp' | relative_url }}" width="1502" height="927" alt="Tip amplitude response versus flow frequency for increasing internal bending timescales, with full-model points and spring-dashpot fits." loading="lazy" decoding="async">
   <figcaption><strong>Spring–dashpot fit to the tip response</strong> Normalized tip amplitude versus flow frequency $\omega_0$ for increasing $\tau_b$ (colour). Dots are full-model simulations and lines are fits of the simple harmonic response; the knee moves to lower frequencies as internal dissipation grows.</figcaption>
 </figure>
+
+In oscillatory flow the tip amplitude as a function of frequency is well described by this harmonic model, which is simple enough to fit directly. The knee frequency where the response starts to fall moves to lower frequency as $\tau_b$ increases. Comparing the fitted knee with the elastic-only ($\tau_b = 0$) elasto-hydrodynamic knee therefore gives a first estimate of how much internal dissipation matters.
 
 ## Inverting the model in two passes
 

@@ -66,7 +66,7 @@ Libérez un filament initialement plié et son extrémité revient vers la forme
 
 ## Une vue ressort-amortisseur de l’extrémité oscillante
 
-Le filament complet possède de nombreux degrés de liberté, mais sa réponse de l’extrémité peut être résumée par un modèle bien plus petit : un ressort-amortisseur bidimensionnel. Dans un écoulement oscillant, l’amplitude de l’extrémité en fonction de la fréquence est bien décrite par ce modèle harmonique, assez simple pour être ajusté directement. La fréquence du coude où la réponse commence à chuter se déplace vers les basses fréquences lorsque $\tau_b$ augmente. Comparer le coude ajusté au coude élasto-hydrodynamique purement élastique ($\tau_b = 0$) donne donc une première estimation de l’importance de la dissipation interne.
+Le filament complet possède de nombreux degrés de liberté, mais sa réponse de l’extrémité peut être résumée par un modèle bien plus petit : un ressort-amortisseur bidimensionnel.
 
 Pour comprendre l’origine de cette réponse, réduisons l’extrémité à une particule de déplacement $u(t)$ reliée à un ressort de raideur $k$ et à un amortisseur de coefficient $\gamma$ montés en parallèle, et soumise à une force sinusoïdale d’amplitude $B$ et de pulsation $\omega_0$ :
 
@@ -76,16 +76,18 @@ En cherchant la solution périodique $u(t)=C\sin(\omega_0 t-\phi)$, on obtient
 
 $$C=\frac{B}{\sqrt{k^2+(\omega_0\gamma)^2}},\qquad \phi=\arctan\!\left(\frac{\omega_0\gamma}{k}\right).$$
 
-La réponse est donc contrôlée par l’unique échelle de temps $\tau=\gamma/k$. À basse fréquence ($\omega_0\tau\ll1$), le ressort domine : $u$ suit la force en phase avec une amplitude $B/k$. À haute fréquence ($\omega_0\tau\gg1$), l’amortisseur domine : la réponse est en retard de $\pi/2$ et son amplitude décroît comme $B/(\omega_0\gamma)$. En normalisant par la réponse statique et en définissant la fréquence sans dimension $x=\omega_0\tau$ (identifiée à $\omega_0\tau_b$ pour l’extrémité), on obtient
+La réponse est donc contrôlée par l’unique échelle de temps $\tau=\gamma/k$. À basse fréquence ($\omega_0\tau\ll1$), le ressort domine : $u$ suit la force en phase avec une amplitude $B/k$. À haute fréquence ($\omega_0\tau\gg1$), l’amortisseur domine : la réponse est en retard de $\pi/2$ et son amplitude décroît comme $B/(\omega_0\gamma)$. En normalisant par la réponse statique et en définissant la fréquence sans dimension $x=\omega_0\tau$, on obtient
 
 $$\frac{C}{B/k}=\frac{1}{\sqrt{1+x^2}}.$$
 
-C’est la réponse harmonique ajustée sur la figure. Le coude se situe à $x=1$ ($\omega_0=1/\tau_b$), où l’amplitude vaut $1/\sqrt{2}$ ; à haute fréquence, elle décroît comme $1/x$, soit une droite de pente $-1$ en échelle log-log qui se déplace vers les basses fréquences lorsque $\tau_b$ augmente.
+C’est la réponse harmonique ajustée sur la figure. Le coude se situe à $x=1$ ($\omega_0=1/\tau_b$) ; à haute fréquence, l’amplitude décroît comme $1/x$, soit une droite de pente $-1$ en échelle log-log qui se déplace vers les basses fréquences lorsque $\tau_b$ augmente.
 
 <figure class="rf-walk-figure">
   <img src="{{ '/assets/media/projects/rheoflag/walkthrough/harmonic-response.webp' | relative_url }}" width="1502" height="927" alt="Réponse d’amplitude de l’extrémité en fonction de la fréquence d’écoulement pour des échelles de temps de flexion interne croissantes, avec les points du modèle complet et les ajustements ressort-amortisseur." loading="lazy" decoding="async">
   <figcaption><strong>Ajustement ressort-amortisseur de la réponse de l’extrémité</strong> Amplitude normalisée de l’extrémité en fonction de la fréquence d’écoulement $\omega_0$ pour $\tau_b$ croissant (couleur). Les points sont des simulations du modèle complet et les lignes des ajustements de la réponse harmonique simple ; le coude se déplace vers les basses fréquences à mesure que la dissipation interne augmente.</figcaption>
 </figure>
+
+Dans un écoulement oscillant, l’amplitude de l’extrémité en fonction de la fréquence est bien décrite par ce modèle harmonique, assez simple pour être ajusté directement. La fréquence du coude où la réponse commence à chuter se déplace vers les basses fréquences lorsque $\tau_b$ augmente. Comparer le coude ajusté au coude élasto-hydrodynamique purement élastique ($\tau_b = 0$) donne donc une première estimation de l’importance de la dissipation interne.
 
 ## Inverser le modèle en deux passes
 
