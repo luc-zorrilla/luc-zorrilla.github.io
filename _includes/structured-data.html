@@ -1,0 +1,60 @@
+{% assign lang = page.lang | default: "en" %}
+{% assign t = site.data.i18n[lang] %}
+{% assign site_desc = t.site_description | default: site.description %}
+{% assign person_id = site.url | append: "/#person" %}
+{% assign website_id = site.url | append: "/#website" %}
+{% assign page_url = page.url | absolute_url %}
+{% assign page_name = site.title %}
+{% if page.title %}{% assign page_name = page.title | append: " — " | append: site.title %}{% endif %}
+{% assign page_description = page.description | default: site_desc %}
+{% assign profiles = site.data.links.footer | where: "external", true %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "url": {{ site.url | append: "/" | jsonify }},
+      "jobTitle": "Data Scientist",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "EPFL — Living Patterns Laboratory",
+        "url": "https://www.epfl.ch/labs/lpl/"
+      },
+      "sameAs": [
+        {% for link in profiles %}
+        {{ link.url | jsonify }}{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ website_id | jsonify }},
+      "url": {{ site.url | append: "/" | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "inLanguage": ["en", "fr"],
+      "author": { "@id": {{ person_id | jsonify }} }
+    },
+    {
+      "@type": "WebPage",
+      "@id": {{ page_url | append: "#webpage" | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "name": {{ page_name | jsonify }},
+      "description": {{ page_description | strip_html | jsonify }},
+      "inLanguage": {{ lang | jsonify }},
+      "isPartOf": { "@id": {{ website_id | jsonify }} },
+      "about": { "@id": {{ person_id | jsonify }} }
+    }{% if page.layout == "walkthrough" %},
+    {
+      "@type": "CreativeWork",
+      "@id": {{ page_url | append: "#project" | jsonify }},
+      "name": {{ page.title | jsonify }},
+      "description": {{ page_description | strip_html | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "creator": { "@id": {{ person_id | jsonify }} }
+    }{% endif %}
+  ]
+}
+</script>

@@ -8,8 +8,11 @@ en:
     cv: "CV"
     aria_label: "Main navigation"
     home_aria: "Luc Zorrilla — home"
+    skip_link: "Skip to content"
   footer:
     contact: "Contact"
+  social:
+    default_image_alt: "Luc Zorrilla outdoors overlooking a lake and mountains"
   language_switch:
     aria_label: "Language"
   project_card:
@@ -107,8 +110,11 @@ fr:
     cv: "CV"
     aria_label: "Navigation principale"
     home_aria: "Luc Zorrilla — accueil"
+    skip_link: "Aller au contenu"
   footer:
     contact: "Contact"
+  social:
+    default_image_alt: "Luc Zorrilla en extérieur avec vue sur un lac et des montagnes"
   language_switch:
     aria_label: "Langue"
   project_card:

@@ -171,7 +171,7 @@
   line-height: 1;
 }
 [data-project-link].is-skill-match {
-  scroll-margin-top: 5.5rem;
+  scroll-margin-top: calc(var(--site-header-height, 4.25rem) + 1.25rem);
   scroll-margin-bottom: 2rem;
   color: var(--rf-text);
   background: #05df7224;

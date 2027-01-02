@@ -2,6 +2,23 @@
 (function () {
   "use strict";
 
+  /* ---- Sticky header offset for in-page anchors ---------------------- */
+  var siteHeader = document.querySelector(".site-header");
+  if (siteHeader && document.documentElement) {
+    var updateHeaderHeight = function () {
+      var height = siteHeader.getBoundingClientRect().height;
+      if (height > 0) {
+        document.documentElement.style.setProperty("--site-header-height", height + "px");
+      }
+    };
+
+    updateHeaderHeight();
+    window.addEventListener("resize", updateHeaderHeight, { passive: true });
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(updateHeaderHeight).observe(siteHeader);
+    }
+  }
+
   /* ---- Table of contents ---------------------------------------------- */
   var body = document.querySelector("[data-walkthrough-body]");
   var toc = document.querySelector("[data-walkthrough-toc]");

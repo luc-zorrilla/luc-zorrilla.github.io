@@ -1,9 +1,12 @@
+{% assign lang = page.lang | default: "en" %}
+{% assign t = site.data.i18n[lang] %}
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: 'en' }}">
+<html lang="{{ lang }}">
 {% include head.html %}
 <body class="rf-root">
+  <a class="skip-link" href="#main">{{ t.nav.skip_link }}</a>
   {% include nav.html %}
-  <main>
+  <main id="main" tabindex="-1">
     {{ content }}
   </main>
   {% include footer.html %}

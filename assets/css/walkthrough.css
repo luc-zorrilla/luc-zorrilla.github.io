@@ -301,7 +301,7 @@
   margin: 2.8rem 0 0.9rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--rf-border);
-  scroll-margin-top: 5.5rem;
+  scroll-margin-top: calc(var(--site-header-height, 4.25rem) + 1.25rem);
 }
 .walkthrough-body > h2:first-child {
   border-top: 0;
@@ -311,7 +311,7 @@
 .walkthrough-body h3 {
   font-size: 1.15rem;
   margin: 2rem 0 0.7rem;
-  scroll-margin-top: 5.5rem;
+  scroll-margin-top: calc(var(--site-header-height, 4.25rem) + 1.25rem);
 }
 .walkthrough-body p { margin: 0 0 1.05rem; }
 .walkthrough-body strong { color: var(--rf-text); }

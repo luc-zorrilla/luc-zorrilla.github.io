@@ -2,15 +2,23 @@
 {% assign t = site.data.i18n[lang] %}
 {% assign site_desc = t.site_description | default: site.description %}
 {% assign rheo_path = "/" | append: lang | append: "/projects/rheoflag/" %}
+{% assign education_path = "/" | append: lang | append: "/education/" %}
+{% assign skills_path = "/" | append: lang | append: "/skills/" %}
 <footer class="site-footer">
   <div class="rf-shell site-footer-inner">
     <span>{{ site.title }} · {{ site_desc }}</span>
     <span class="site-footer-links">
-      <span class="site-footer-label">{{ t.footer.contact }}</span>
-      {% for link in site.data.links.footer %}
-        <a href="{{ link.url }}" {% if link.external %}target="_blank" rel="noopener"{% endif %}>{{ link.label }}</a>
-      {% endfor %}
-      <a href="{{ rheo_path | absolute_url }}">RheoFlag ↗</a>
+      <span class="site-footer-links-group">
+        <a href="{{ education_path | relative_url }}">{{ t.education.title }}</a>
+        <a href="{{ skills_path | relative_url }}">{{ t.skills_page.title }}</a>
+      </span>
+      <span class="site-footer-links-group">
+        <span class="site-footer-label">{{ t.footer.contact }}</span>
+        {% for link in site.data.links.footer %}
+          <a href="{{ link.url }}" {% if link.external %}target="_blank" rel="noopener"{% endif %}>{{ link.label }}</a>
+        {% endfor %}
+        <a href="{{ rheo_path | absolute_url }}">RheoFlag ↗</a>
+      </span>
     </span>
   </div>
 </footer>
