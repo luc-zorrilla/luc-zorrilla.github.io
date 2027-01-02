@@ -8,7 +8,7 @@ eyebrow: "METHODS · DATA-DRIVEN MODELLING"
 question: "Can we discover simple, interpretable mathematical models directly from data?"
 description: "Systematic data-driven discovery of simple, interpretable models for physical systems."
 summary: >
-  How do we turn measurements of a physical system into a small set of equations that captures its behaviour? This project explores systematic ways to learn compact, interpretable models — governing equations and effective force fields — directly from data, rather than fitting a black box.
+  How do we turn measurements of a physical system into a small set of equations that captures its behaviour? This project explores systematic ways to learn compact, interpretable models — governing equations and effective force fields — directly from data, rather than fitting a black box. This project is ongoing work and is not done yet.
 tags:
   - { label: "Data-driven modelling", tone: blue }
   - { label: "Stochastic dynamics", tone: accent }
@@ -21,19 +21,17 @@ math: true
 
 ## Overview
 
-Many physical systems look complicated — a migrating cell, a bead in a fluid, a growing tissue — yet their behaviour is often governed by a few variables and simple rules. This project explores how to find those rules directly from data: given measurements of how a system moves or changes, we search for a *simple* mathematical model that explains it and that a person can read and understand.
+Many physical systems look complicated — a migrating cell — yet their behaviour is often governed by a few variables and simple rules. This project explores how to find those rules directly from data: given measurements of how a system moves or changes, we search for a *simple* mathematical model that explains it and that a person can read and understand.
 
 The goal is not only to predict what happens next, but to recover an equation or an effective force that can be interpreted physically, compared with theory, and reused in new situations.
 
-## The idea
-
 Suppose a system is described by one or a few state variables $\mathbf{x}(t)$ — positions, concentrations, shape parameters. We would like to discover how they evolve:
 
-$$\frac{d\mathbf{x}}{dt} = \mathbf{f}(\mathbf{x}),$$
+$$\frac{d\mathbf{x}}{dt} = \mathbf{f}(\mathbf{x}) + \xi(t),$$
 
 where the unknown function $\mathbf{f}$ is built from only a handful of simple terms: linear and nonlinear combinations of the variables, such as $x$, $x^2$, $\sin x$, or products. If the data really come from a low-dimensional process, a short expression can reproduce the observed dynamics.
 
-For noisy or fluctuating systems, such as a particle buffeted by its surroundings, the same idea applies to the effective force or drift that pushes the system on average. The model must then also account for the fluctuations, but the fitted force field still gives a compact picture of the landscape the system explores.
+For noisy or fluctuating systems, the same idea applies to the effective force or drift that pushes the system on average. The model must also account for and capture the fluctuations $\xi$.
 
 ## Approach
 
@@ -43,18 +41,9 @@ For noisy or fluctuating systems, such as a particle buffeted by its surrounding
 4. **Check and interpret.** Does the model predict data it has not seen? Are the coefficients stable? Do they correspond to known physical quantities such as stiffness, mobility, or interaction strength?
 5. **Validate with experiments.** Design new measurements to test the discovered model or to discriminate between candidate models (Brückner & Broedersz, 2024).
 
-## What makes a good model
-
-A useful data-driven model is:
-
-- **simple** enough to be written down, read, and analysed;
-- **predictive** beyond the data used to fit it;
-- **interpretable**, with parameters connected to physics rather than abstract weights;
-- **honest** about uncertainty and about the regime where it applies.
-
 ## Status
 
-This is an ongoing project. The aim is to bring these ingredients together into small, reproducible examples where a compact mathematical model is discovered from data and compared against known ground truth and experiments. Code and worked examples will be added to the repository.
+The aim is to apply this to a low-dimensional encoding of metachronal wave data (see [InformationBottleneck]({{ '/en/projects/informationbottleneck/' | relative_url }})) and see whether a compact mathematical representation can explain the observed real-world behaviour, while keeping interpretative power.
 
 ## References
 

@@ -9,7 +9,7 @@ eyebrow: "MÉTHODES · MODÉLISATION GUIDÉE PAR LES DONNÉES"
 question: "Peut-on découvrir directement à partir des données des modèles mathématiques simples et interprétables ?"
 description: "Découverte systématique, guidée par les données, de modèles simples et interprétables pour les systèmes physiques."
 summary: >
-  Comment transformer des mesures d’un système physique en quelques équations qui capturent son comportement ? Ce projet explore des méthodes systématiques pour apprendre des modèles compacts et interprétables — équations d’évolution et champs de forces effectifs — directement à partir des données, plutôt que d’ajuster une boîte noire.
+  Comment transformer des mesures d’un système physique en quelques équations qui capturent son comportement ? Ce projet explore des méthodes systématiques pour apprendre des modèles compacts et interprétables — équations d’évolution et champs de forces effectifs — directement à partir des données, plutôt que d’ajuster une boîte noire. Ce projet est en cours et n’est pas encore terminé.
 tags:
   - { label: "Modélisation guidée par les données", tone: blue }
   - { label: "Dynamique stochastique", tone: accent }
@@ -22,19 +22,17 @@ math: true
 
 ## Vue d’ensemble
 
-Beaucoup de systèmes physiques paraissent compliqués — une cellule qui migre, une bille dans un fluide, un tissu en croissance — mais leur comportement est souvent gouverné par quelques variables et des règles simples. Ce projet explore comment retrouver ces règles directement à partir des données : à partir de mesures de l’évolution d’un système, nous cherchons un modèle mathématique *simple* qui l’explique et que chacun peut lire et comprendre.
+Beaucoup de systèmes physiques paraissent compliqués — une cellule qui migre — mais leur comportement est souvent gouverné par quelques variables et des règles simples. Ce projet explore comment retrouver ces règles directement à partir des données : à partir de mesures de l’évolution d’un système, nous cherchons un modèle mathématique *simple* qui l’explique et que chacun peut lire et comprendre.
 
 L’objectif n’est pas seulement de prédire la suite, mais de retrouver une équation ou une force effective que l’on peut interpréter physiquement, comparer à la théorie et réutiliser dans de nouvelles situations.
 
-## L’idée
-
 Supposons qu’un système soit décrit par une ou quelques variables d’état $\mathbf{x}(t)$ — positions, concentrations, paramètres de forme. Nous voulons découvrir comment elles évoluent :
 
-$$\frac{d\mathbf{x}}{dt} = \mathbf{f}(\mathbf{x}),$$
+$$\frac{d\mathbf{x}}{dt} = \mathbf{f}(\mathbf{x}) + \xi(t),$$
 
 où la fonction inconnue $\mathbf{f}$ est construite à partir d’une poignée de termes simples : des combinaisons linéaires et non linéaires des variables, comme $x$, $x^2$, $\sin x$ ou des produits. Si les données proviennent réellement d’un processus de basse dimension, une expression courte peut reproduire la dynamique observée.
 
-Pour les systèmes bruités ou fluctuants, comme une particule agitée par son environnement, la même idée s’applique à la force ou à la dérive effectives qui poussent le système en moyenne. Le modèle doit alors aussi rendre compte des fluctuations, mais le champ de forces ajusté donne toujours une image compacte du paysage que le système explore.
+Pour les systèmes bruités ou fluctuants, la même idée s’applique à la force ou à la dérive effectives qui poussent le système en moyenne. Le modèle doit aussi rendre compte et capturer les fluctuations $\xi$.
 
 ## Démarche
 
@@ -44,18 +42,9 @@ Pour les systèmes bruités ou fluctuants, comme une particule agitée par son e
 4. **Vérifier et interpréter.** Le modèle prédit-il des données qu’il n’a pas vues ? Les coefficients sont-ils stables ? Correspondent-ils à des grandeurs physiques connues comme la raideur, la mobilité ou la force d’interaction ?
 5. **Valider par l’expérience.** Concevoir de nouvelles mesures pour tester le modèle découvert ou départager des modèles candidats (Brückner & Broedersz, 2024).
 
-## Ce qui fait un bon modèle
-
-Un bon modèle guidé par les données est :
-
-- **simple**, au point de pouvoir être écrit, lu et analysé ;
-- **prédictif** au-delà des données qui ont servi à l’ajuster ;
-- **interprétable**, avec des paramètres reliés à la physique plutôt qu’à des poids abstraits ;
-- **honnête** sur l’incertitude et sur le domaine où il s’applique.
-
 ## État du projet
 
-Projet en cours. L’objectif est de réunir ces ingrédients dans de petits exemples reproductibles où un modèle mathématique compact est découvert à partir de données, puis comparé à une référence connue et à des expériences. Le code et des exemples concrets seront ajoutés au dépôt.
+L’objectif est d’appliquer cette approche à un encodage de basse dimension de données d’ondes métachronales (voir [InformationBottleneck]({{ '/fr/projects/informationbottleneck/' | relative_url }})) et de voir si une représentation mathématique compacte peut expliquer le comportement réel observé, tout en préservant le pouvoir interprétatif.
 
 ## Références
 
