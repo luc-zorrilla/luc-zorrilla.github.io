@@ -124,6 +124,6 @@ La synchronie en phase est gouvernée par des mécanismes internes ; bloquer l�
 ## Pour aller plus loin
 
 <p class="flagsync-links">
-  <strong>Article :</strong> L. Zorrilla, A. Allard, K. Desai, and M. Polin, “Role of Hydrodynamics in the Synchronization of <em>Chlamydomonas</em> Flagella,” <em>Phys. Rev. Lett.</em> <strong>135</strong>, 218402 (2025), <a href="https://doi.org/10.1103/zjr8-3tyj" target="_blank" rel="noopener">https://doi.org/10.1103/zjr8-3tyj</a> (Editors’ Suggestion). Figures adaptées de l’article publié.<br>
+  <strong>Article :</strong> L. Zorrilla, A. Allard, K. Desai, and M. Polin, “<a href="https://doi.org/10.1103/zjr8-3tyj" target="_blank" rel="noopener">Role of Hydrodynamics in the Synchronization of <em>Chlamydomonas</em> Flagella</a>,” <em>Phys. Rev. Lett.</em> <strong>135</strong>, 218402 (2025) (Editors’ Suggestion). Figures adaptées de l’article publié.<br>
   <strong>Prépublication :</strong> <a href="https://arxiv.org/abs/2504.02680" target="_blank" rel="noopener">arXiv:2504.02680</a> · <strong>Code :</strong> <a href="https://github.com/luc-zorrilla/FlagSync" target="_blank" rel="noopener">github.com/luc-zorrilla/FlagSync</a>.
 </p>

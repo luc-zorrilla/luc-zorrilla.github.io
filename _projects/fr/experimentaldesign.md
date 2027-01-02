@@ -70,6 +70,6 @@ Le code est en Python, avec des solveurs pour le problème direct et le problèm
 
 ## Références
 
-M. Yoko et M. P. Juniper, « Optimal experiment design with adjoint-accelerated Bayesian inference », *Data-Centric Engineering* **5**, e17 (2024), [https://doi.org/10.1017/dce.2024.16](https://doi.org/10.1017/dce.2024.16) (accès libre).
+M. Yoko et M. P. Juniper, « [Optimal experiment design with adjoint-accelerated Bayesian inference](https://doi.org/10.1017/dce.2024.16) », *Data-Centric Engineering* **5**, e17 (2024) (accès libre).
 
 D. V. Lindley, « On a measure of the information provided by an experiment », *Annals of Mathematical Statistics* **27**, 986–1005 (1956).

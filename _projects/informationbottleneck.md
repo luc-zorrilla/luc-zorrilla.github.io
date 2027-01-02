@@ -84,6 +84,6 @@ By sweeping the latent dimension and the compression–relevance tradeoff, we ca
 
 ## References
 
-- V. F. Geyer, J. Howard, and P. Sartori, “Ciliary beating patterns map onto a low-dimensional behavioural space,” *Nature Physics* **18**(3), 332–337 (2022). <a href="https://doi.org/10.1038/s41567-021-01446-2" target="_blank" rel="noopener">https://doi.org/10.1038/s41567-021-01446-2</a>. Publisher Correction: *Nature Physics* **18**(3), 363 (2022), <a href="https://doi.org/10.1038/s41567-022-01552-9" target="_blank" rel="noopener">https://doi.org/10.1038/s41567-022-01552-9</a>.
-- M. S. Schmitt, M. Koch-Janusz, M. Fruchart, D. S. Seara, M. Rust, and V. Vitelli, “Information theory for dimensionality reduction in dynamical systems,” arXiv:2312.06608 [cond-mat.stat-mech] (2023; revised 2026). <a href="https://doi.org/10.48550/arXiv.2312.06608" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.2312.06608</a>.
+- V. F. Geyer, J. Howard, and P. Sartori, “[Ciliary beating patterns map onto a low-dimensional behavioural space](https://doi.org/10.1038/s41567-021-01446-2),” *Nature Physics* **18**(3), 332–337 (2022). [Publisher Correction](https://doi.org/10.1038/s41567-022-01552-9): *Nature Physics* **18**(3), 363 (2022).
+- M. S. Schmitt, M. Koch-Janusz, M. Fruchart, D. S. Seara, M. Rust, and V. Vitelli, “[Information theory for dimensionality reduction in dynamical systems](https://doi.org/10.48550/arXiv.2312.06608),” arXiv:2312.06608 [cond-mat.stat-mech] (2023; revised 2026).
 - **Code:** no links yet.

@@ -59,6 +59,6 @@ Projet en cours. L’objectif est de réunir ces ingrédients dans de petits exe
 
 ## Références
 
-- S. L. Brunton, J. L. Proctor et J. N. Kutz, « Discovering governing equations from data by sparse identification of nonlinear dynamical systems », *Proceedings of the National Academy of Sciences* **113**, 3932–3937 (2016). <https://doi.org/10.1073/pnas.1517384113>
-- A. Frishman et P. Ronceray, « Learning Force Fields from Stochastic Trajectories », *Physical Review X* **10**, 021009 (2020). <https://doi.org/10.1103/PhysRevX.10.021009>
-- D. B. Brückner et C. P. Broedersz, « Learning dynamical models of single and collective cell migration: a review », *Reports on Progress in Physics* **87**, 056601 (2024). <https://doi.org/10.1088/1361-6633/ad36d2>
+- S. L. Brunton, J. L. Proctor et J. N. Kutz, « [Discovering governing equations from data by sparse identification of nonlinear dynamical systems](https://doi.org/10.1073/pnas.1517384113) », *Proceedings of the National Academy of Sciences* **113**, 3932–3937 (2016).
+- A. Frishman et P. Ronceray, « [Learning Force Fields from Stochastic Trajectories](https://doi.org/10.1103/PhysRevX.10.021009) », *Physical Review X* **10**, 021009 (2020).
+- D. B. Brückner et C. P. Broedersz, « [Learning dynamical models of single and collective cell migration: a review](https://doi.org/10.1088/1361-6633/ad36d2) », *Reports on Progress in Physics* **87**, 056601 (2024).

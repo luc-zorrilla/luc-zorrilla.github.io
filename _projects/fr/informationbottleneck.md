@@ -85,6 +85,6 @@ En balayant la dimension latente et le compromis compression–pertinence, nous 
 
 ## Références
 
-- V. F. Geyer, J. Howard et P. Sartori, « Ciliary beating patterns map onto a low-dimensional behavioural space », *Nature Physics* **18**(3), 332–337 (2022). <a href="https://doi.org/10.1038/s41567-021-01446-2" target="_blank" rel="noopener">https://doi.org/10.1038/s41567-021-01446-2</a>. Correction de l’éditeur : *Nature Physics* **18**(3), 363 (2022), <a href="https://doi.org/10.1038/s41567-022-01552-9" target="_blank" rel="noopener">https://doi.org/10.1038/s41567-022-01552-9</a>.
-- M. S. Schmitt, M. Koch-Janusz, M. Fruchart, D. S. Seara, M. Rust et V. Vitelli, « Information theory for dimensionality reduction in dynamical systems », arXiv:2312.06608 [cond-mat.stat-mech] (2023 ; révisé en 2026). <a href="https://doi.org/10.48550/arXiv.2312.06608" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.2312.06608</a>.
+- V. F. Geyer, J. Howard et P. Sartori, « [Ciliary beating patterns map onto a low-dimensional behavioural space](https://doi.org/10.1038/s41567-021-01446-2) », *Nature Physics* **18**(3), 332–337 (2022). [Correction de l’éditeur](https://doi.org/10.1038/s41567-022-01552-9) : *Nature Physics* **18**(3), 363 (2022).
+- M. S. Schmitt, M. Koch-Janusz, M. Fruchart, D. S. Seara, M. Rust et V. Vitelli, « [Information theory for dimensionality reduction in dynamical systems](https://doi.org/10.48550/arXiv.2312.06608) », arXiv:2312.06608 [cond-mat.stat-mech] (2023 ; révisé en 2026).
 - **Code :** pas encore de lien.
