@@ -13,6 +13,7 @@ tags:
   - { label: "Design of Experiments", tone: teal }
   - { label: "Bayesian Inference", tone: blue }
   - { label: "Adjoint-based Optimization", tone: blue }
+  - { label: "MCMC methods", tone: blue }
   - { label: "Python", tone: purple }
   - { label: "Information theory", tone: orange }
   - { label: "Inverse Problems", tone: orange }

@@ -14,6 +14,7 @@ tags:
   - { label: "Plan d’expériences", tone: teal }
   - { label: "Inférence bayésienne", tone: blue }
   - { label: "Optimisation adjointe", tone: blue }
+  - { label: "Méthodes de Monte-Carlo par chaînes de Markov", tone: blue }
   - { label: "Python", tone: purple }
   - { label: "Théorie de l’information", tone: orange }
   - { label: "Problèmes inverses", tone: orange }
