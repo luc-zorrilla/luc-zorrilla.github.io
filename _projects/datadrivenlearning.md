@@ -21,7 +21,7 @@ math: true
 
 ## Overview
 
-Many physical systems look complicated — a migrating cell — yet their behaviour is often governed by a few variables and simple rules. This project explores how to find those rules directly from data: given measurements of how a system moves or changes, we search for a *simple* mathematical model that explains it and that a person can read and understand.
+Many physical systems look complicated — a migrating cell, a growing tissue — yet their behaviour is often governed by a few variables and simple rules. This project explores how to find those rules directly from data: given measurements of how a system moves or changes, we search for a *simple* mathematical model that explains it and that a person can read and understand.
 
 The goal is not only to predict what happens next, but to recover an equation or an effective force that can be interpreted physically, compared with theory, and reused in new situations.
 

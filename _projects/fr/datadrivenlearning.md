@@ -22,7 +22,7 @@ math: true
 
 ## Vue d’ensemble
 
-Beaucoup de systèmes physiques paraissent compliqués — une cellule qui migre — mais leur comportement est souvent gouverné par quelques variables et des règles simples. Ce projet explore comment retrouver ces règles directement à partir des données : à partir de mesures de l’évolution d’un système, nous cherchons un modèle mathématique *simple* qui l’explique et que chacun peut lire et comprendre.
+Beaucoup de systèmes physiques paraissent compliqués — une cellule qui migre, un tissu en croissance — mais leur comportement est souvent gouverné par quelques variables et des règles simples. Ce projet explore comment retrouver ces règles directement à partir des données : à partir de mesures de l’évolution d’un système, nous cherchons un modèle mathématique *simple* qui l’explique et que chacun peut lire et comprendre.
 
 L’objectif n’est pas seulement de prédire la suite, mais de retrouver une équation ou une force effective que l’on peut interpréter physiquement, comparer à la théorie et réutiliser dans de nouvelles situations.
 
